@@ -8,7 +8,7 @@ const RAIZ = fileURLToPath(new URL('..', import.meta.url));
 const ler = c => JSON.parse(readFileSync(RAIZ + c, 'utf8'));
 const DIAS = {dom: 0, seg: 1, ter: 2, qua: 3, qui: 4, sex: 5, sab: 6};
 const ZONAS = ['norte', 'sul', 'leste', 'oeste', 'centro', 'arredores', 'todas'];
-const TEMAS = ['ar', 'museu', 'bicho', 'show', 'ferias'];
+const TEMAS = ['ar', 'museu', 'bicho', 'show', 'musica', 'oficina', 'ferias'];
 const erros = [];
 
 const vazio = v => v == null || v === '' || (Array.isArray(v) && !v.length);
@@ -23,27 +23,41 @@ const diaMes = d => d.split('/').reverse().join('-');
 function foto(f, padrao, onde) {
   const nome = arquivo(f.arquivo);
   if (!existsSync(RAIZ + 'img/' + nome)) erros.push(`${onde}: a foto img/${nome} não existe`);
+  if (nome.startsWith('capa-')) return {arq: nome, titulo: 'Ilustração', autor: 'Passeio Divertido', url: '', lic: ''};
   return {arq: nome === padrao ? undefined : nome, titulo: f.titulo || f.legenda || 'Foto', autor: f.autor || 'autor não informado', url: f.link || '', lic: f.licenca || ''};
 }
 
 const NOMES = 'conteudo/avaliacoes-nomes.json';
 const nomes = existsSync(RAIZ + NOMES) ? ler(NOMES) : {};
-const lista = readdirSync(RAIZ + 'conteudo/passeios').filter(a => a.endsWith('.json')).map(a => ({slug: a.slice(0, -5), ...ler('conteudo/passeios/' + a)}))
-  .sort((a, b) => (a.ordem ?? 1e9) - (b.ordem ?? 1e9) || a.slug.localeCompare(b.slug));
+const pasta = n => existsSync(RAIZ + n) ? readdirSync(RAIZ + n).filter(a => a.endsWith('.json')).map(a => ({slug: a.slice(0, -5), ...ler(n + '/' + a)})) : [];
+// Evento sem foto ganha uma capa desenhada (img/capa-...). Evento vira um passeio com data: um dia só não precisa de último dia, e datas soltas valem no lugar do período
+const CAPAS = {musica: 4, oficina: 5};
+const capaPronta = p => `capa-${CAPAS[p.tema] ? `${p.tema}-${[...p.slug].reduce((t, x) => t + x.charCodeAt(0), 0) % CAPAS[p.tema] + 1}` : 'evento'}.jpg`;
+const evento = p => {
+  const datas = vazio(p.datas) ? undefined : [...new Set(p.datas)].sort();
+  const semana = datas && Object.keys(DIAS).filter(k => datas.some(q => new Date(q + 'T12:00Z').getUTCDay() === DIAS[k]));
+  return {...p, evento: true, fotos: vazio(p.fotos) ? [{arquivo: capaPronta(p)}] : p.fotos, datas, dias: semana || p.dias, comeca_em: datas?.[0] ?? p.comeca_em, termina_em: datas?.at(-1) ?? (vazio(p.termina_em) ? p.comeca_em : p.termina_em)};
+};
+const lista = [...pasta('conteudo/passeios').sort((a, b) => (a.ordem ?? 1e9) - (b.ordem ?? 1e9) || a.slug.localeCompare(b.slug)),
+  ...pasta('conteudo/eventos').map(evento).sort((a, b) => String(a.comeca_em).localeCompare(String(b.comeca_em)) || a.slug.localeCompare(b.slug))];
+const iguais = lista.map(p => p.slug).filter((s, i, l) => l.indexOf(s) !== i);
+if (iguais.length) erros.push(`evento e passeio com o mesmo endereço de página: ${iguais.join(', ')}. Mude o nome do evento`);
 const visiveis = lista.filter(p => !p.oculto);
 const fotos = {};
 
 const passeios = visiveis.map(p => {
-  const falta = ['nome', 'tema', 'zona', 'bairro', 'endereco', 'idade_min', 'idade_max', 'preco_adulto', 'lugar', 'horario', 'frase', 'fonte_nome', 'fonte_link', 'fotos'].filter(k => vazio(p[k]));
+  const falta = ['nome', 'tema', 'zona', 'bairro', 'endereco', 'idade_min', 'idade_max', 'preco_adulto', 'lugar', 'horario', 'frase', 'fonte_nome', 'fonte_link', 'fotos', ...(p.evento ? ['local', 'comeca_em'] : [])].filter(k => vazio(p[k]));
   if (falta.length) { erros.push(`${p.slug}: falta preencher ${falta.join(', ')}`); return null; }
   if (!ZONAS.includes(p.zona) || !TEMAS.includes(p.tema)) erros.push(`${p.slug}: zona ou tema desconhecido`);
+  if (p.evento && p.termina_em < p.comeca_em) erros.push(`${p.slug}: o último dia vem antes do primeiro`);
   p.fotos.forEach((f, i) => { fotos[p.slug + (i ? '#' + (i + 1) : '')] = foto(f, i ? '' : p.slug + '.jpg', p.slug); });
   // As avaliações no banco ficam ligadas ao primeiro nome publicado, mesmo que o passeio mude de nome.
   nomes[p.slug] ??= p.nome.trim();
   return {
     n: p.nome.trim(), av: nomes[p.slug] === p.nome.trim() ? undefined : nomes[p.slug],
-    tm: p.tema, im: p.slug, z: p.zona, b: p.bairro, e: p.endereco, id: [p.idade_min, p.idade_max],
-    a: p.preco_adulto, c: faixas(p.precos_crianca), gp: p.preco_grupo || undefined,
+    ev: p.evento ? 1 : undefined, lo: p.evento ? texto(p.local) : undefined, dl: p.datas,
+    tm: p.tema, tx: vazio(p.tambem) ? undefined : p.tambem, im: p.slug, z: p.zona, b: p.bairro, e: p.endereco, id: [p.idade_min, p.idade_max],
+    a: p.preco_adulto, ap: p.preco_a_partir ? 1 : undefined, c: faixas(p.precos_crianca), gp: p.preco_grupo || undefined,
     pf: vazio(p.precos_futuros) ? undefined : [...p.precos_futuros].sort((a, b) => a.a_partir.localeCompare(b.a_partir))
       .map(f => ({de: f.a_partir, a: f.preco_adulto, c: faixas(f.precos_crianca), gp: f.preco_grupo || undefined})),
     extra: p.extras_pagos ? 1 : undefined,
@@ -77,12 +91,13 @@ if (erros.length) {
 }
 
 const linhas = l => l.map(x => JSON.stringify(x)).join(',\n');
-writeFileSync(RAIZ + 'passeios.js', `/* Arquivo gerado por scripts/gerar.mjs. Não edite aqui: mude em conteudo/passeios/ ou no painel em /admin/.
+writeFileSync(RAIZ + 'passeios.js', `/* Arquivo gerado por scripts/gerar.mjs. Não edite aqui: mude em conteudo/passeios/, conteudo/eventos/ ou no painel em /admin/.
    z: zona | id: [idade mín, máx] sugerida | a: preço adulto | c: faixas da criança [idade até, preço] | pf: preços que mudam em uma data
    d: dias que abre (0=dom) | g: dias grátis | g1: grátis no 1º domingo do mês | de/ate: período | t: ar, coberto ou misto
    u: mês em que a fonte foi atualizada | tm: divisão da página | nt: aberto depois das 19h (ou os dias em que fica), vale para dia e noite | sn: só à noite | im: foto em img/
    v: mês em que consultamos o site oficial | nc: o site oficial não publica todos os dados
    conf: horário precisa ser confirmado | gp: preço fechado do grupo | av: nome usado nas avaliações, quando o passeio mudou de nome
+   ev: evento, com data para acabar | lo: nome do local do evento | dl: datas soltas do evento | ap: preço "a partir de" | tx: outros tipos em que o lugar também aparece
    s: site | tel: telefone | wa: WhatsApp | ig: Instagram, sem @ | em: e-mail */
 const PASSEIOS=[
 ${linhas(passeios)}
@@ -108,8 +123,8 @@ const capa = slug => fotos[slug].arq || slug + '.jpg';
 rmSync(RAIZ + 'passeios', {recursive: true, force: true});
 for (const p of passeios) {
   const c = visiveis.find(x => x.slug === p.im);
-  const album = c.fotos.map(f => ({src: arquivo(f.arquivo), legenda: texto(f.legenda), titulo: texto(f.titulo), autor: f.autor || 'autor não informado', lic: f.licenca || '', url: f.link || '', real: !!f.do_lugar}));
+  const album = c.fotos.map(f => ({src: arquivo(f.arquivo), legenda: texto(f.legenda), titulo: texto(f.titulo), autor: f.autor || (arquivo(f.arquivo).startsWith('capa-') ? 'Ilustração do Passeio Divertido' : 'autor não informado'), lic: f.licenca || '', url: f.link || '', real: !!f.do_lugar, capa: arquivo(f.arquivo).startsWith('capa-')}));
   mkdirSync(`${RAIZ}passeios/${p.im}`, {recursive: true});
   writeFileSync(`${RAIZ}passeios/${p.im}/index.html`, pagina(p, c, album, passeios, capa, SITE, HOJE));
 }
-console.log(`${passeios.length} passeios publicados, ${lista.length - visiveis.length} escondidos, ${destaques.length} destaques.`);
+console.log(`${passeios.filter(p => !p.ev).length} passeios e ${passeios.filter(p => p.ev).length} eventos publicados, ${lista.length - visiveis.length} escondidos, ${destaques.length} destaques.`);

@@ -1,0 +1,37 @@
+{
+  "nome": "Fábrica de Engenhocas",
+  "frase": "Peças e parafusos para montar e desmontar invenções com a família.",
+  "tema": "oficina",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-oficina-3.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-02",
+  "termina_em": "2027-01-30",
+  "datas": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30"
+  ],
+  "horario": "Sábados, 11h",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Sesc Interlagos",
+  "zona": "sul",
+  "bairro": "Parque Colonial",
+  "endereco": "Av. Manuel Alves Soares, 1100",
+  "lugar": "coberto",
+  "idade_min": 0,
+  "idade_max": 6,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "Sem ingresso nem inscrição.",
+  "site": "www.sescsp.org.br",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/programacao/fabrica-de-engenhocas-9/",
+  "fonte_consultada": "dez/2026"
+}

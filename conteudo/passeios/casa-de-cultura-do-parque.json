@@ -3,6 +3,9 @@
   "nome": "Casa de Cultura do Parque",
   "frase": "Oficinas de arte, exposições e jardins, de graça, em frente ao Parque Villa-Lobos.",
   "tema": "museu",
+  "tambem": [
+    "oficina"
+  ],
   "oculto": false,
   "fotos": [
     {

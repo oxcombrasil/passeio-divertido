@@ -3,6 +3,9 @@
   "nome": "Mundo do Circo SP",
   "frase": "Espetáculos e oficinas de circo, com entrada gratuita.",
   "tema": "show",
+  "tambem": [
+    "oficina"
+  ],
   "oculto": false,
   "fotos": [
     {

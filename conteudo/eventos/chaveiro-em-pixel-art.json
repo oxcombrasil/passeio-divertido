@@ -1,0 +1,38 @@
+{
+  "nome": "Chaveiro em Pixel Art",
+  "frase": "Montar com miçangas um chaveiro com cara de videogame antigo e levar para casa.",
+  "tema": "oficina",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-oficina-5.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-16",
+  "termina_em": "2027-01-31",
+  "datas": [
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+  ],
+  "horario": "Sábados e domingos, 12h30",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Sesc Santana",
+  "zona": "norte",
+  "bairro": "Santana",
+  "endereco": "Av. Luiz Dumont Villares, 579",
+  "lugar": "coberto",
+  "idade_min": 0,
+  "idade_max": 14,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "Retire o ingresso 30 minutos antes.",
+  "site": "www.sescsp.org.br",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/programacao/chaveiro-em-pixel-art-2/",
+  "fonte_consultada": "dez/2026"
+}

@@ -3,6 +3,9 @@
   "nome": "Estação Férias",
   "frase": "Oficinas, brincadeiras e espetáculos de férias no pátio do museu.",
   "tema": "ferias",
+  "tambem": [
+    "oficina"
+  ],
   "oculto": false,
   "fotos": [
     {

@@ -1,0 +1,30 @@
+{
+  "nome": "Folia Passarinheira",
+  "frase": "Marchinhas, sambas e frevos, com paródias feitas pelo grupo.",
+  "tema": "musica",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-musica-1.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-30",
+  "termina_em": "2027-01-30",
+  "horario": "Sábado, 15h",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Espaço Verde Chico Mendes",
+  "zona": "arredores",
+  "bairro": "São Caetano do Sul",
+  "endereco": "Av. Fernando Simonsen, 566, Bairro Santo Antônio",
+  "lugar": "ar",
+  "idade_min": 0,
+  "idade_max": 14,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "É só chegar. Atividade do Sesc São Caetano no parque.",
+  "site": "www.sescsp.org.br",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/programacao/folia-passarinheira-4/",
+  "fonte_consultada": "dez/2026"
+}

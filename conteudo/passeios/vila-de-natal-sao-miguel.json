@@ -3,6 +3,9 @@
   "nome": "Vila de Natal de São Miguel Paulista",
   "frase": "Pista de patinação, dois trenzinhos, Papai Noel e shows na praça.",
   "tema": "ferias",
+  "tambem": [
+    "musica"
+  ],
   "oculto": false,
   "fotos": [
     {

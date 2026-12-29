@@ -1,0 +1,34 @@
+{
+  "nome": "Cantinho do Joe: Carnavais do Brasil para crianças",
+  "frase": "Canções infantis em ritmo de samba, frevo, maracatu e ciranda.",
+  "tema": "musica",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-musica-2.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-23",
+  "termina_em": "2027-01-25",
+  "datas": [
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25"
+  ],
+  "horario": "Sábado, domingo e segunda, 16h",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Sesc 24 de Maio",
+  "zona": "centro",
+  "bairro": "República",
+  "endereco": "Rua 24 de Maio, 109",
+  "lugar": "coberto",
+  "idade_min": 0,
+  "idade_max": 14,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "site": "www.sescsp.org.br",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/programacao/cantinho-do-joe-2/",
+  "fonte_consultada": "dez/2026"
+}

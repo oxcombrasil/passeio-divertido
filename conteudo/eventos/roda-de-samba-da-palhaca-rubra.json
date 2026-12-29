@@ -1,0 +1,30 @@
+{
+  "nome": "Roda de Samba da Palhaça Rubra",
+  "frase": "Sambas de Adoniran Barbosa e outros mestres, puxados por uma palhaça.",
+  "tema": "musica",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-musica-2.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-25",
+  "termina_em": "2027-01-25",
+  "horario": "Segunda, feriado, 16h",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Sesc Consolação",
+  "zona": "centro",
+  "bairro": "Vila Buarque",
+  "endereco": "Rua Dr. Vila Nova, 245",
+  "lugar": "coberto",
+  "idade_min": 0,
+  "idade_max": 14,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "Sem retirada de ingresso.",
+  "site": "www.sescsp.org.br",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/programacao/roda-de-samba-da-palhaca-rubra-5/",
+  "fonte_consultada": "dez/2026"
+}

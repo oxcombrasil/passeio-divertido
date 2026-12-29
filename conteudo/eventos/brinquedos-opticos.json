@@ -1,0 +1,36 @@
+{
+  "nome": "Imagens em Movimento: brinquedos ópticos",
+  "frase": "Fazer folioscópios e flipbooks que criam a ilusão de movimento.",
+  "tema": "oficina",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-oficina-3.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-09",
+  "termina_em": "2027-01-24",
+  "datas": [
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-23",
+    "2027-01-24"
+  ],
+  "horario": "Sábados e domingos, 14h e 16h",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Sesc Belenzinho",
+  "zona": "leste",
+  "bairro": "Belenzinho",
+  "endereco": "Rua Padre Adelino, 1000",
+  "lugar": "coberto",
+  "idade_min": 0,
+  "idade_max": 14,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "Retire a senha no local 30 minutos antes.",
+  "site": "www.sescsp.org.br",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/programacao/imagens-em-movimento-brinquedos-opticos/",
+  "fonte_consultada": "dez/2026"
+}

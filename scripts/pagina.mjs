@@ -51,6 +51,7 @@ export function precoEm(p, hoje) {
 }
 
 function respostaPreco(p, v) {
+  if (p.ap) return `Ingressos a partir de ${rs(v.a)}. O valor muda conforme o setor e o lote.${v.c && !v.c[0][1] ? ` Até ${v.c[0][0] === 1 ? '1 ano' : v.c[0][0] + ' anos'}, no colo, não paga.` : ''}`;
   if (v.gp) return `${rs(v.gp)} no total, para o grupo.`;
   if (v.a === 0 && !v.c) return p.extra ? 'A entrada é grátis. Algumas atrações são pagas à parte.' : 'A entrada é grátis.';
   let ini = 0;
@@ -69,15 +70,26 @@ function perguntasPadrao(p, v) {
 
 // Vizinhos quando o painel não escolheu: mesmo bairro primeiro, depois a mesma zona
 const semAcento = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
-function vizinhos(p, todos) {
+function vizinhos(p, todos, hoje) {
   const nota = q => (semAcento(q.b) === semAcento(p.b) ? 4 : 0) + (q.z === p.z ? 2 : 0) + (q.tm !== p.tm ? .5 : 0) - (q.ate ? 1.5 : 0);
-  return todos.filter(q => q.im !== p.im && q.z === p.z && p.z !== 'todas').sort((a, b) => nota(b) - nota(a)).slice(0, 3);
+  return todos.filter(q => !(q.ate < hoje) && q.im !== p.im && q.z === p.z && p.z !== 'todas').sort((a, b) => nota(b) - nota(a)).slice(0, 3);
 }
 
 // p: passeio já convertido para o site | c: o que veio do painel | fotos: [{src, legenda, autor, lic, url, real}] | todos: passeios publicados
+const dia = s => new Date(s + 'T12:00Z');
+const extenso = s => dia(s).toLocaleDateString('pt-BR', {day: 'numeric', month: 'long', timeZone: 'UTC'});
+const numeros = l => e(l.map(s => String(dia(s).getUTCDate())));
+// "Sábado, 9 de janeiro", "9, 16 e 23 de janeiro" ou "9 a 24 de janeiro"
+export function periodo(p) {
+  if (p.de === p.ate) return dia(p.de).toLocaleDateString('pt-BR', {weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC'}).replace(/^./, x => x.toUpperCase());
+  const mesmo = p.de.slice(0, 7) === p.ate.slice(0, 7);
+  if (p.dl && p.dl.length < 7) return mesmo ? `${numeros(p.dl)} de ${extenso(p.ate).split(' de ')[1]}` : e(p.dl.map(extenso));
+  return `${mesmo ? dia(p.de).getUTCDate() : extenso(p.de)} a ${extenso(p.ate)}`;
+}
+
 export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
   const R = '../../', url = `${SITE}/passeios/${p.im}/`, v = precoEm(p, hoje);
-  const busca = encodeURIComponent(p.n + (p.z === 'arredores' ? ', ' + p.e + ', SP' : ' São Paulo'));
+  const busca = encodeURIComponent(p.ev ? `${p.lo}, ${p.e}, ${p.z === 'arredores' ? p.b : 'São Paulo'}` : p.n + (p.z === 'arredores' ? ', ' + p.e + ', SP' : ' São Paulo'));
   const mapa = `https://www.google.com/maps/search/?api=1&amp;query=${busca}`, rota = `https://www.google.com/maps/dir/?api=1&amp;destination=${busca}`, waze = `https://waze.com/ul?q=${busca}&amp;navigate=yes`;
   const zap = c.whatsapp_link || (p.wa ? 'https://wa.me/55' + num(p.wa) : '');
   const ingresso = c.ingresso_link || '';
@@ -88,8 +100,8 @@ export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
     ...(p.fecha ? [{titulo: 'Datas em que não abre', texto: `${e(p.fecha.map(d => d.split('-').reverse().join('/')))}.`, icone: 'calendario'}] : []),
   ];
   const perguntas = (c.perguntas || []).length ? c.perguntas : perguntasPadrao(p, v);
-  const perto = (c.proximos || []).map(s => todos.find(q => q.im === s)).filter(q => q && q.im !== p.im);
-  const juntar = perto.length ? perto.slice(0, 3) : vizinhos(p, todos);
+  const perto = (c.proximos || []).map(s => todos.find(q => q.im === s)).filter(q => q && q.im !== p.im && !(q.ate < hoje));
+  const juntar = perto.length ? perto.slice(0, 3) : vizinhos(p, todos, hoje);
   const desc = c.descricao_google || curta(`${p.n} com crianças: ${ponto(p.x)} Veja preço, horário, idade indicada e como chegar.`, 160);
   const n = fotos.length, ilustra = fotos.every(f => !f.real), alt = f => esc(f.legenda || (f.real ? p.n : 'Foto ilustrativa'));
   const links = [
@@ -101,11 +113,15 @@ export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
   const trans = [cheg.transporte && {titulo: 'De metrô ou ônibus', texto: cheg.transporte, icone: 'metro'}, (cheg.carro || cheg.estacionamento) && {titulo: 'De carro', texto: [cheg.carro, cheg.estacionamento].filter(Boolean).map(ponto).join(' '), icone: 'carro'}].filter(Boolean);
   const gratisTxt = v.a > 0 && (p.g || p.g1) ? `Grátis ${e([...(p.g || []).map(d => NOS[d]), ...(p.g1 ? ['no primeiro domingo do mês'] : [])])}.` : '';
   const ld = {'@context': 'https://schema.org', '@type': p.tm === 'museu' ? 'Museum' : p.tm === 'ar' ? 'Park' : 'TouristAttraction', name: p.n, description: p.x, url, telephone: p.tel, sameAs: [p.s && 'https://' + p.s, p.ig && `https://www.instagram.com/${p.ig}/`].filter(Boolean), isAccessibleForFree: v.a === 0 && !v.gp && !(v.c || []).some(f => f[1]), address: {'@type': 'PostalAddress', streetAddress: p.e, addressLocality: p.z === 'arredores' ? p.b : 'São Paulo', addressRegion: 'SP', addressCountry: 'BR'}, image: ilustra ? undefined : fotos.filter(f => f.real).map(f => `${SITE}/img/${f.src}`)};
+  if (p.ev) {
+    Object.assign(ld, {'@type': 'Event', startDate: p.de, endDate: p.ate, eventStatus: 'https://schema.org/EventScheduled', location: {'@type': 'Place', name: p.lo, address: ld.address}});
+    delete ld.address; delete ld.telephone;
+  }
   const credito = f => [f.titulo && esc(f.titulo), esc(f.autor), f.url ? `<a href="${esc(f.url)}">origem</a>` : '', esc(f.lic)].filter(Boolean).join(', ');
   return `<!DOCTYPE html>
-<!-- Gerado por scripts/gerar.mjs a partir de conteudo/passeios/${p.im}.json. Não edite aqui. -->
+<!-- Gerado por scripts/gerar.mjs a partir de conteudo/${p.ev ? 'eventos' : 'passeios'}/${p.im}.json. Não edite aqui. -->
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(p.n)}: preço, horário e como chegar | Passeio Divertido</title>
+<title>${esc(p.n)}: ${p.ev ? 'data' : 'preço'}, ${p.ev ? 'preço' : 'horário'} e como chegar | Passeio Divertido</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(p.n)} com crianças"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">
@@ -115,22 +131,22 @@ export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
 <header class="w topo"><a href="${R}"><img src="${R}img/logo.svg" alt="Passeio Divertido, página inicial"></a>
 <button class="bt" id="sal" type="button" aria-pressed="false">${ic('coracao')}<span>Salvar neste aparelho</span></button><a class="bt" href="https://wa.me/?text=${encodeURIComponent(`Que tal este passeio? ${p.n} ${url}`)}" ${fora}>${ic('envia')}<span>Mandar no WhatsApp</span></a></header>
 <main><div class="w">
-<div class="gal"><div id="fotos" class="f${Math.min(n, 5)}">${fotos.map((f, i) => `<button type="button" data-i="${i}" aria-label="Ampliar foto: ${alt(f)}"><img src="${R}img/${esc(f.src)}" alt="${alt(f)}"${i > 4 ? ' loading="lazy"' : ''}></button>`).join('')}</div>${ilustra ? '<span class="ilu">Foto ilustrativa</span>' : ''}${n > 1 ? `<button class="bt todas" id="abre" type="button">${ic('foto')}Ver as ${n} fotos</button><div id="cont" aria-hidden="true">1 de ${n}</div>` : ''}</div>
+<div class="gal"><div id="fotos" class="f${Math.min(n, 5)}">${fotos.map((f, i) => `<button type="button" data-i="${i}" aria-label="Ampliar foto: ${alt(f)}"><img src="${R}img/${esc(f.src)}" alt="${alt(f)}"${i > 4 ? ' loading="lazy"' : ''}></button>`).join('')}</div>${ilustra && !fotos.every(f => f.capa) ? '<span class="ilu">Foto ilustrativa</span>' : ''}${n > 1 ? `<button class="bt todas" id="abre" type="button">${ic('foto')}Ver as ${n} fotos</button><div id="cont" aria-hidden="true">1 de ${n}</div>` : ''}</div>
 <p class="fim" id="fim" data-ate="${p.ate || ''}" hidden>Esta programação já terminou. <a href="${R}">Ver outros passeios</a></p>
 <div class="cab"><div class="c1">
 <p class="mig"><a href="${R}">Passeios</a> / <a href="${R}#${p.z}-${Math.max(p.id[0], Math.min(p.id[1], 7))}-livre">${ZONA[p.z]}</a></p>
 <h1>${esc(p.n)}</h1>
 <p class="sub">${esc(p.x)}</p>
-<ul class="fat"><li>${ic('crianca')}${idade(p)}</li>${c.ultima_entrada ? `<li>${ic('relogio')}${esc(c.ultima_entrada)}</li>` : ''}<li>${ic(LUGAR[p.t][0])}${LUGAR[p.t][1]}</li>${p.sn ? `<li>${ic('lua')}Só à noite</li>` : p.nt ? `<li>${ic('lua')}Abre também à noite</li>` : ''}<li>${ic('pin')}${esc(p.b)}</li></ul>
+<ul class="fat">${p.ev ? `<li>${ic('calendario')}${periodo(p)}</li>` : ''}<li>${ic('crianca')}${idade(p)}</li>${c.ultima_entrada ? `<li>${ic('relogio')}${esc(c.ultima_entrada)}</li>` : ''}<li>${ic(LUGAR[p.t][0])}${LUGAR[p.t][1]}</li>${p.sn ? `<li>${ic('lua')}Só à noite</li>` : p.nt ? `<li>${ic('lua')}Abre também à noite</li>` : ''}<li>${ic('pin')}${esc(p.ev ? `${p.lo}, ${p.b}` : p.b)}</li></ul>
 <nav class="lks" aria-label="Endereço, redes e contato">${links.map(([h, i, t]) => `<a class="${i}" href="${h}"${/^http/.test(h) ? ' ' + fora : ''}><span>${ic(i)}</span>${esc(t)}</a>`).join('\n')}</nav></div>
 <div class="c2">${atracoes.length ? `<section><h2>O que as crianças vão encontrar</h2><div class="alas">${atracoes.map(a => `<div>${ic(a.icone || 'estrela')}<h3>${esc(a.titulo)}</h3><p>${linhas(a.texto)}</p></div>`).join('')}</div></section>` : ''}
 ${dicas.length ? `<section><h2>Bom saber antes de ir</h2><ul class="dic">${lista(dicas, 'estrela')}</ul></section>` : ''}
-<section id="chegar"><h2>Como chegar</h2><p class="end">${esc(p.e)}${semAcento(p.e).includes(semAcento(p.b)) ? '' : '<br>' + esc(p.b)}${p.z === 'arredores' ? '' : ', São Paulo'}</p>${trans.length ? `<ul class="dic">${lista(trans, 'pin')}</ul>` : ''}
+<section id="chegar"><h2>Como chegar</h2><p class="end">${p.ev && !semAcento(p.e).includes(semAcento(p.lo)) ? esc(p.lo) + '<br>' : ''}${esc(p.e)}${semAcento(p.e).includes(semAcento(p.b)) ? '' : '<br>' + esc(p.b)}${p.z === 'arredores' ? '' : ', São Paulo'}</p>${trans.length ? `<ul class="dic">${lista(trans, 'pin')}</ul>` : ''}
 <div class="bts"><a class="bt p" href="${rota}" ${fora}>${ic('pin')}Traçar rota no Google Maps</a><a class="bt" href="${waze}" ${fora}>${ic('rota')}Abrir no Waze</a></div></section>
 <section id="avs" hidden></section>
 <section><h2>Perguntas frequentes</h2>${perguntas.map((q, i) => `<details${i ? '' : ' open'}><summary>${esc(q.pergunta)}</summary><p>${linhas(q.resposta)}</p></details>`).join('\n')}</section></div>
-<aside class="lado"><h2>Planeje a visita</h2><p class="st">${esc(p.h)}</p>
-${p.d ? `<ul class="sem" aria-label="Dias em que abre">${SEMANA.map((d, i) => { const f = !p.d.includes(i), g = v.a > 0 && (p.g || []).includes(i); return `<li data-d="${i}" class="${f ? 'f' : g ? 'g' : ''}"${f ? ' aria-label="' + d + ', fechado"' : g ? ' aria-label="' + d + ', grátis"' : ''}>${d}</li>`; }).join('')}</ul>` : ''}
+<aside class="lado"><h2>${p.ev ? 'Quando' : 'Planeje a visita'}</h2>${p.ev ? `<p class="st">${periodo(p)}</p>` : ''}<p class="st">${esc(p.h)}</p>
+${p.d && !p.ev ? `<ul class="sem" aria-label="Dias em que abre">${SEMANA.map((d, i) => { const f = !p.d.includes(i), g = v.a > 0 && (p.g || []).includes(i); return `<li data-d="${i}" class="${f ? 'f' : g ? 'g' : ''}"${f ? ' aria-label="' + d + ', fechado"' : g ? ' aria-label="' + d + ', grátis"' : ''}>${d}</li>`; }).join('')}</ul>` : ''}
 ${gratisTxt ? `<p class="leg">${gratisTxt}</p>` : ''}
 <div id="calc">${v.a === 0 && !v.c && !v.gp ? `<p class="gratis">${p.extra ? 'Entrada grátis' : 'Grátis'}</p>` : `<p class="obs">${respostaPreco(p, v)}</p>`}</div>
 ${p.k ? `<p class="leg obs">${esc(p.k)}</p>` : ''}

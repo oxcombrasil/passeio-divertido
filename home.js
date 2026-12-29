@@ -7,7 +7,7 @@ const ZN={norte:'Zona Norte',sul:'Zona Sul',leste:'Zona Leste',oeste:'Zona Oeste
 const TEMAS=[['ar','Parques para correr e gastar energia','Gramado, parquinho, trilha e água. Leve lanche, protetor e uma troca de roupa.'],['museu','Museus que as crianças curtem','Ciência, futebol, palavras e planetas. Boa parte tem um dia de entrada grátis.'],['bicho','Bichos e plantas de perto','De cobras a tubarões, para quem adora perguntar o nome de tudo.'],['show','Brinquedos, circo e histórias','Para pular, dar risada e ouvir uma boa história.']];
 const TIPOS={ar:'Parques',museu:'Museus',bicho:'Bichos e plantas',show:'Brinquedos e circo',musica:'Música',oficina:'Oficinas',ferias:'Só nestas férias'};
 /* Lugares e programações de outro tema que também têm música ou oficina */
-const EVT={musica:['vila-de-natal-sao-miguel'],oficina:['estacao-ferias','ferias-no-mam','mundo-do-circo-sp','biblioteca-parque-villa-lobos','sesc-pinheiros','casa-de-cultura-do-parque']};
+const EVT={musica:1,oficina:1},ehTipo=(p,t)=>p.tm===t||!!p.tx?.includes(t);
 const DEST=DESTAQUES,DIA=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
 
 /* Centro aproximado de cada bairro, para ordenar o "Perto de mim". Bairro que não estiver aqui vai para o fim da lista. */
@@ -45,7 +45,7 @@ function horas(p,dia){
   return null}
 const FERIADO=/12-(24|25|31)|01-(01|25)$/;
 const duvida=(p,q)=>p.conf||FERIADO.test(q.slice(5));
-function abre(p,q){const d=dt(q).getDay();if((p.de&&q<p.de)||(p.ate&&q>p.ate)||(p.d&&!p.d.includes(d))||(p.fecha||[]).includes(q.slice(5)))return false;
+function abre(p,q){const d=dt(q).getDay();if((p.de&&q<p.de)||(p.ate&&q>p.ate)||(p.d&&!p.d.includes(d))||(p.dl&&!p.dl.includes(q))||(p.fecha||[]).includes(q.slice(5)))return false;
   if(q===mais(0)){const h=horas(p,d);if(h&&agora()>=Math.min(h.u,h.z-.5))return false}return true}
 const datas=q=>{if(!q)return[];if(q!=='fds')return[q];const w=new Date().getDay();return w===0?[mais(0)]:[mais(6-w),mais(7-w)]};
 
@@ -62,7 +62,7 @@ const km=(b,im)=>{const o=S.de&&aqui,g=POS[im]||GEO[b];if(!o||!g)return 999;cons
 function serve(p,s,semData){
   if(s.z!=='todas'&&p.z!=='todas'&&p.z!==s.z)return false;
   if(!s.i.every(i=>i>=p.id[0]&&i<=p.id[1]))return false;
-  if(s.tm&&p.tm!==s.tm&&!EVT[s.tm]?.includes(p.im))return false;
+  if(s.tm&&!ehTipo(p,s.tm))return false;
   if(s.l&&p.t!==s.l&&!(s.l==='ar'&&p.t==='misto'))return false;
   if(s.t==='dia'&&p.sn)return false;
   if(p.ate&&p.ate<mais(0))return false;
@@ -75,7 +75,9 @@ const nota=p=>S.de?km(p.b,p.im)+(p.conf?5:0):(IDEIAS.indexOf(p.im)+1||900)+(p.co
 const ordena=l=>[...l].sort((a,b)=>nota(a)-nota(b));
 const ehEv=p=>!!p.ev||p.tm==='ferias';
 const acha=s=>PASSEIOS.filter(p=>!ehEv(p)&&serve(p,s));
-const eventos=s=>PASSEIOS.filter(p=>ehEv(p)&&serve(p,s,true)).sort((a,b)=>(a.de&&a.de>mais(0)?a.de:'')<(b.de&&b.de>mais(0)?b.de:'')?-1:1);
+/* Primeiro dia em que o evento acontece, a partir da data escolhida; o que já passou dela vai para o fim */
+const proxima=(p,q)=>{const a=datas(q)[0]||mais(0),d=dt(a);for(let k=0;k<120;k++){const x=iso(d);if(abre(p,x))return x;d.setDate(d.getDate()+1)}return'9'+(p.de||'')};
+const eventos=s=>PASSEIOS.filter(p=>ehEv(p)&&serve(p,s,true)).map(p=>[proxima(p,s.q),p]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0).map(x=>x[1]);
 /* Seis ideias variadas: no máximo duas do mesmo tipo e duas da mesma zona, enquanto der */
 function ideias(l){const o=ordena(l),r=[],n=(k,v)=>r.filter(p=>p[k]===v).length;
   if(!S.de)for(const p of o)if(r.length<6&&n('tm',p.tm)<2&&(S.z!=='todas'||n('z',p.z)<2))r.push(p);
@@ -87,12 +89,15 @@ const quando=q=>!q?'qualquer dia':q==='fds'?'o fim de semana':q===mais(0)?'hoje'
 const Mai=t=>t.replace(/^./,c=>c.toUpperCase());
 const idade=p=>(p.id[0]===0?'Até '+p.id[1]:p.id[0]+' a '+p.id[1])+' anos';
 const longa=s=>dt(s).toLocaleDateString('pt-BR',{day:'numeric',month:'long'});
-const periodo=p=>p.de&&p.de===p.ate?Mai(DIA[dt(p.de).getDay()])+', '+longa(p.de):p.de&&p.de>mais(0)?`${p.de.slice(0,7)===p.ate.slice(0,7)?dt(p.de).getDate():longa(p.de)} a ${longa(p.ate)}`:'Até '+longa(p.ate);
+/* Datas soltas que ainda não passaram: "16, 23 e 30 de janeiro" */
+const soltas=p=>{const l=p.dl.filter(q=>q>=mais(0)),n=l.map(q=>dt(q).getDate());return l.length?`${n.length>1?n.slice(0,-1).join(', ')+' e ':''}${longa(l.at(-1))}`:'Até '+longa(p.ate)};
+const periodo=p=>p.de&&p.de===p.ate?Mai(DIA[dt(p.de).getDay()])+', '+longa(p.de):p.dl&&p.dl.length<7&&p.de.slice(0,7)===p.ate.slice(0,7)?soltas(p):p.de&&p.de>mais(0)?`${p.de.slice(0,7)===p.ate.slice(0,7)?dt(p.de).getDate():longa(p.de)} a ${longa(p.ate)}`:'Até '+longa(p.ate);
 /* Selo de preço: valor da família quando a idade foi escolhida; senão, o do adulto */
 function selo(p){const v=cheio(p,S),g=livres(p,S);
   if(v===0)return[p.extra?'Entrada grátis':'Grátis',1];
   if(g.length)return['Grátis '+(S.q==='fds'?(dt(g[0]).getDay()?'no sábado':'no domingo'):g[0]===mais(0)?'hoje':g[0]===mais(1)?'amanhã':'neste dia'),1];
   if(p.gp)return[rs(p.gp)+' o grupo'];
+  if(p.ap)return['A partir de '+rs(filhos(S)?v:p.a)+(filhos(S)&&S.ad+filhos(S).length>1?' a família':'')];
   return[filhos(S)?rs(v)+(S.ad+filhos(S).length>1?' a família':''):p.a?'Adulto '+rs(p.a):'Criança '+rs(maxC(p))]}
 function situacao(p){
   if(ehEv(p))return[periodo(p),p.conf?'du':''];
@@ -145,7 +150,7 @@ function desenha(){
   $('salvos').innerHTML=CORA+sal.length;$('salvos').setAttribute('aria-pressed',soSal);$('salvos').setAttribute('aria-label',`Passeios salvos: ${sal.length}`);
   const tipoEv=!!EVT[S.tm]&&!soSal,so=!soSal&&(S.tm==='ferias'||(tipoEv&&!acha(S).length)),l=soSal?PASSEIOS.filter(p=>sal.includes(p.n)):so?[]:acha(S),n=l.length,id=soSal?l:ideias(l),resto=soSal?[]:ordena(l.filter(p=>!id.includes(p))),ev=soSal?[]:eventos(S);
   const onde=S.de?', perto de você':S.z==='todas'?'':S.z==='centro'?', no Centro':S.z==='arredores'?', nos arredores':', na '+ZN[S.z];
-  $('ideias').hidden=so;$('evs').classList.toggle('antes',tipoEv);$('he').textContent=tipoEv?TIPOS[S.tm]:'Só nestas férias';$('hi').textContent=soSal?(n?'Seus passeios salvos':'Nada salvo ainda'):n?(tipoEv?'Lugares com '+TIPOS[S.tm].toLowerCase()+' para ':'Boas ideias para ')+quando(S.q)+onde:'Nenhum passeio para '+quando(S.q)+onde;
+  $('ideias').hidden=so;const temEv=ev.some(p=>p.ev);$('evs').classList.toggle('antes',tipoEv||temEv);$('he').textContent=tipoEv?TIPOS[S.tm]:temEv?'Eventos com data marcada':'Só nestas férias';$('hi').textContent=soSal?(n?'Seus passeios salvos':'Nada salvo ainda'):n?(tipoEv?'Lugares com '+TIPOS[S.tm].toLowerCase()+' para ':'Boas ideias para ')+quando(S.q)+onde:'Nenhum passeio para '+quando(S.q)+onde;
   const fam=filhos(S);
   $('pi').textContent=soSal?(n?'':'Toque no coração de um passeio para guardar aqui.'):!n?'':`${n===1?'1 passeio encontrado':n+' passeios encontrados'}. ${fam?`Preços para ${S.ad} adulto${S.ad>1?'s':''} e ${fam.length===1?(fam[0]?'1 criança de '+anos(fam[0]):'1 bebê'):fam.length+' crianças'}.`:'Escolha a idade para ver o preço da família.'}`;
   $('limpar').hidden=soSal||JSON.stringify(S)===JSON.stringify(PADRAO());$('gi').innerHTML=id.map(cartao).join('');
@@ -175,7 +180,7 @@ function perto(){if(!navigator.geolocation){avisoGeo='Este navegador não inform
 /* Painel das perguntas */
 const bt=(m,t,on,f)=>`<button type="button" class="lk" data-f="${f}" data-p='${JSON.stringify(m)}' aria-pressed="${on}">${t}</button>`;
 /* Um tipo só vira opção quando tem pelo menos três passeios ou eventos que ainda não terminaram */
-const temTipo=t=>PASSEIOS.filter(p=>(p.tm===t||EVT[t]?.includes(p.im))&&!(p.ate&&p.ate<mais(0))).length>2;
+const temTipo=t=>PASSEIOS.filter(p=>ehTipo(p,t)&&!(p.ate&&p.ate<mais(0))).length>2;
 const PAN={
 tipo:()=>`<h2>O que vocês procuram?</h2><h3>Passeios</h3><div class="opc">${[['','Todos os passeios'],...Object.entries(TIPOS).filter(([v])=>S.tm===v||temTipo(v))].map(([v,t])=>bt({cat:'',tm:v},t,!S.cat&&S.tm===v,'k'+v)).join('')}</div>${Object.keys(CATS).length?'<h3>Outros lugares</h3>':''}<div class="opc">${Object.entries(CATS).map(([v,t])=>bt({...SOPAS,cat:v},t,S.cat===v,'k'+v)).join('')}</div>`,
 quando:()=>`<h2>Quando vocês vão?</h2><div class="opc">${[[mais(0),'Hoje'],[mais(1),'Amanhã'],['fds','Fim de semana'],['','Qualquer dia']].map(([q,t])=>bt({q},t,S.q===q,'q'+t)).join('')}<button type="button" class="lk" data-cal>${CAL}Escolher data</button></div>`,
@@ -238,7 +243,7 @@ $('cg').onkeydown=e=>{const n={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7}
 $('cq0').onclick=()=>{$('cal').close();muda({q:''});volta()};$('cf').onclick=()=>$('cal').close();
 $('cal').onclick=e=>{if(e.target!==$('cal'))return;const r=$('cal').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('cal').close()};
 $('total').textContent=PASSEIOS.length;$('notafoto').textContent=NOTA_FOTOS;
-$('cred').innerHTML=[...new Map(Object.values(FOTOS).map(f=>[f.url,f])).values()].map(f=>`<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)}</a>, ${esc(f.autor)}, ${esc(f.lic)}</li>`).join('');
+$('cred').innerHTML=[...new Map(Object.values(FOTOS).filter(f=>f.url).map(f=>[f.url,f])).values()].map(f=>`<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)}</a>, ${esc(f.autor)}, ${esc(f.lic)}</li>`).join('');
 // O contorno azul de foco aparece só para quem usa o teclado
 addEventListener('pointerdown',()=>document.documentElement.classList.add('toque'),true);addEventListener('keydown',e=>/^(Tab|Arrow|Enter|Esc| )/.test(e.key)&&document.documentElement.classList.remove('toque'),true);
 /* Divulgue seu evento: abre o e-mail com os campos para preencher */

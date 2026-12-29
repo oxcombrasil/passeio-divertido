@@ -117,7 +117,18 @@ collections:
               - { label: Museus, value: museu }
               - { label: Bichos e plantas, value: bicho }
               - { label: 'Brinquedos, circo e histórias', value: show }
+              - { label: Música, value: musica }
+              - { label: Oficinas, value: oficina }
               - { label: Só nestas férias, value: ferias }
+          - name: tambem
+            label: Também aparece em
+            widget: select
+            multiple: true
+            required: false
+            hint: 'Para um lugar que tem música ou oficinas, além do tema principal.'
+            options:
+              - { label: Música, value: musica }
+              - { label: Oficinas, value: oficina }
           - { name: oculto, label: Esconder do site, widget: boolean, default: false, hint: 'Ligue para guardar como rascunho ou tirar do ar sem apagar.' }
           - name: fotos
             label: Fotos
@@ -286,6 +297,124 @@ collections:
             display_fields: [nome]
             search_fields: [nome, bairro]
           - { name: descricao_google, label: Descrição para o Google, widget: text, required: false, maxlength: 160 }
+
+  - name: eventos
+    label: Eventos
+    label_singular: Evento
+    icon: event
+    folder: conteudo/eventos
+    extension: json
+    format: json
+    identifier_field: nome
+    slug: { template: '{{nome}}', editable: [create] }
+    summary: '{{nome}}, {{local}}'
+    thumbnail: fotos.0.arquivo
+    description: 'Programação com data marcada. Aparece no site antes dos lugares fixos e some sozinha quando acaba.'
+    table_columns: [nome, local, tema, comeca_em, termina_em, preco_adulto]
+    search_fields: [nome, local, bairro, endereco, frase]
+    sortable_fields: [comeca_em, termina_em, nome, local]
+    view_groups:
+      - { name: tema, label: Tipo, field: tema }
+      - { name: zona, label: Zona, field: zona }
+    view_filters:
+      - { label: Escondidos do site, field: oculto, eq: true }
+      - { label: Grátis, field: preco_adulto, eq: 0 }
+    field_groups:
+      - name: principal
+        label: Principal
+        fields:
+          - { name: nome, label: Nome do evento, widget: string, unique: true, maxlength: 120 }
+          - { name: frase, label: Frase curta, widget: text, hint: 'O que a criança vai fazer ou ver.' }
+          - name: tema
+            label: Tipo
+            widget: select
+            options:
+              - { label: Música, value: musica }
+              - { label: Oficinas, value: oficina }
+              - { label: 'Brinquedos, circo e histórias', value: show }
+              - { label: Museus, value: museu }
+              - { label: Parques e ar livre, value: ar }
+              - { label: Bichos e plantas, value: bicho }
+          - { name: oculto, label: Esconder do site, widget: boolean, default: false, hint: 'Ligue para guardar como rascunho ou tirar do ar sem apagar.' }
+          - name: fotos
+            label: Fotos
+            label_singular: foto
+            widget: list
+            required: false
+            collapsed: auto
+            thumbnail: arquivo
+            summary: '{{legenda}}'
+            hint: 'Pode deixar vazio: o site usa uma capa desenhada do tipo do evento.'
+            fields: [{ include: foto }]
+      - name: quando
+        label: Quando
+        fields:
+          - { name: comeca_em, label: Data, widget: datetime, type: date, format: YYYY-MM-DD, hint: 'O primeiro dia, ou o único.' }
+          - { name: termina_em, label: Último dia, widget: datetime, type: date, format: YYYY-MM-DD, required: false, hint: 'Deixe vazio se for um dia só. Depois dele, o evento some do site.' }
+          - { name: dias, label: Dias da semana, widget: select, multiple: true, required: false, dropdown_threshold: 7, hint: 'Só se não acontece todos os dias. Ex.: marque Sábado para um evento que é todo sábado.', options: *dias }
+          - name: datas
+            label: Só nestas datas
+            label_singular: data
+            widget: list
+            required: false
+            hint: 'Só para datas soltas, que não seguem os dias da semana. Se preencher, o site usa apenas estas datas.'
+            field: { name: data, label: Data, widget: datetime, type: date, format: YYYY-MM-DD }
+          - { name: horario, label: Horário, widget: text, hint: 'Ex.: Sábados, 15h' }
+          - { name: confirmar_horario, label: Pedir para confirmar o horário, widget: boolean, default: false }
+          - name: noite
+            label: Dia ou noite
+            widget: select
+            default: dia
+            hint: 'Noite é depois das 19h.'
+            options:
+              - { label: De dia, value: dia }
+              - { label: Dia e noite, value: dia_e_noite }
+              - { label: Só à noite, value: so_noite }
+      - name: onde
+        label: Onde e idade
+        fields:
+          - { name: local, label: Local, widget: string, hint: 'Ex.: Sesc Pompeia' }
+          - name: zona
+            label: Zona
+            widget: select
+            options:
+              - { label: Norte, value: norte }
+              - { label: Sul, value: sul }
+              - { label: Leste, value: leste }
+              - { label: Oeste, value: oeste }
+              - { label: Centro, value: centro }
+              - { label: Arredores, value: arredores }
+              - { label: Várias zonas, value: todas }
+          - { name: bairro, label: Bairro ou cidade, widget: string }
+          - { name: endereco, label: Endereço, widget: string }
+          - name: lugar
+            label: Coberto ou ar livre
+            widget: select
+            default: coberto
+            options:
+              - { label: Coberto, value: coberto }
+              - { label: Ar livre, value: ar }
+              - { label: Os dois, value: misto }
+          - { name: idade_min, label: A partir de que idade, widget: number, value_type: int, min: 0, max: 14, default: 0, hint: '0 é bebê.' }
+          - { name: idade_max, label: Até que idade, widget: number, value_type: int, min: 0, max: 14, default: 14 }
+      - name: precos
+        label: Preço
+        fields:
+          - { name: preco_adulto, label: Preço do adulto, widget: number, value_type: float, min: 0, step: 0.01, before_input: 'R$', default: 0, hint: '0 é grátis.' }
+          - { include: precos_crianca }
+          - { name: dias_gratis, label: Dias grátis, widget: select, multiple: true, required: false, dropdown_threshold: 7, options: *dias }
+          - { name: preco_a_partir, label: 'O preço é "a partir de"', widget: boolean, default: false, hint: 'Ligue quando o valor muda conforme o setor ou o lote.' }
+          - { name: observacao, label: Observação sobre a entrada, widget: text, required: false, hint: 'Ex.: Retire a senha 30 minutos antes.' }
+          - { name: ingresso_link, label: Link do ingresso, widget: string, required: false, pattern: ['^https?://', 'Comece com https://'] }
+      - name: contato
+        label: Links
+        fields:
+          - { name: site, label: Site oficial, widget: string, required: false }
+          - { name: instagram, label: Instagram, widget: string, required: false, hint: 'Só o @ do lugar ou do artista.' }
+          - { name: telefone, label: Telefone, widget: string, required: false, hint: 'Com DDD.' }
+          - { name: fonte_nome, label: Nome da fonte, widget: string, hint: 'Prefira sempre o site oficial do lugar.' }
+          - { name: fonte_link, label: Link da fonte, widget: string, pattern: ['^https?://', 'Comece com https://'] }
+          - { name: fonte_consultada, label: Mês em que consultamos a fonte, widget: string, required: false, hint: 'Ex.: dez/2026', pattern: ['^[a-z]{3}/20\d\d$', 'Use mês/ano, como dez/2026'] }
 
 singletons:
   - name: destaques

@@ -1,0 +1,36 @@
+{
+  "nome": "Argila para brincar e modelar",
+  "frase": "Cada criança modela um animal a partir de uma cumbuca de argila.",
+  "tema": "oficina",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-oficina-2.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-10",
+  "termina_em": "2027-01-31",
+  "datas": [
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31"
+  ],
+  "horario": "Domingos, 14h e 16h",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Sesc Avenida Paulista",
+  "zona": "centro",
+  "bairro": "Avenida Paulista",
+  "endereco": "Av. Paulista, 119",
+  "lugar": "coberto",
+  "idade_min": 7,
+  "idade_max": 12,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "Retire a senha no local 30 minutos antes. Vagas limitadas.",
+  "site": "www.sescsp.org.br",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/programacao/argila-para-brincar-e-modelar/",
+  "fonte_consultada": "dez/2026"
+}

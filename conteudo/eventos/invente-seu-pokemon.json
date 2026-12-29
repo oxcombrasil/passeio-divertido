@@ -1,0 +1,36 @@
+{
+  "nome": "Invente seu Pokémon",
+  "frase": "Criar um Pokémon e montar uma Pokédex coletiva com um ilustrador.",
+  "tema": "oficina",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-oficina-1.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-21",
+  "termina_em": "2027-01-24",
+  "datas": [
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24"
+  ],
+  "horario": "Quinta a domingo, 10h30 às 13h30",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Sesc 24 de Maio",
+  "zona": "centro",
+  "bairro": "República",
+  "endereco": "Rua 24 de Maio, 109",
+  "lugar": "coberto",
+  "idade_min": 10,
+  "idade_max": 14,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "Retire a senha no local 30 minutos antes.",
+  "site": "www.sescsp.org.br",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/programacao/construindo-uma-pokedex-coletiva-invente-seu-pokemon/",
+  "fonte_consultada": "dez/2026"
+}

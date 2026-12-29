@@ -3,6 +3,9 @@
   "nome": "Biblioteca Parque Villa-Lobos",
   "frase": "Contação de histórias, oficinas e o Lê no Ninho, para bebês de 6 meses a 4 anos.",
   "tema": "show",
+  "tambem": [
+    "oficina"
+  ],
   "oculto": false,
   "fotos": [
     {

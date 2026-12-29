@@ -1,0 +1,30 @@
+{
+  "nome": "Oficina de tecelagem com papel",
+  "frase": "Tramar papel para descobrir como os tecidos são feitos.",
+  "tema": "oficina",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-oficina-3.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-09",
+  "termina_em": "2027-01-09",
+  "horario": "Sábado, 15h",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Museu da Imigração",
+  "zona": "leste",
+  "bairro": "Mooca",
+  "endereco": "Rua Visconde de Parnaíba, 1316",
+  "lugar": "coberto",
+  "idade_min": 10,
+  "idade_max": 14,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "Inscrição pela internet a partir de 30 de dezembro, às 9h. As crianças vão com os pais.",
+  "site": "museudaimigracao.org.br",
+  "fonte_nome": "Museu da Imigração",
+  "fonte_link": "https://museudaimigracao.org.br/eventos/presencial/ferias-no-museu-oficina-de-tecelagem-com-papel",
+  "fonte_consultada": "dez/2026"
+}

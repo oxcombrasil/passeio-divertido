@@ -1,0 +1,40 @@
+{
+  "nome": "Brincando com Argila",
+  "frase": "Bebês e crianças pequenas mexem na argila e em elementos da natureza.",
+  "tema": "oficina",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-oficina-2.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-07",
+  "termina_em": "2027-01-17",
+  "datas": [
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17"
+  ],
+  "horario": "Quinta a domingo, 10h30 às 12h",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Sesc Santo André",
+  "zona": "arredores",
+  "bairro": "Santo André",
+  "endereco": "Rua Tamarutaca, 302, Vila Guiomar",
+  "lugar": "misto",
+  "idade_min": 0,
+  "idade_max": 6,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "Se chover, muda para um espaço coberto.",
+  "site": "www.sescsp.org.br",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/programacao/brincando-com-argila-4/",
+  "fonte_consultada": "dez/2026"
+}

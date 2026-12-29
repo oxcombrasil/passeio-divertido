@@ -1,0 +1,35 @@
+{
+  "nome": "CRIA: Daiara Tukano e a Festa no Céu",
+  "frase": "Ateliê de arte para crianças a partir da obra de Daiara Tukano.",
+  "tema": "oficina",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-oficina-1.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-03",
+  "termina_em": "2027-01-31",
+  "datas": [
+    "2027-01-03",
+    "2027-01-17",
+    "2027-01-31"
+  ],
+  "horario": "Domingos, 13h30 às 15h",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Sesc Bom Retiro",
+  "zona": "centro",
+  "bairro": "Campos Elíseos",
+  "endereco": "Alameda Nothmann, 185",
+  "lugar": "coberto",
+  "idade_min": 0,
+  "idade_max": 12,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "Inscrição no local.",
+  "site": "www.sescsp.org.br",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/programacao/cria-atelie-para-criancas-daiara-tukano-e-a-festa-no-ceu/",
+  "fonte_consultada": "dez/2026"
+}

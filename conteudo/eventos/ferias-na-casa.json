@@ -1,0 +1,38 @@
+{
+  "nome": "Férias na Casa",
+  "frase": "Cada dia uma oficina: desenho na focaccia, pintura com gelo, fantoches, peteca e mais.",
+  "tema": "oficina",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-oficina-1.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-14",
+  "termina_em": "2027-01-31",
+  "dias": [
+    "dom",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "horario": "Quinta a domingo, 14h30 às 16h30",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Casa de Cultura do Parque",
+  "zona": "oeste",
+  "bairro": "Alto de Pinheiros",
+  "endereco": "Av. Prof. Fonseca Rodrigues, 1300",
+  "lugar": "misto",
+  "idade_min": 0,
+  "idade_max": 14,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "Com 15 vagas por dia. A senha sai na portaria 15 minutos antes. As crianças participam com um adulto.",
+  "telefone": "(11) 3811-9264",
+  "instagram": "casadeculturadoparque",
+  "site": "ccparque.com.br",
+  "fonte_nome": "Casa de Cultura do Parque",
+  "fonte_link": "https://ccparque.com.br/ferias-na-casa-2/",
+  "fonte_consultada": "dez/2026"
+}

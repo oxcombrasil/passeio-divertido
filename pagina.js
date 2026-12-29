@@ -23,6 +23,7 @@ if(P){
   // Conta da família. P já vem com o preço de hoje (passeios.js)
   const rs=v=>'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2}),cada=v=>v?rs(v)+' cada':'Grátis';
   if(P.gp)$('calc').innerHTML=`<p class="gratis">${rs(P.gp)}</p><p class="leg">Valor para o grupo.</p>`;
+  else if(P.ap);
   else if(P.a||(P.c||[]).some(f=>f[1])){
     let ini=0;const G=[['Adultos',P.a,2]];
     for(const[t,v]of P.c||[[14,P.a]]){G.push([ini?(ini===t?t+' anos':`${ini} a ${t} anos`):P.c?`Até ${t} anos`:'Crianças',v,ini<=7&&t>=7?1:0]);ini=t+1}

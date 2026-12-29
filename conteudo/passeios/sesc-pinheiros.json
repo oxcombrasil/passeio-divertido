@@ -3,6 +3,9 @@
   "nome": "Sesc Pinheiros",
   "frase": "Brincadeiras, oficinas, teatro e exposições no mesmo prédio.",
   "tema": "show",
+  "tambem": [
+    "oficina"
+  ],
   "oculto": false,
   "fotos": [
     {

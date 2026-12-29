@@ -3,6 +3,9 @@
   "nome": "Férias no MAM",
   "frase": "Oficinas, brincadeiras e apresentações para bebês, crianças e acompanhantes.",
   "tema": "ferias",
+  "tambem": [
+    "oficina"
+  ],
   "oculto": false,
   "fotos": [
     {

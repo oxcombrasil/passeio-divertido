@@ -1,0 +1,30 @@
+{
+  "nome": "Bombeiro Mirim",
+  "frase": "Aprender a prevenir e apagar incêndio, na prática e ao ar livre.",
+  "tema": "oficina",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-oficina-3.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-09",
+  "termina_em": "2027-01-09",
+  "horario": "Sábado, 14h às 17h",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Museu da Imigração",
+  "zona": "leste",
+  "bairro": "Mooca",
+  "endereco": "Rua Visconde de Parnaíba, 1316",
+  "lugar": "ar",
+  "idade_min": 5,
+  "idade_max": 13,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "Com vagas limitadas. Inscrição pela internet a partir de 30 de dezembro, às 9h. Leve uma troca de roupa.",
+  "site": "museudaimigracao.org.br",
+  "fonte_nome": "Museu da Imigração",
+  "fonte_link": "https://museudaimigracao.org.br/eventos/presencial/ferias-no-museu-bombeiro-mirim-prevencao-e-combate-a-incendio-para-criancas",
+  "fonte_consultada": "dez/2026"
+}

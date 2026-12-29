@@ -1,0 +1,30 @@
+{
+  "nome": "Karaokê do MAM",
+  "frase": "Microfone aberto na Marquise para cantar e começar bem o ano.",
+  "tema": "musica",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-musica-3.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-09",
+  "termina_em": "2027-01-09",
+  "horario": "Sábado, 15h",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Museu de Arte Moderna (MAM)",
+  "zona": "sul",
+  "bairro": "Vila Mariana",
+  "endereco": "Av. Pedro Álvares Cabral, s/n, Parque Ibirapuera",
+  "lugar": "coberto",
+  "idade_min": 0,
+  "idade_max": 14,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "Inscrição na recepção do museu, 30 minutos antes.",
+  "site": "mam.org.br",
+  "fonte_nome": "Museu de Arte Moderna de São Paulo",
+  "fonte_link": "https://mam.org.br/evento/karaoke-musicas-para-comecar-o-ano/",
+  "fonte_consultada": "dez/2026"
+}

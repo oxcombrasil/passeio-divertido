@@ -1,0 +1,34 @@
+{
+  "nome": "Encanto: música e circo",
+  "frase": "A Palhaça Rubra canta, improvisa e chama a plateia para dançar.",
+  "tema": "musica",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/capa-musica-1.jpg"
+    }
+  ],
+  "comeca_em": "2027-01-24",
+  "termina_em": "2027-01-31",
+  "datas": [
+    "2027-01-24",
+    "2027-01-31"
+  ],
+  "horario": "Domingos, 16h",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "local": "Sesc Consolação",
+  "zona": "centro",
+  "bairro": "Vila Buarque",
+  "endereco": "Rua Dr. Vila Nova, 245",
+  "lugar": "coberto",
+  "idade_min": 0,
+  "idade_max": 14,
+  "preco_adulto": 0,
+  "preco_a_partir": false,
+  "observacao": "Sem retirada de ingresso.",
+  "site": "www.sescsp.org.br",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/programacao/encanto-musica-e-circo/",
+  "fonte_consultada": "dez/2026"
+}
