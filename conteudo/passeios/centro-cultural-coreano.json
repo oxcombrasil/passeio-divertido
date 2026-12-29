@@ -39,5 +39,36 @@
   "fonte_nome": "Centro Cultural Coreano",
   "fonte_link": "https://brazil.korean-culture.org/pt",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": true
+  "fonte_incompleta": true,
+  "sobre": "Se a criança ou o adolescente gosta de K-pop, este é o lugar. O Centro Cultural Coreano fica na Avenida Paulista, é mantido pelo governo da Coreia do Sul e não cobra entrada.\nDá para vestir um hanbok, a roupa tradicional, e tirar foto. Os óculos de realidade virtual levam para passear pela Coreia, e o espaço de K-pop tem música e dança.\nÉ uma visita curta, boa para juntar com outro passeio na Paulista.",
+  "atracoes": [
+    {
+      "titulo": "Hanbok",
+      "texto": "Roupas tradicionais para vestir e fotografar.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "K-pop",
+      "texto": "Um espaço dedicado à música coreana.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Realidade virtual",
+      "texto": "Um passeio pela Coreia sem sair do lugar.",
+      "icone": "ciencia"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Não abre aos domingos",
+      "texto": "No sábado, só das 10h às 13h.",
+      "icone": "calendario",
+      "link": "https://brazil.korean-culture.org/pt"
+    },
+    {
+      "titulo": "Confirme o hanbok",
+      "texto": "Pergunte antes se as roupas estão disponíveis no tamanho da criança.",
+      "icone": "crianca"
+    }
+  ]
 }

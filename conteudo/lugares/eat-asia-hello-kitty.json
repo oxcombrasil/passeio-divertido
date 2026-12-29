@@ -28,5 +28,36 @@
   "site": "eatasia.com.br",
   "instagram": "eatasiabr",
   "fonte_link": "https://eatasia.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Aqui a Hello Kitty tomou conta do restaurante: decoração inteira da personagem, sobremesas com a carinha dela e uma loja de colecionáveis.\nPara comer de verdade, há pratos asiáticos e hambúrguer de wagyu. Fica na Rua Thomaz Gonzaga, no miolo do bairro.",
+  "atracoes": [
+    {
+      "titulo": "Decoração imersiva",
+      "texto": "Hello Kitty por todos os lados.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Sobremesas temáticas",
+      "texto": "Bonitas demais para comer rápido.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Colecionáveis",
+      "texto": "Lembrancinhas para levar.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "São três endereços diferentes",
+      "texto": "Os outros dois são o café da Praça da Liberdade e o salão em preto e branco da Rua Américo de Campos.",
+      "icone": "casa",
+      "link": "https://eatasia.com.br/"
+    },
+    {
+      "titulo": "Fecha cedo",
+      "texto": "Às 19h, e às 20h no sábado.",
+      "icone": "relogio"
+    }
+  ]
 }

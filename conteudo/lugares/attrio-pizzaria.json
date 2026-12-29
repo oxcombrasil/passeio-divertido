@@ -27,5 +27,36 @@
   "telefone": "(11) 2673-2477",
   "email": "contato@attrio.com.br",
   "fonte_link": "https://www.attrio.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A Attrio é uma cantina de forno no Jardim Anália Franco, com salão amplo, varandas e decoração rústica. Os adultos ganham um jantar caprichado, e as crianças, uma área colorida só para elas.\nO cardápio vai das pizzas às massas, com aperitivos e sobremesas. Só abre à noite, a partir das 18h.",
+  "atracoes": [
+    {
+      "titulo": "Área kids",
+      "texto": "Um espaço colorido para brincar enquanto a pizza não chega.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Pizzas e massas",
+      "texto": "Fáceis de agradar aos pequenos.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Varandas",
+      "texto": "Com toldo que abre e fecha.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Chegue às 18h",
+      "texto": "Com criança pequena, a primeira hora costuma ser mais tranquila.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Para o carro",
+      "texto": "Tem manobrista e estacionamento próprio.",
+      "icone": "carro",
+      "link": "https://www.attrio.com.br/"
+    }
+  ]
 }

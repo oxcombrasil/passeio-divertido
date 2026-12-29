@@ -47,5 +47,60 @@
   "fonte_nome": "ABPF, que cuida do museu",
   "fonte_link": "https://www.abpf.com.br/passeios-trens-museus/museu-funicular",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": true
+  "fonte_incompleta": true,
+  "sobre": "Paranapiacaba nasceu para abrigar quem trabalhava na ferrovia que descia a serra até Santos. Os ingleses construíram as casas de madeira, a estação e o relógio de 1898, que ainda aparece no meio da neblina.\nO Museu Funicular guarda uma locomotiva fabricada em 1865, a segunda mais antiga do país, e as máquinas que puxavam os trens serra acima. Para criança que gosta de trem, é um parque de diversões.\nLá no alto fica o Museu Castelo, de 1897, a antiga casa do engenheiro-chefe, com uma maquete da vila. O passeio pede o dia inteiro.",
+  "atracoes": [
+    {
+      "titulo": "Locomotivas antigas",
+      "texto": "Um monitor conta a história de cada uma.",
+      "icone": "metro"
+    },
+    {
+      "titulo": "Museu Castelo",
+      "texto": "A casa mais alta da vila, com maquete.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Relógio da estação",
+      "texto": "A torre veio com um relógio de Londres e resistiu ao incêndio da estação.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Campo de futebol",
+      "texto": "Conta-se que ali se jogou uma das primeiras partidas do Brasil, em 1894.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Mata Atlântica",
+      "texto": "O Centro de Visitantes mostra os bichos e as plantas do parque ao lado.",
+      "icone": "bicho"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Vá no fim de semana",
+      "texto": "Os museus abrem aos sábados, domingos e feriados.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Leve casaco e capa",
+      "texto": "A neblina chega de repente, mesmo no verão.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Tênis com boa sola",
+      "texto": "As ruas têm subida e chão irregular.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Trem turístico",
+      "texto": "O Expresso Turístico sai da Luz em alguns fins de semana e leva 1h30. Compre antes.",
+      "icone": "ingresso",
+      "link": "https://www.cptm.sp.gov.br/cptm/sua-viagem/expresso-turistico/trajetos/paranapiacaba"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Vá de trem até Rio Grande da Serra, na Linha 10-Turquesa, e pegue o ônibus para Paranapiacaba. Do terminal de Santo André sai a linha 040.",
+    "carro": "Siga pela Anchieta até o km 29, depois SP-148 até o km 33, Índio Tibiriçá até o km 45,5 e SP-122 até a vila."
+  }
 }

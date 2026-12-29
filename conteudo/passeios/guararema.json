@@ -42,5 +42,51 @@
   "fonte_nome": "Prefeitura de Guararema",
   "fonte_link": "https://www.guararema.sp.gov.br/turismo/rotas-turisticas/guararema-natureza",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Guararema é uma cidade pequena na beira do Rio Paraíba do Sul, feita para andar sem pressa. Os parques ficam perto do centro e são de graça.\nNa Ilha Grande, trilhas curtas e com sombra seguem a margem do rio. O Recanto do Américo, também chamado de Pau d'Alho, é outra parada boa para descansar vendo a água. Mais longe fica a Pedra Montada, uma pedra enorme equilibrada em cima da outra.\nNo centro, a antiga estação de trem, o mercado e as praças completam o dia.",
+  "atracoes": [
+    {
+      "titulo": "Ilha Grande",
+      "texto": "Trilhas leves, boas para crianças pequenas.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Recanto do Américo",
+      "texto": "Caminhada tranquila junto ao rio.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Pedra Montada",
+      "texto": "Quem empilhou essas pedras? A criança vai querer explicar.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Estação Ferroviária",
+      "texto": "Um museu no centro histórico.",
+      "icone": "metro"
+    },
+    {
+      "titulo": "Centro artesanal e mercado",
+      "texto": "Lembrancinhas e lanche.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Cachorro é bem-vindo",
+      "texto": "Ilha Grande, Recanto do Américo e Pedra Montada aceitam.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "A Pedra Montada é fora do centro",
+      "texto": "Fica no km 8 da estrada da Lagoa Nova. Vá de carro.",
+      "icone": "carro",
+      "link": "https://www.guararema.sp.gov.br/turismo/rotas-turisticas/guararema-natureza"
+    },
+    {
+      "titulo": "Dúvidas",
+      "texto": "A prefeitura atende no (11) 4693-8000, em dias úteis.",
+      "icone": "relogio"
+    }
+  ]
 }

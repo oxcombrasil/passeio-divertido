@@ -38,5 +38,39 @@
   "fonte_nome": "Centro Cultural Fiesp",
   "fonte_link": "https://centrocultural.fiesp.com.br/sobre-centro",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Dentro da pirâmide da Avenida Paulista, um dos prédios mais conhecidos da cidade, funciona um centro cultural gratuito com galeria e teatro.\nAté 25 de abril de 2027, a atração é A Dança dos Monstros, do Estúdio Campana. Os irmãos Campana ficaram famosos por fazer móveis com materiais inesperados, e a criança vai reconhecer coisas do dia a dia virando bicho e criatura.\nÉ um passeio curto, coberto e sem gastar nada, em frente ao metrô.",
+  "atracoes": [
+    {
+      "titulo": "A Dança dos Monstros",
+      "texto": "Peças do Estúdio Campana que parecem seres vivos.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "A pirâmide",
+      "texto": "O prédio inclinado que muda a paisagem da Paulista.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Teatro",
+      "texto": "Tem temporadas gratuitas. Veja o que está em cartaz.",
+      "icone": "lua"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Brincadeira para a visita",
+      "texto": "Peça para a criança dar um nome a cada monstro.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Fecha às segundas",
+      "texto": "De terça a domingo, das 10h às 20h.",
+      "icone": "calendario",
+      "link": "https://centrocultural.fiesp.com.br"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "A estação Trianon-Masp, da Linha 2-Verde, fica em frente."
+  }
 }

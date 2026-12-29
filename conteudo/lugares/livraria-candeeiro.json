@@ -27,5 +27,31 @@
   "telefone": "(19) 99631-7886",
   "email": "contato@livrariacandeeiro.com.br",
   "fonte_link": "https://www.livrariacandeeiro.com.br",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Eleita livraria do ano pelo PublishNews em 2024, a Candeeiro fica em uma casa centenária no Cambuí, em Campinas. Ela dá espaço para autores e editoras independentes, aqueles que quase não aparecem nas redes grandes.\nTem café, contação de histórias e encontros. É também ponto de encontro do bairro, e cachorro pode entrar.",
+  "atracoes": [
+    {
+      "titulo": "Contação de histórias",
+      "texto": "Confira a agenda.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Café Candeeiro",
+      "texto": "Dentro da livraria.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Editoras independentes",
+      "texto": "Livros diferentes dos de sempre.",
+      "icone": "casa"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Fecha domingo e segunda",
+      "texto": "No sábado, das 9h às 18h.",
+      "icone": "calendario",
+      "link": "https://www.livrariacandeeiro.com.br"
+    }
+  ]
 }

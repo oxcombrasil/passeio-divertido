@@ -32,5 +32,41 @@
   "whatsapp": "(11) 4114-2816",
   "telefone": "(11) 4114-2816",
   "fonte_link": "https://www.tavernamedieval.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Hambúrguer servido em taverna, poção colorida e um barco viking no salão. A Taverna Medieval funciona desde 2016 e leva o tema a sério: cada prato tem um índice de medievalidade de 1 a 5.\nAs crianças têm o próprio banquete, o de Príncipes e Princesas, com hambúrguer, nhoque ou macarrão com queijo. As poções também existem sem álcool.\nSó se entra com reserva, que é gratuita e dura duas horas.",
+  "atracoes": [
+    {
+      "titulo": "Arco e flecha",
+      "texto": "Com instrutor, em dias de semana, a partir das 19h.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Música medieval ao vivo",
+      "texto": "Sábado e domingo, a partir das 16h45.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Desafio dos Dados",
+      "texto": "Um dado de 20 lados escolhe a poção.",
+      "icone": "ingresso"
+    },
+    {
+      "titulo": "Barco viking",
+      "texto": "O lugar mais disputado para foto.",
+      "icone": "foto"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Reserve com uma semana",
+      "texto": "A agenda abre 7 dias antes da visita.",
+      "icone": "calendario",
+      "link": "https://www.tavernamedieval.com.br/"
+    },
+    {
+      "titulo": "Vá fantasiado",
+      "texto": "A criança vai se sentir em casa.",
+      "icone": "crianca"
+    }
+  ]
 }

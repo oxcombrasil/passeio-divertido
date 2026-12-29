@@ -27,5 +27,31 @@
   "instagram": "colecionabrinquedos",
   "telefone": "(11) 97682-1690",
   "fonte_link": "https://www.coleciona.com.br/lojas",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A Coleciona é o endereço de quem procura uma miniatura específica. Vende brinquedos, jogos de tabuleiro e colecionáveis, com um pé no mundo infantil e outro na cultura pop.\nTem carrinhos Hot Wheels, bonecos e personagens de filmes, desenhos e games. É uma boa loja para a criança que está começando uma coleção e para o adulto que nunca parou a dele.",
+  "atracoes": [
+    {
+      "titulo": "Hot Wheels e miniaturas",
+      "texto": "Dos carrinhos comuns aos mais difíceis de achar.",
+      "icone": "carro"
+    },
+    {
+      "titulo": "Personagens",
+      "texto": "Bonecos de filmes, animes e games.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Jogos de tabuleiro",
+      "texto": "Para jogar em família.",
+      "icone": "crianca"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Compra só na loja",
+      "texto": "O site é uma vitrine. Para reservar uma peça, ligue ou mande mensagem.",
+      "icone": "ingresso",
+      "link": "https://www.coleciona.com.br/lojas"
+    }
+  ]
 }

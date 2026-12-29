@@ -28,5 +28,36 @@
   "whatsapp": "(11) 4302-6507",
   "telefone": "(11) 4302-6507",
   "fonte_link": "https://dinorestaurante.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Dentro do Shopping Vila Olímpia, o Dino serve o jantar entre dinossauros. O espaço para brincar é dividido por tamanho, o que deixa os pais de bebês mais tranquilos.\nAté 3 anos, a criança fica na área baby, com um adulto. De 3 a 8 anos e até 1,30 m, vai para o brinquedão.",
+  "atracoes": [
+    {
+      "titulo": "Dinossauros",
+      "texto": "O tema da casa.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Área baby",
+      "texto": "Até 3 anos, com o responsável junto.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Brinquedão",
+      "texto": "De 3 a 8 anos, com altura máxima de 1,30 m.",
+      "icone": "raio"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Grupo grande",
+      "texto": "Acima de 20 pessoas, a reserva cobra R$ 20 por pessoa, que viram consumo no dia.",
+      "icone": "ingresso",
+      "link": "https://dinorestaurante.com.br/"
+    },
+    {
+      "titulo": "Até 20 pessoas",
+      "texto": "A entrada é por ordem de chegada.",
+      "icone": "relogio"
+    }
+  ]
 }

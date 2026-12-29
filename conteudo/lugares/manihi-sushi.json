@@ -27,5 +27,31 @@
   "instagram": "restaurantemanihisushi",
   "telefone": "(11) 3672-4638",
   "fonte_link": "https://manihisushi.com.br/unidades",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Restaurante de comida japonesa que resolve o jantar em família: os adultos comem com calma, e as crianças ficam no brinquedão e na piscina de bolinhas.\nA casa fica na Rua Apinajés, em Perdizes, e serve no salão, para viagem e em casa.",
+  "atracoes": [
+    {
+      "titulo": "Brinquedão",
+      "texto": "Para subir e escorregar.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Piscina de bolinhas",
+      "texto": "A favorita dos menores.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Comida japonesa",
+      "texto": "Contemporânea, no salão ou para viagem.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Quando o espaço kids abre",
+      "texto": "Sábado e domingo o dia todo. De terça a sexta, só no jantar. Segunda, não abre.",
+      "icone": "calendario",
+      "link": "https://manihisushi.com.br/unidades"
+    }
+  ]
 }

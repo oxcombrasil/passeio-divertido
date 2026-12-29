@@ -26,5 +26,36 @@
   "whatsapp": "(11) 94785-2135",
   "telefone": "(11) 2605-2033",
   "fonte_link": "https://azulerosabrinquedos.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Desde 2007 no mesmo endereço da Mooca, a Azul e Rosa se dedica a brinquedos que ajudam a criança a crescer. Atende famílias, escolas e profissionais da educação.\nO catálogo é dividido por idade, de bebê até depois dos 9 anos, com brinquedos sensoriais, de madeira, jogos de lógica, fantoches e bonecas de pano inspiradas no folclore brasileiro.",
+  "atracoes": [
+    {
+      "titulo": "Bonecas do folclore",
+      "texto": "Feitas de pano.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Sensoriais",
+      "texto": "Texturas, cores e sons para os menores.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Lógica e robótica",
+      "texto": "Desafios para os maiores.",
+      "icone": "ciencia"
+    },
+    {
+      "titulo": "Artes e teatro",
+      "texto": "Tintas, música e fantoches.",
+      "icone": "foto"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Conte a idade e o que a criança gosta",
+      "texto": "A loja organiza os brinquedos por fase.",
+      "icone": "crianca",
+      "link": "https://azulerosabrinquedos.com.br/"
+    }
+  ]
 }

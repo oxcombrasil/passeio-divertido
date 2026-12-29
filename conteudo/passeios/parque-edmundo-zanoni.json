@@ -42,5 +42,43 @@
   "fonte_nome": "Prefeitura de Atibaia",
   "fonte_link": "https://atibaia.sp.gov.br/parque-edmundo-zanoni-recebe-reforma-em-banheiros-e-fraldario",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Em Atibaia, este parque de quase 39 mil metros quadrados tem um lago grande no meio, com patos, gansos e pedalinho. As árvores são altas, e a sombra é farta.\nÉ lugar de toalha no gramado, criança no parquinho e avô no banco. Em setembro, recebe a Festa das Flores e do Morango, a mais famosa da cidade.\nDá um bate e volta fácil, com a Pedra Grande de Atibaia no caminho para quem quiser esticar.",
+  "atracoes": [
+    {
+      "titulo": "Pedalinho",
+      "texto": "Uma volta no meio dos patos.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Viveiro de aves",
+      "texto": "Para ver os pássaros de perto.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Parquinho e gramados",
+      "texto": "Espaço para brincar e fazer piquenique.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Bosque",
+      "texto": "Árvores grandes e canteiros floridos.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Pedalinho é pago à parte",
+      "texto": "Confirme o preço no dia.",
+      "icone": "ingresso"
+    },
+    {
+      "titulo": "Em setembro tem festa",
+      "texto": "Nesse período a entrada é cobrada.",
+      "icone": "calendario"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Av. Horácio Neto, 1030, na Vila Loanda."
+  }
 }

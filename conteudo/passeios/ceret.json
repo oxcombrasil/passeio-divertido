@@ -38,5 +38,36 @@
   "fonte_nome": "Prefeitura de São Paulo",
   "fonte_link": "https://prefeitura.sp.gov.br/web/esportes/ceret",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O CERET é o parque onde a zona leste pratica esporte. Fica no Tatuapé, é da Prefeitura e tem quadras, playground, área verde e piscinas públicas.\nNos dias quentes, as piscinas são a grande atração. Elas abrem de terça a domingo e são gratuitas, mas pedem cadastro antes.\nMesmo sem nadar, dá para passar uma manhã inteira entre playground, bola e bicicleta.",
+  "atracoes": [
+    {
+      "titulo": "Piscinas públicas",
+      "texto": "De graça, com cadastro.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Quadras e campos",
+      "texto": "Leve a bola.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Playground e área verde",
+      "texto": "Para os menores.",
+      "icone": "crianca"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Faça o cadastro da piscina antes",
+      "texto": "Sem ele, não entra. Confira o que é pedido no site da Prefeitura.",
+      "icone": "ingresso",
+      "link": "https://prefeitura.sp.gov.br/web/esportes/ceret"
+    },
+    {
+      "titulo": "Piscina fecha às segundas",
+      "texto": "O parque abre todos os dias.",
+      "icone": "calendario"
+    }
+  ]
 }

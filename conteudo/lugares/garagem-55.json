@@ -28,5 +28,46 @@
   "instagram": "garagem55mooca",
   "whatsapp": "(11) 95041-0630",
   "fonte_link": "https://garagem55mooca.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Um espaço na Mooca com carros antigos, motos, boliche, palco e comida. O Garagem 55 foi pensado para a família ficar o dia todo.\nO Play Kids tem mais de 40 atrações, com lanchonete ao lado. Os adultos escolhem entre carne na parrilla, petisco de bar e show ao vivo.",
+  "atracoes": [
+    {
+      "titulo": "Museu de carros, motos e bicicletas",
+      "texto": "Modelos clássicos para ver de perto.",
+      "icone": "carro"
+    },
+    {
+      "titulo": "Play Kids",
+      "texto": "Mais de 40 atrações.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Boliche",
+      "texto": "Integrado à lanchonete.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Shows ao vivo",
+      "texto": "Rock, pop e sertanejo acústicos.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Só abre no fim de semana",
+      "texto": "Sexta a partir das 17h, sábado às 12h e domingo às 10h.",
+      "icone": "calendario",
+      "link": "https://garagem55mooca.com.br/"
+    },
+    {
+      "titulo": "Sábado tem feijoada",
+      "texto": "Com samba, das 12h às 15h.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Com crianças, prefira o domingo",
+      "texto": "A casa abre às 10h e fecha às 18h.",
+      "icone": "sol"
+    }
+  ]
 }

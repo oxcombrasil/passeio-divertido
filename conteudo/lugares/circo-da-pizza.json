@@ -25,5 +25,36 @@
   ],
   "noite": "dia_e_noite",
   "site": "circodapizza.com.br",
-  "instagram": "circodapizza"
+  "instagram": "circodapizza",
+  "sobre": "O salão imita os circos antigos, e as apresentações acontecem entre as mesas. A criança come com um olho no prato e outro no picadeiro.\nA massa descansa por 48 horas antes de ir ao forno. Nos fins de semana, a casa abre às 16h, horário ótimo para quem dorme cedo.",
+  "atracoes": [
+    {
+      "titulo": "Artistas de circo",
+      "texto": "Apresentações durante o jantar.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Clima de picadeiro",
+      "texto": "Cenário para muitas fotos.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Pizza",
+      "texto": "Massa de fermentação longa.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Vá às 16h no fim de semana",
+      "texto": "Costuma ser o melhor horário com crianças pequenas.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Pergunte a hora do show",
+      "texto": "E escolha a mesa perto da passagem.",
+      "icone": "ingresso"
+    }
+  ],
+  "fonte_consultada": "dez/2026"
 }

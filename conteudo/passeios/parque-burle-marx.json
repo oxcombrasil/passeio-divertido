@@ -41,5 +41,45 @@
   "fonte_nome": "Catraca Livre",
   "fonte_link": "https://catracalivre.com.br/agenda/parque-burle-marx-sp/",
   "fonte_data": "mai/2024",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Este parque era o jardim de uma casa. O paisagista Roberto Burle Marx desenhou tudo nos anos 1940 para o empresário Baby Pignatari, voltou para restaurar em 1991, e a cidade ganhou o parque em 1995.\nTem painéis e esculturas, espelhos d'água, palmeiras imperiais em fila e um gramado em xadrez que as crianças transformam em tabuleiro. Em volta, a Mata Atlântica é protegida.\nÉ mais silencioso do que os outros parques da cidade. Já foram vistas ali 164 espécies de animais, quase todas aves.",
+  "atracoes": [
+    {
+      "titulo": "Lago",
+      "texto": "Irerês, martins-pescadores e garças-brancas.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Jardins de Burle Marx",
+      "texto": "Formas e cores que parecem um desenho visto de cima.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Palmeiras imperiais",
+      "texto": "Altíssimas, boas para brincar de medir.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Mata Atlântica",
+      "texto": "Pau-brasil e palmito-jussara, duas árvores ameaçadas.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Passeio de contemplação",
+      "texto": "É um parque para andar devagar, mais do que para correr atrás de bola.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Atividades gratuitas",
+      "texto": "Nos fins de semana costuma ter ioga, aquarela e tai chi. Confirme pelo (11) 3746-7631.",
+      "icone": "calendario"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Av. Dona Helena Pereira de Moraes, 200.",
+    "estacionamento": "É pago: R$ 10 em dia útil e R$ 15 por duas horas no fim de semana."
+  },
+  "fonte_consultada": "dez/2026"
 }

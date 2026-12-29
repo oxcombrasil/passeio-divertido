@@ -44,5 +44,50 @@
   "fonte_nome": "Sesc São Paulo",
   "fonte_link": "https://www.sescsp.org.br/servicos-sesc-itaquera/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Sesc Itaquera é um parque inteiro, com mais de 200 mil metros quadrados de verde, horta e viveiro de plantas. A entrada é gratuita e aberta a todos.\nA Orquestra Mágica é um dos lugares mais divertidos: instrumentos gigantes que são também brinquedos para subir e escorregar. O Bichos da Mata segue a mesma ideia, com animais no lugar dos instrumentos.\nAs piscinas são outra história: só entra quem tem Credencial Plena do Sesc e exame em dia. Explique isso antes para a criança não se frustrar.",
+  "atracoes": [
+    {
+      "titulo": "Orquestra Mágica",
+      "texto": "Instrumentos enormes para escalar e escorregar.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Bichos da Mata",
+      "texto": "Brinquedos em forma de animais.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Horta e viveiro",
+      "texto": "Para ver de onde vêm os alimentos.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Programação",
+      "texto": "Shows, oficinas e esporte ao longo do mês.",
+      "icone": "calendario"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "De quarta a sexta é mais vazio",
+      "texto": "Fim de semana e feriado enchem. Chegue de manhã.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Comida no local",
+      "texto": "A unidade tem comedoria.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Segunda e terça não abre",
+      "texto": "Funciona de quarta a domingo, das 9h às 17h.",
+      "icone": "calendario",
+      "link": "https://www.sescsp.org.br/unidades/itaquera/"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Desça na estação Corinthians-Itaquera, da Linha 3-Vermelha e da Linha 11-Coral, e siga de ônibus.",
+    "estacionamento": "É pago e tem vagas limitadas."
+  }
 }

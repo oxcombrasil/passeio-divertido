@@ -27,5 +27,31 @@
   "telefone": "(11) 2359-9434",
   "email": "selectalivros@selectalivros.com.br",
   "fonte_link": "https://www.selectalivros.com.br",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A Selecta, na Mooca, tem um catálogo infantil variado: livro de banho, livro de pano, literatura, Bíblia infantil e livros de atividades.\nTambém vende papelaria criativa, com massa de modelar, EVA e kits de pintura. Resolve o presente e a tarde de chuva.",
+  "atracoes": [
+    {
+      "titulo": "Livros para bebês",
+      "texto": "De banho e de pano.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Livros de atividades",
+      "texto": "Enigmas, desafios e jogos.",
+      "icone": "ciencia"
+    },
+    {
+      "titulo": "Kits de arte",
+      "texto": "Tinta, EVA e massinha.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Só de segunda a sexta",
+      "texto": "Das 8h às 18h.",
+      "icone": "calendario",
+      "link": "https://www.selectalivros.com.br"
+    }
+  ]
 }

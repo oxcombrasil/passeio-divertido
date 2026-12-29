@@ -29,5 +29,31 @@
   "telefone": "(11) 3064-9664",
   "email": "site@livrariadatarde.com.br",
   "fonte_link": "https://www.livrariadatarde.com.br",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A Livraria da Tarde nasceu do sonho de dar a Pinheiros um lugar acolhedor e cheio de livros. A seção infantil é bem organizada: bebês, clássicos, histórias, livro-brinquedo e livros de atividades.\nAs crianças têm uma sala só para elas, e a Cafeteria da Tarde serve café, salgados e doces.",
+  "atracoes": [
+    {
+      "titulo": "Sala das crianças",
+      "texto": "Para ler sem pressa.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Livro-brinquedo",
+      "texto": "Para quem ainda não lê.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Cafeteria da Tarde",
+      "texto": "Doces, salgados e café.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Sábado até as 18h",
+      "texto": "Não abre aos domingos.",
+      "icone": "calendario",
+      "link": "https://www.livrariadatarde.com.br"
+    }
+  ]
 }

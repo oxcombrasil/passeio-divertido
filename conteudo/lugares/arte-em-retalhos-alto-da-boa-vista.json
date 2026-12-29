@@ -16,5 +16,31 @@
   "site": "www.arteemretalhos.com.br",
   "instagram": "arteemretalhos",
   "fonte_link": "https://www.arteemretalhos.com.br/unidades/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A Arte em Retalhos é ateliê, brinquedoteca e loja ao mesmo tempo, e funciona em São Paulo desde 1997. A ideia da casa é que brincar também é imaginar, criar e aprender.\nAs crianças participam de oficinas de arte e brincam em um espaço preparado para elas. A loja ajuda na hora do presente, e a equipe também faz festas e eventos.",
+  "atracoes": [
+    {
+      "titulo": "Oficinas de arte",
+      "texto": "Para criar com as próprias mãos.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Brinquedoteca",
+      "texto": "Espaço para brincar com outras crianças.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Loja de presentes",
+      "texto": "Brinquedos para levar.",
+      "icone": "ingresso"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Ligue antes",
+      "texto": "O site da loja está atualizando horários e serviços de cada unidade.",
+      "icone": "relogio",
+      "link": "https://www.arteemretalhos.com.br/unidades/"
+    }
+  ]
 }

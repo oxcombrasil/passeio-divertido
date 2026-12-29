@@ -37,5 +37,55 @@
   "telefone": "(11) 4022-7199",
   "fonte_nome": "Turismo de Itu",
   "fonte_link": "https://turismo.itu.sp.gov.br/exageros/",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Itu virou a cidade dos exageros por causa de uma piada. Nos anos 60, o humorista Simplício contava na televisão que tudo na terra dele era enorme. Os turistas foram conferir, e a cidade resolveu construir as coisas gigantes de verdade.\nNa praça, a criança encontra um xadrez, formigas, joaninhas e um interfone de tamanho absurdo, além de uma trena que virou escorregador. O próprio Simplício está sentado em um banco, esperando a foto.\nNo centro ficam o orelhão de sete metros, de 1973, e o semáforo gigante, que ainda funciona.",
+  "atracoes": [
+    {
+      "titulo": "Trena-escorregador",
+      "texto": "Brinquedo e piada ao mesmo tempo.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Xadrez gigante",
+      "texto": "Para mover as peças com o corpo todo.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Formigas e joaninhas enormes",
+      "texto": "Bichinhos que ficaram maiores do que a criança.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Orelhão de sete metros",
+      "texto": "Fica na Praça Padre Miguel, no centro.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Lojinhas",
+      "texto": "Lápis, borracha e chaveiro em tamanho exagerado, em volta da matriz.",
+      "icone": "ingresso"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "São dois lugares",
+      "texto": "A praça dos objetos fica na Vila Padre Bento. O orelhão e o semáforo, no centro.",
+      "icone": "carro",
+      "link": "https://turismo.itu.sp.gov.br/exageros/"
+    },
+    {
+      "titulo": "Fecha às segundas",
+      "texto": "De terça a domingo, vai só até as 16h45.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Explique o orelhão",
+      "texto": "Muita criança nunca viu um de tamanho normal.",
+      "icone": "estrela"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Rua José Maria dos Passos, 200, ao lado do Centro Esportivo Franco Montoro."
+  },
+  "fonte_consultada": "dez/2026"
 }

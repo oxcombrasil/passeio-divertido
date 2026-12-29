@@ -32,5 +32,46 @@
   "fonte_nome": "Prefeitura de São Paulo",
   "fonte_link": "https://educacao.sme.prefeitura.sp.gov.br/noticias/recreio-nas-ferias-esta-com-inscricoes-abertas-para-a-edicao-de-2027/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Recreio nas Férias é da Prefeitura e chega à 49ª edição em 2027. São 132 polos espalhados por todas as regiões, a maioria em CEUs, com brincadeira, esporte, arte e passeios durante mais de duas semanas.\nCrianças de 4 a 14 anos participam mesmo sem estudar na rede municipal. Café da manhã, almoço e lanche estão incluídos, e tudo é gratuito.\nOs grupos também saem para conhecer museus, parques, estádios e planetários. Em 2026 foram quase 2.400 passeios.",
+  "atracoes": [
+    {
+      "titulo": "Esporte e recreação",
+      "texto": "Jogos e brincadeiras todos os dias.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Passeios pela cidade",
+      "texto": "Museus, parques, estádios, bibliotecas e planetários.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Apresentações",
+      "texto": "Teatro, música e outras artes.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Três refeições",
+      "texto": "Café da manhã, almoço e lanche da tarde.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Leve estes documentos",
+      "texto": "RG do responsável, RG ou certidão da criança e comprovante de residência.",
+      "icone": "ingresso",
+      "link": "https://educacao.sme.prefeitura.sp.gov.br/noticias/recreio-nas-ferias-esta-com-inscricoes-abertas-para-a-edicao-de-2027/"
+    },
+    {
+      "titulo": "Para bebês",
+      "texto": "De 0 a 3 anos, só para quem já é matriculado na rede municipal, das 7h às 17h.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Inscreva-se logo",
+      "texto": "É presencial, em qualquer unidade da rede.",
+      "icone": "calendario"
+    }
+  ]
 }

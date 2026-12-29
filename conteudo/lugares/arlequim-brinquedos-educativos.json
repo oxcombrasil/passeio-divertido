@@ -25,5 +25,31 @@
   "whatsapp": "(11) 99480-2077",
   "telefone": "(11) 2671-8708",
   "fonte_link": "https://www.arlequimbrinquedos.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A Arlequim é uma loja de rua no Tatuapé para quem prefere brinquedo que dura. Tem peças de madeira e tecido, livros, jogos de tabuleiro e instrumentos musicais de verdade.\nOs temas ajudam na escolha do presente: bombeiro, dinossauro, espaço, pirata, princesa e unicórnio, entre outros.",
+  "atracoes": [
+    {
+      "titulo": "Instrumentos musicais",
+      "texto": "De corda, percussão e sopro.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Brinquedos por tema",
+      "texto": "Dinossauro, espaço, pirata e mais.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Jogos e quebra-cabeças",
+      "texto": "Para várias idades.",
+      "icone": "ciencia"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Só abre de segunda a sexta",
+      "texto": "Das 10h às 19h.",
+      "icone": "calendario",
+      "link": "https://www.arlequimbrinquedos.com.br/"
+    }
+  ]
 }

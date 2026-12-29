@@ -44,5 +44,36 @@
   "fonte_nome": "Sesc São Paulo",
   "fonte_link": "https://www.sescsp.org.br/editorial/servicos-sesc-interlagos/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Na beira da represa Billings, o Sesc Interlagos parece um sítio de férias dentro da cidade. Tem mata, trilha, viveiro e muito espaço para correr.\nO brinquedo mais comentado é o jacaré, um escorregador de cerca de 40 metros. Prepare-se para ouvir um \"de novo!\".\nA entrada é gratuita para todos. As piscinas ficam reservadas para quem tem Credencial Plena.",
+  "atracoes": [
+    {
+      "titulo": "Jacaré-escorregador",
+      "texto": "Cerca de 40 metros de comprimento.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Trilha até a represa",
+      "texto": "Caminhada pela mata até a Billings.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Viveiro",
+      "texto": "Plantas e aves para conhecer de perto.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Abre de quarta a domingo",
+      "texto": "E nos feriados, das 9h às 17h.",
+      "icone": "calendario",
+      "link": "https://www.sescsp.org.br/unidades/interlagos/"
+    },
+    {
+      "titulo": "Leve repelente e tênis",
+      "texto": "Boa parte do passeio é no meio do verde.",
+      "icone": "sol"
+    }
+  ]
 }

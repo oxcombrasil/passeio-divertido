@@ -39,5 +39,40 @@
   "fonte_nome": "Metrô de São Paulo",
   "fonte_link": "https://www.metro.sp.gov.br/sua-viagem/horarios/",
   "fonte_data": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "A Linha 17-Ouro abriu em 2026 e virou programa de família por um motivo simples: ela chega ao aeroporto de Congonhas. Criança que gosta de avião e de trem resolve as duas paixões no mesmo passeio.\nSão oito estações elevadas em 6,7 km de percurso. Na estação Aeroporto, um túnel de 60 metros leva direto ao saguão.\nPor enquanto, as viagens são gratuitas.",
+  "atracoes": [
+    {
+      "titulo": "Trem no alto",
+      "texto": "A avenida e os carros passam lá embaixo.",
+      "icone": "metro"
+    },
+    {
+      "titulo": "Aeroporto de Congonhas",
+      "texto": "Ver o painel de voos e o movimento das malas já é diversão.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Túnel até o saguão",
+      "texto": "60 metros entre a estação e o aeroporto.",
+      "icone": "raio"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Não abre aos domingos",
+      "texto": "De segunda a sábado, das 6h às 22h.",
+      "icone": "calendario",
+      "link": "https://www.metro.sp.gov.br/sua-viagem/horarios/"
+    },
+    {
+      "titulo": "Onde trocar de linha",
+      "texto": "Campo Belo liga com a Linha 5-Lilás, e Morumbi, com a Linha 9-Esmeralda.",
+      "icone": "metro"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Entre pela estação Morumbi, da Linha 9-Esmeralda, ou Campo Belo, da Linha 5-Lilás."
+  },
+  "fonte_consultada": "dez/2026"
 }

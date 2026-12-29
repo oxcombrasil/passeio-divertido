@@ -55,5 +55,41 @@
   "fonte_nome": "Museu do Café",
   "fonte_link": "https://www.museudocafe.org.br/visite",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": true
+  "fonte_incompleta": true,
+  "sobre": "No centro histórico de Santos, o palácio da antiga Bolsa do Café guarda a história do grão que mudou o Brasil. Era ali que se decidia o preço do café, em uma sala redonda com cadeiras de madeira em volta.\nO vitral no teto e as pinturas de Benedito Calixto fazem todo mundo olhar para cima. A exposição mostra o caminho do café, da plantação até o porto.\nDepois da visita, o cheiro da cafeteria chama os adultos. E a praia está a poucos minutos de carro.",
+  "atracoes": [
+    {
+      "titulo": "Salão do Pregão",
+      "texto": "A sala onde os corretores negociavam, com as cadeiras no lugar.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Vitral e pinturas de Calixto",
+      "texto": "Procure os detalhes de cada cena.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Do pé até a xícara",
+      "texto": "A exposição explica a viagem do café.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Cafeteria",
+      "texto": "Para os adultos, a melhor parte.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Sábado é grátis",
+      "texto": "Até 7 anos não paga em nenhum dia.",
+      "icone": "ingresso",
+      "link": "https://www.museudocafe.org.br/visite"
+    },
+    {
+      "titulo": "Combine com a praia",
+      "texto": "Museu de manhã e areia à tarde é um roteiro que funciona.",
+      "icone": "sol"
+    }
+  ]
 }

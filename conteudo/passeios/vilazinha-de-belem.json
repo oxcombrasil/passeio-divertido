@@ -29,5 +29,26 @@
   "fonte_nome": "São Paulo Secreto",
   "fonte_link": "https://saopaulosecreto.com/passeios-gratuitos-para-criancas-em-sp/",
   "fonte_data": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Um circuito de presépios e encenações conta a história do nascimento de Jesus, no Butantã, até 6 de janeiro, Dia de Reis.\nOs presépios podem ser vistos desde as 10h. As encenações começam às 18h, quando as luzes deixam tudo mais bonito, e a entrada é gratuita.",
+  "atracoes": [
+    {
+      "titulo": "Presépios",
+      "texto": "Das 10h às 22h.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Encenações",
+      "texto": "Das 18h às 22h.",
+      "icone": "lua"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Vá no fim da tarde",
+      "texto": "Dá para ver os presépios com calma e ficar para a encenação.",
+      "icone": "relogio"
+    }
+  ],
+  "fonte_consultada": "dez/2026"
 }

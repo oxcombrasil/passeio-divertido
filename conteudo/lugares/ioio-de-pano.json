@@ -16,5 +16,31 @@
   "instagram": "ioiodepano_",
   "whatsapp": "(11) 92066-6988",
   "fonte_link": "https://www.ioiodepano.com.br/pagina/sobre-nos.html",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A Ioiô de Pano nasceu em 2020, criada por uma mãe e inspirada pela maternidade. A loja escolhe peças de madeira, papel e tecido, de preferência de fabricantes brasileiros.\nA ideia é a brincadeira livre: menos botão, mais imaginação. A loja fica dentro do Santo Mercado, em Santo Amaro.",
+  "atracoes": [
+    {
+      "titulo": "Para fazer de conta",
+      "texto": "Brinquedos para inventar histórias.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Para construir",
+      "texto": "Blocos e peças de encaixe.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Para ler e desenhar",
+      "texto": "Livros e papelaria.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Marcas brasileiras",
+      "texto": "Um presente diferente do que se acha no shopping.",
+      "icone": "estrela",
+      "link": "https://www.ioiodepano.com.br/pagina/sobre-nos.html"
+    }
+  ]
 }

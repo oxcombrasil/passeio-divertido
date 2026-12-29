@@ -47,5 +47,36 @@
   "fonte_nome": "KGV Granja Viana",
   "fonte_link": "https://kgvracetracks.com/granja-viana",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": true
+  "fonte_incompleta": true,
+  "sobre": "No Kartódromo Granja Viana, criança também pilota. A pista infantil tem kart elétrico para quem tem de 3 a 6 anos e kart a combustão para quem tem de 7 a 12.\nEnquanto isso, na pista principal, correm adultos e pilotos de campeonato. Só de assistir às curvas e ao barulho dos motores, muita criança já fica feliz.\nFica em Cotia, perto de outros passeios da Raposo Tavares.",
+  "atracoes": [
+    {
+      "titulo": "Kart elétrico",
+      "texto": "Para pequenos pilotos de 3 a 6 anos.",
+      "icone": "carro"
+    },
+    {
+      "titulo": "Kart infantil a combustão",
+      "texto": "De 7 a 12 anos.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Pista principal",
+      "texto": "A partir de 13 anos e 1,55 m. Os outros assistem.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Confira a agenda da pista infantil",
+      "texto": "Ela tem dias e horários próprios.",
+      "icone": "calendario",
+      "link": "https://kgvracetracks.com/granja-viana"
+    },
+    {
+      "titulo": "Tênis fechado e cabelo preso",
+      "texto": "Regra básica de segurança para pilotar.",
+      "icone": "crianca"
+    }
+  ]
 }

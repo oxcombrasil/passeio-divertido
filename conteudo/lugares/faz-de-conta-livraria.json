@@ -28,5 +28,23 @@
   "telefone": "(11) 2373-9006",
   "email": "fazdecontalivraria@gmail.com",
   "fonte_link": "https://livrariafazdeconta.lojavirtualnuvem.com.br",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "No Bixiga, a Faz de Conta é uma livraria dedicada aos livros ilustrados, daqueles em que a imagem conta metade da história.\nTem café e um espaço para sentar e ler junto. Fica na Rua Treze de Maio, 515, a rua das cantinas.",
+  "atracoes": [
+    {
+      "titulo": "Livros ilustrados",
+      "texto": "Para ler e para olhar.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Espaço de leitura",
+      "texto": "Um canto para experimentar antes de levar.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Café",
+      "texto": "Para esticar a visita.",
+      "icone": "comida"
+    }
+  ]
 }

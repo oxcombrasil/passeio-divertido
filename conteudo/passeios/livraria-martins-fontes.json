@@ -19,7 +19,7 @@
   "lugar": "coberto",
   "idade_min": 0,
   "idade_max": 14,
-  "horario": "Segunda a sábado, 8h às 23h. Domingo e feriado, 9h às 22h",
+  "horario": "Segunda a sábado, 8h às 22h. Domingo e feriado, 9h às 21h",
   "confirmar_horario": false,
   "dias": [
     "dom",
@@ -39,5 +39,35 @@
   "telefone": "(11) 2167-9900",
   "fonte_nome": "Livraria Martins Fontes",
   "fonte_link": "https://www.martinsfontespaulista.com.br/institucional/nossas-lojas",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "São andares de livros na Avenida Paulista, com um acervo que passa de 700 mil títulos, entre nacionais e importados. A criança pode sentar, folhear e escolher com calma.\nÉ uma boa parada entre um museu e outro: tem café e não se paga para entrar.\nCombine antes que cada um escolhe um livro. O passeio dura mais e termina com uma história nova na mochila.",
+  "atracoes": [
+    {
+      "titulo": "Livros infantis",
+      "texto": "Dos primeiros livrinhos aos romances para adolescentes.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Café Mestiço",
+      "texto": "Fica junto da loja da Paulista.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Importados e discos",
+      "texto": "Livros em outras línguas e vinis para os mais velhos.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Horário",
+      "texto": "Segunda a sábado, das 8h às 22h. Domingo e feriado, das 9h às 21h.",
+      "icone": "relogio",
+      "link": "https://www.martinsfontespaulista.com.br/institucional/nossas-lojas"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Av. Paulista, 509."
+  },
+  "fonte_consultada": "dez/2026"
 }

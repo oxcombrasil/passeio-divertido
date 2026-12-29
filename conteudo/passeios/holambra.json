@@ -48,5 +48,51 @@
   "telefone": "(19) 3802-4245",
   "fonte_nome": "Moinho Povos Unidos",
   "fonte_link": "https://moinhopovosunidos.com.br",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Holambra foi fundada por holandeses e é a cidade das flores. As casas têm fachada de conto, as confeitarias servem torta e o moinho aparece de longe.\nO Moinho Povos Unidos tem 38,5 metros e é o mais alto da América Latina, segundo os responsáveis. Um arquiteto holandês fez o projeto, e cada pá mede 12 metros. Dos dez andares, cinco são abertos à visita, mais o deck.\nO resto do passeio é andar, comer e tirar foto entre canteiros floridos.",
+  "atracoes": [
+    {
+      "titulo": "Subida no moinho",
+      "texto": "Cinco andares e um deck com vista. Nos fins de semana, o moleiro está lá.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Flores por toda a cidade",
+      "texto": "Canteiros e lojas de plantas.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Doces holandeses",
+      "texto": "A pausa mais esperada do dia.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Lojinha do moinho",
+      "texto": "A renda ajuda a conservar o prédio.",
+      "icone": "ingresso"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Só tem escada",
+      "texto": "Não há elevador. Com bebê, melhor levar canguru do que carrinho.",
+      "icone": "crianca",
+      "link": "https://moinhopovosunidos.com.br"
+    },
+    {
+      "titulo": "Fecha segunda e terça",
+      "texto": "Abre de quarta a domingo e em feriado, das 10h às 17h.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Menores de 10 anos não pagam",
+      "texto": "Leve um documento.",
+      "icone": "ingresso"
+    }
+  ],
+  "como_chegar": {
+    "carro": "Fica a cerca de duas horas da capital.",
+    "estacionamento": "O estacionamento na praça do moinho é gratuito."
+  },
+  "fonte_consultada": "dez/2026"
 }

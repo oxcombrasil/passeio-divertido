@@ -17,5 +17,31 @@
   "instagram": "quintaldoespeto",
   "telefone": "(11) 5095-6565",
   "fonte_link": "https://quintaldoespeto.com.br/unidades",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Mais da metade da casa é jardim. No Quintal do Espeto de Perdizes, os espetinhos vêm com música ao vivo, árvores e um espaço para as crianças.\nO clima é de churrasco de domingo, sem precisar acender o fogo.",
+  "atracoes": [
+    {
+      "titulo": "Espaço kids",
+      "texto": "Para brincar perto da mesa.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Jardim grande",
+      "texto": "Mesas entre as árvores.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Música ao vivo",
+      "texto": "Todos os dias.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Veja a programação antes",
+      "texto": "O estilo da música muda, e o som pode ser alto para bebês.",
+      "icone": "calendario",
+      "link": "https://quintaldoespeto.com.br/unidades"
+    }
+  ]
 }

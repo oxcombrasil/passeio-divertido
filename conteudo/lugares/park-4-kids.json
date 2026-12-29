@@ -26,5 +26,46 @@
   "instagram": "park4kids",
   "whatsapp": "(11) 94155-5227",
   "fonte_link": "https://www.park4kids.com.br",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "O Park 4 Kids é um parque coberto com um restaurante dentro, em Santana. Os adultos almoçam à la carte, e as crianças têm arvorismo, tirolesa, quadra e brinquedão, com monitores.\nO espaço é todo plano, fácil para carrinho. Bebês têm área própria, com berço, trocador e cadeira de amamentação.",
+  "atracoes": [
+    {
+      "titulo": "Tirolesa e arvorismo",
+      "texto": "Em lugar coberto.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Brinquedão e escorregador gigante",
+      "texto": "Com piscina de bolinhas.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Quadra de futebol e cama elástica",
+      "texto": "Para os que não param.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Área de bebês",
+      "texto": "Berço, trocador e cantinho de amamentação.",
+      "icone": "crianca"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Quem paga",
+      "texto": "A criança de 2 a 16 anos, por hora. Adulto e bebê com menos de 2 anos não pagam. Há pacote de 3 horas. Confirme o valor com a casa.",
+      "icone": "ingresso",
+      "link": "https://www.park4kids.com.br"
+    },
+    {
+      "titulo": "Estacionamento",
+      "texto": "Ao lado, por R$ 25, sem manobrista.",
+      "icone": "carro"
+    },
+    {
+      "titulo": "Grupo de mais de 10",
+      "texto": "Reserve pelo WhatsApp.",
+      "icone": "calendario"
+    }
+  ]
 }

@@ -28,5 +28,26 @@
   "instagram": "livrariadavila",
   "telefone": "(11) 3814-5811",
   "fonte_link": "https://www.livrariadavila.com.br/institucional/lojas",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A Livraria da Vila tem várias lojas em São Paulo e no interior.\nA loja da Rua Fradique Coutinho, na Vila Madalena, tem espaço para as crianças, livros, jogos educativos e brinquedos. Dá para juntar com o Beco do Batman, no mesmo bairro.",
+  "atracoes": [
+    {
+      "titulo": "Espaço infantil",
+      "texto": "Para ler e brincar.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Jogos e brinquedos",
+      "texto": "Além dos livros.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Abre todos os dias",
+      "texto": "Sábado e domingo, das 10h às 20h.",
+      "icone": "relogio",
+      "link": "https://www.livrariadavila.com.br/institucional/lojas"
+    }
+  ]
 }

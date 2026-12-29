@@ -26,5 +26,36 @@
   "observacao": "Entrada até meia hora antes de fechar. Com 2 anos, só acompanhado.",
   "site": "www.rihappy.com.br/divertudo/bourbon",
   "fonte_link": "https://www.rihappy.com.br/divertudo/bourbon",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "O Divertudo é um espaço de recreação dentro da loja Ri Happy. São minivilas de faz de conta, escorregadores, brinquedões e piscina de bolinhas.\nDe 3 a 9 anos, a criança pode brincar sozinha, enquanto o responsável fica por perto. Com 2 anos, um adulto entra junto.\nÉ um respiro no meio das compras e uma boa saída para dia de chuva.",
+  "atracoes": [
+    {
+      "titulo": "Minivilas",
+      "texto": "Casinhas temáticas para brincar de faz de conta.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Piscina de bolinhas",
+      "texto": "A preferida dos menores.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Brinquedão e escorregadores",
+      "texto": "Para subir, atravessar e descer.",
+      "icone": "raio"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Pergunte o preço na loja",
+      "texto": "O valor e os pacotes mudam em cada unidade.",
+      "icone": "ingresso",
+      "link": "https://www.rihappy.com.br/divertudo"
+    },
+    {
+      "titulo": "O adulto não pode sair",
+      "texto": "É preciso ter mais de 18 anos e ficar perto do espaço.",
+      "icone": "crianca"
+    }
+  ]
 }

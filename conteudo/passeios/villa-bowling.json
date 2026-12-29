@@ -43,5 +43,44 @@
   "fonte_nome": "Villa Bowling",
   "fonte_link": "https://villabowling.com.br/unidades-e-valores/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Boliche é um dos poucos jogos em que neto e avó competem de igual para igual. No Villa Bowling, cada pista recebe até seis pessoas e é cobrada por hora, então quanto mais gente, menos cada um paga.\nA unidade da Vila Olímpia funciona por ordem de chegada. Há outras duas na cidade, no West Plaza e no Center Norte, com valores um pouco menores.\nUma hora costuma bastar para uma partida em família.",
+  "atracoes": [
+    {
+      "titulo": "Pista só da família",
+      "texto": "Até seis jogadores.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Placar na tela",
+      "texto": "A criança acompanha e aprende a somar.",
+      "icone": "ciencia"
+    },
+    {
+      "titulo": "Lanche ao lado",
+      "texto": "A casa também serve comida.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Vá de dia e no meio da semana",
+      "texto": "Até as 18h, de segunda a sexta, custa R$ 278 a hora. À noite e no fim de semana, até R$ 398.",
+      "icone": "ingresso",
+      "link": "https://villabowling.com.br/unidades-e-valores/"
+    },
+    {
+      "titulo": "Leve meia",
+      "texto": "O sapato de boliche é obrigatório e custa R$ 12 por pessoa.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Outras unidades",
+      "texto": "No West Plaza e no Center Norte, a hora vai de R$ 236 a R$ 326. O Center Norte aceita reserva pela internet.",
+      "icone": "carro"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Rua Olimpíadas, 360."
+  }
 }

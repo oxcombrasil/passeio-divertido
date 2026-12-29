@@ -26,5 +26,29 @@
   "noite": "dia",
   "site": "www.babatchu.com.br",
   "instagram": "babatchu",
-  "whatsapp": "(11) 96284-5341"
+  "whatsapp": "(11) 96284-5341",
+  "sobre": "A Babatchu é uma loja de brinquedos que parece casa de avó: 800 metros quadrados, com árvores frutíferas no terreno e mais de 10 mil brinquedos.\nA criança brinca enquanto os adultos escolhem. A casa também tem oficinas, eventos, livros e café, então a visita rápida costuma ficar comprida.",
+  "atracoes": [
+    {
+      "titulo": "Cantos para brincar",
+      "texto": "Espalhados pelo sobrado.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Mais de 10 mil brinquedos",
+      "texto": "Com foco nos educativos.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Oficinas e eventos",
+      "texto": "Veja a agenda da casa.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Árvores frutíferas",
+      "texto": "Um quintal no meio da cidade.",
+      "icone": "sol"
+    }
+  ],
+  "fonte_consultada": "dez/2026"
 }

@@ -43,5 +43,50 @@
   "fonte_nome": "Museu da Língua Portuguesa",
   "fonte_link": "https://www.museudalinguaportuguesa.org.br/vem-ai-estacao-ferias-do-museu-da-lingua-portuguesa-entre-9-e-24-de-janeiro/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Nas férias, o pátio do Museu da Língua Portuguesa vira lugar de brincar. Em 2027, o tema é Os caminhos que não estão no papel, e as crianças desenham mapas da própria vida, inventam trajetos e aprendem jogos de outros países que falam português.\nAs atividades são de graça e não pedem inscrição. A programação é indicada para quem tem de 4 a 14 anos, e os adultos entram junto em algumas delas.\nAproveite para visitar o museu no mesmo dia. Às terças, ele também é gratuito.",
+  "atracoes": [
+    {
+      "titulo": "Cartografias de Si",
+      "texto": "Fazer um mapa com a própria história.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Brincadeiras Africanas",
+      "texto": "Jogos de países africanos que falam português.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Travessias",
+      "texto": "Crianças e adultos constroem caminhos com o corpo.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Cidade Brinquedo",
+      "texto": "Espetáculo do Grupo Esparrama, dia 16 de janeiro, às 14h, no Pátio B.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Viajando de Trem",
+      "texto": "Espetáculo da Formiga Balão, dia 23 de janeiro, às 14h, na Praça da Língua.",
+      "icone": "metro"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Horário das oficinas",
+      "texto": "De terça a sexta, às 10h, 11h, 14h e 15h. No fim de semana, às 11h e às 14h.",
+      "icone": "relogio",
+      "link": "https://www.museudalinguaportuguesa.org.br/vem-ai-estacao-ferias-do-museu-da-lingua-portuguesa-entre-9-e-24-de-janeiro/"
+    },
+    {
+      "titulo": "Senha só para um espetáculo",
+      "texto": "Viajando de Trem tem ingresso gratuito na bilheteria, uma hora antes.",
+      "icone": "ingresso"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Desça na Estação da Luz, das linhas 1-Azul e 4-Amarela do metrô e 7-Rubi e 11-Coral de trem.",
+    "estacionamento": "Os conveniados do museu custam de R$ 15 a R$ 18 por três horas."
+  }
 }

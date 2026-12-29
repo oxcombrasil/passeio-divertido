@@ -31,5 +31,31 @@
   "whatsapp": "(11) 91015-0156",
   "telefone": "(11) 3138-0250",
   "fonte_link": "https://www.livrariamegafauna.com.br",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A Megafauna fica no Edifício Copan, o prédio em forma de onda desenhado por Oscar Niemeyer. Entre as estantes, há uma seleção de livros infantis e juvenis.\nA livraria organiza eventos ao longo do ano, como o Festival Poesia no Centro.",
+  "atracoes": [
+    {
+      "titulo": "Seleção infantil e juvenil",
+      "texto": "Títulos escolhidos com cuidado.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "O Copan",
+      "texto": "O prédio em forma de onda, para ver de perto.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Eventos",
+      "texto": "Leituras e lançamentos.",
+      "icone": "calendario"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Recesso de fim de ano",
+      "texto": "De 30 de dezembro a 4 de janeiro.",
+      "icone": "calendario",
+      "link": "https://www.livrariamegafauna.com.br"
+    }
+  ]
 }

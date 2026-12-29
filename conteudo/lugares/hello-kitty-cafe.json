@@ -28,5 +28,26 @@
   "site": "eatasia.com.br",
   "instagram": "eatasiabr",
   "fonte_link": "https://eatasia.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Bem na Praça da Liberdade, do lado da feira, o café da Hello Kitty serve doces e bebidas com a personagem.\nNo mesmo lugar funciona o Eat Asia, com guioza, yakissoba, temaki e hambúrguer. Um quer doce, o outro quer almoço, e os dois ficam contentes.",
+  "atracoes": [
+    {
+      "titulo": "Doces da Hello Kitty",
+      "texto": "Para fotografar antes de comer.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Comida asiática",
+      "texto": "Guioza, yakissoba, sushi e poke.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "No domingo, vá cedo",
+      "texto": "A praça enche por causa da feira. Abre às 10h.",
+      "icone": "relogio",
+      "link": "https://eatasia.com.br/"
+    }
+  ]
 }

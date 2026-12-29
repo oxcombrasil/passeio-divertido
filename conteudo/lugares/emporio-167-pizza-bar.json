@@ -26,5 +26,31 @@
   "instagram": "emporio_167",
   "telefone": "(11) 2606-0167",
   "fonte_link": "https://www.emporio167pizzabar.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Pizza para todos e quatro ambientes para brincar, com monitores todos os dias, até em dia de semana. Este é o ponto forte do Empório 167, na Mooca.\nA casa abre só à noite e aceita reserva para aniversários e encontros.",
+  "atracoes": [
+    {
+      "titulo": "Quatro ambientes kids",
+      "texto": "Espaço amplo, com brincadeiras diferentes.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Monitores todos os dias",
+      "texto": "Para os adultos jantarem com calma.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Pizzas",
+      "texto": "O forte do cardápio.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Chegue às 18h",
+      "texto": "É quando a casa abre.",
+      "icone": "relogio",
+      "link": "https://www.emporio167pizzabar.com.br/"
+    }
+  ]
 }

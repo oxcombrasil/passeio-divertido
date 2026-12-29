@@ -28,5 +28,31 @@
   "instagram": "panapana_livraria_infantil",
   "telefone": "(11) 91463-7786",
   "fonte_link": "https://www.livrariapanapana.com.br",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Panapaná é o nome dado a um bando de borboletas, e a livraria é leve assim. Só tem livros infantis e brinquedos educativos, escolhidos a dedo.\nA agenda cultural tem oficinas presenciais e pela internet. Quem compra livros de autores parceiros pode receber um vídeo com dedicatória para a criança.",
+  "atracoes": [
+    {
+      "titulo": "Oficinas",
+      "texto": "Confira a agenda da casa.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Vídeo do autor",
+      "texto": "Uma dedicatória gravada para a criança.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Brinquedos educativos",
+      "texto": "Junto com os livros.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Dá para fazer aniversário lá",
+      "texto": "O espaço recebe festas infantis e workshops.",
+      "icone": "estrela",
+      "link": "https://www.livrariapanapana.com.br"
+    }
+  ]
 }

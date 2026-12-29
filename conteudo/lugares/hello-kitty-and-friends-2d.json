@@ -25,5 +25,36 @@
   "site": "eatasia.com.br",
   "instagram": "hellokitty2d_eatasia",
   "fonte_link": "https://eatasia.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "O restaurante foi pintado à mão em preto e branco, com traço de desenho. Parece que a família entrou em uma página de gibi, junto com a Hello Kitty e os amigos.\nO cardápio tem pratos quentes e frios, opções infantis, bebidas sem álcool e sobremesas.",
+  "atracoes": [
+    {
+      "titulo": "Salão desenhado",
+      "texto": "A brincadeira é parecer um desenho na foto.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Hello Kitty e amigos",
+      "texto": "Os personagens estão por toda parte.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Opções infantis",
+      "texto": "Pratos pensados para os pequenos.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Vá com roupa colorida",
+      "texto": "Ela se destaca no cenário em preto e branco.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Abre às 12h",
+      "texto": "Sábado e domingo, às 11h.",
+      "icone": "relogio",
+      "link": "https://eatasia.com.br/"
+    }
+  ]
 }

@@ -25,5 +25,36 @@
   "site": "www.bario.com.br",
   "instagram": "bario_bar",
   "fonte_link": "https://www.bario.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "O Bário é um bar de fliperama que se apresenta como o maior do tipo na América Latina. São mais de cem atrações, entre pinball, simuladores, fliperamas e sinuca.\nÉ aquele passeio em que os pais ficam mais animados do que os filhos. Mostre como se jogava antes do celular e deixe a criança tentar bater o seu recorde.\nComo é um bar, o melhor horário com crianças é a tarde de sábado ou de domingo.",
+  "atracoes": [
+    {
+      "titulo": "Pinball",
+      "texto": "Bolinha de metal, luz e barulho.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Fliperamas clássicos",
+      "texto": "Jogos que os pais conhecem de cor.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Simuladores e sinuca",
+      "texto": "Para variar entre uma partida e outra.",
+      "icone": "carro"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Vá à tarde no fim de semana",
+      "texto": "Abre às 12h no sábado e às 15h no domingo. À noite o clima é de bar.",
+      "icone": "relogio",
+      "link": "https://www.bario.com.br/"
+    },
+    {
+      "titulo": "Pergunte sobre idade mínima",
+      "texto": "A regra pode mudar conforme o horário e o evento.",
+      "icone": "crianca"
+    }
+  ]
 }

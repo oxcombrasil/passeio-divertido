@@ -55,5 +55,41 @@
   "fonte_nome": "Sesc São Paulo",
   "fonte_link": "https://www.sescsp.org.br/sesc-pinheiros-servicos/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Um prédio de vários andares em que cada porta leva a uma coisa diferente: exposição, teatro, brincadeira, comida e biblioteca. O Sesc Pinheiros resolve uma tarde inteira sem sair do lugar.\nAs crianças têm espaço próprio para brincar e programação de oficinas nos fins de semana. Entrar é gratuito, e só alguns espetáculos são pagos.\nFunciona com chuva, com calor e até à noite, porque abre até as 22h nos dias de semana.",
+  "atracoes": [
+    {
+      "titulo": "Espaço para brincar",
+      "texto": "Feito para crianças pequenas com seus adultos.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Oficinas",
+      "texto": "Arte, corpo e invenção, com temas que mudam sempre.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Exposições",
+      "texto": "Gratuitas, com temas que mudam ao longo do ano.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Teatro infantil",
+      "texto": "Espetáculos com preço popular.",
+      "icone": "lua"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Veja a programação do dia",
+      "texto": "O que muda de uma semana para outra é justamente o melhor.",
+      "icone": "calendario",
+      "link": "https://www.sescsp.org.br/unidades/pinheiros/"
+    },
+    {
+      "titulo": "Fecha às segundas",
+      "texto": "Domingo e feriado, até as 18h30.",
+      "icone": "relogio"
+    }
+  ]
 }

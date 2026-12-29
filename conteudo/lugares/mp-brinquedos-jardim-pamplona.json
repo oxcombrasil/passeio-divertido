@@ -27,5 +27,28 @@
   "whatsapp": "(11) 97133-1195",
   "telefone": "(11) 3051-3779",
   "fonte_link": "https://www.mpbrinquedos.com.br",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A MP Brinquedos existe em São Paulo desde 1968.\nTem de tudo um pouco: brinquedos para bebês, educativos, de madeira, esportivos, bonecos, quebra-cabeças, LEGO, Playmobil, fantasias, patinetes e até lembrancinhas de festa.",
+  "atracoes": [
+    {
+      "titulo": "LEGO e Playmobil",
+      "texto": "Os clássicos de montar e inventar histórias.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Bebês e educativos",
+      "texto": "Também de madeira.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Fantasias e festa",
+      "texto": "Lembrancinhas e acessórios.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Bicicletas e patinetes",
+      "texto": "E miniveículos elétricos.",
+      "icone": "carro"
+    }
+  ]
 }

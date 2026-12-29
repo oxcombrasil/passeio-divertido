@@ -27,5 +27,28 @@
   "whatsapp": "(11) 94825-0496",
   "telefone": "(11) 3813-6533",
   "fonte_link": "https://www.trendsbrinquedos.com.br/pagina/sobre-nos.html",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A Trends vende brinquedos há mais de 23 anos e escolhe os produtos um a um, entre nacionais e importados. Segundo a loja, os itens são testados antes da venda.\nTem bebê reborn, bonecas, LEGO, jogos, pelúcias, brinquedos educativos e miniveículos, tudo organizado por idade. Muitos já vêm com pilha, detalhe que salva a manhã de aniversário.",
+  "atracoes": [
+    {
+      "titulo": "LEGO e jogos",
+      "texto": "Para montar e jogar em família.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Bonecas e reborn",
+      "texto": "De vários tamanhos.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Educativos",
+      "texto": "Separados por idade.",
+      "icone": "ciencia"
+    },
+    {
+      "titulo": "Miniveículos",
+      "texto": "Para dirigir de verdade no quintal.",
+      "icone": "carro"
+    }
+  ]
 }

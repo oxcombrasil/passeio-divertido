@@ -28,5 +28,36 @@
   "telefone": "(11) 5096-6548",
   "email": "jogasampasp@gmail.com",
   "fonte_link": "https://www.jogasampa.com.br/pagina/quem-somos.html",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A JogaSampa começou em 2006 como uma organização sem fins lucrativos, para juntar gente que gosta de jogo de tabuleiro. Fez mais de 300 eventos pela cidade antes de abrir a própria casa, em 2018.\nO melhor é que dá para jogar de graça. São mais de 300 jogos no acervo, e quem gostar pode comprar o seu.",
+  "atracoes": [
+    {
+      "titulo": "Mais de 300 jogos para testar",
+      "texto": "Sem pagar nada.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Eventos e jogatinas",
+      "texto": "Encontros abertos na sede.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Loja",
+      "texto": "Para levar o preferido para casa.",
+      "icone": "ingresso"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Abre de terça a domingo",
+      "texto": "Das 13h às 20h.",
+      "icone": "relogio",
+      "link": "https://www.jogasampa.com.br/pagina/quem-somos.html"
+    },
+    {
+      "titulo": "Diga a idade das crianças",
+      "texto": "Facilita achar o jogo certo.",
+      "icone": "crianca"
+    }
+  ]
 }

@@ -26,5 +26,41 @@
   "telefone": "(11) 3063-2070",
   "email": "contato@fanhour.com.br",
   "fonte_link": "https://fanhour.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Hambúrguer de um lado, videogame do outro. A Fan Hour, em Pinheiros, tem consoles originais, dos antigos aos atuais, mais de 75 jogos de tabuleiro e karaokê.\nNão se paga para entrar. Quem quiser jogar paga um valor por pessoa. Um bom programa para mostrar aos filhos os jogos da sua infância.",
+  "atracoes": [
+    {
+      "titulo": "Videogames de várias épocas",
+      "texto": "Nos aparelhos originais.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Mais de 75 jogos de tabuleiro",
+      "texto": "Para a família inteira.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Karaokê",
+      "texto": "Escolha a música antes.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Hambúrgueres",
+      "texto": "Com opções veganas.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Sábado e domingo às 13h",
+      "texto": "É o melhor horário com crianças. Reserve antes.",
+      "icone": "relogio",
+      "link": "https://fanhour.com.br/"
+    },
+    {
+      "titulo": "Segunda não abre",
+      "texto": "E a cozinha fecha meia hora antes da casa.",
+      "icone": "calendario"
+    }
+  ]
 }

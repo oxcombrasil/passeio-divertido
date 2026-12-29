@@ -44,5 +44,40 @@
   "fonte_nome": "Prefeitura de Campinas",
   "fonte_link": "https://campinas.sp.gov.br/noticias/parques-e-bosques-de-campinas-sao-opcoes-de-lazer-nas-ferias-108500",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Os campineiros chamam a Lagoa do Taquaral de praia da cidade, e dá para entender. O nome oficial é Parque Portugal, e a volta pela lagoa junta gente correndo, pedalando e fazendo piquenique.\nNo meio da água fica uma caravela, réplica dos barcos que trouxeram os portugueses. Para as crianças, é um navio pirata esperando por elas.\nO pedalinho é outra atração antiga. Entre um passeio e outro, sobra gramado para brincar.",
+  "atracoes": [
+    {
+      "titulo": "Caravela",
+      "texto": "Uma réplica na lagoa.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Pedalinho",
+      "texto": "Pago à parte.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Volta na lagoa",
+      "texto": "Para caminhar, correr ou pedalar.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Gramados",
+      "texto": "Bons para piquenique.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Ligue antes para confirmar",
+      "texto": "Caravela e pedalinho podem parar para manutenção.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Abre cedo",
+      "texto": "Todos os dias, das 6h às 21h.",
+      "icone": "calendario"
+    }
+  ]
 }

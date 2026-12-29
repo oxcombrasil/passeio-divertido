@@ -27,5 +27,31 @@
   "instagram": "euamomundoanimal",
   "telefone": "(11) 94043-1256",
   "fonte_link": "https://www.euamomundoanimal.com.br/ipiranga",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Folhagem no teto, bancos de estampa de bicho, madeira e som de selva. O Mundo Animal muda a decoração conforme a época do ano, então dá para voltar e achar coisas novas.\nO cardápio tem mini-hambúrguer, massas, porções e rodízio de pizza. O combo infantil vem com um brinquedo para colecionar.",
+  "atracoes": [
+    {
+      "titulo": "Decoração de selva",
+      "texto": "Procure os animais escondidos.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Combo Alegria da Selva",
+      "texto": "Vem com brinquedo.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Torre de batata e mini-hambúrguer",
+      "texto": "Para dividir.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "No fim de semana abre às 12h",
+      "texto": "De segunda a quinta, só a partir das 18h.",
+      "icone": "relogio",
+      "link": "https://www.euamomundoanimal.com.br/ipiranga"
+    }
+  ]
 }

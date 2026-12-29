@@ -35,5 +35,41 @@
   "fonte_nome": "Prefeitura de Embu das Artes",
   "fonte_link": "https://cidadeembudasartes.sp.gov.br/turismo/feira-de-artes/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Embu das Artes ganhou esse nome por causa dos artistas que se instalaram ali. Nos fins de semana, as ruas do centro histórico se enchem de quadros, couro, madeira, livros usados e comida.\nPara a criança, a graça é ver as coisas sendo feitas e escolher uma lembrança pequena com o próprio dinheiro. As ruas são de pedestres e cheias de cor.\nO Museu de Arte Sacra, com o antigo convento dos jesuítas, fica no meio da feira.",
+  "atracoes": [
+    {
+      "titulo": "Artesãos trabalhando",
+      "texto": "Pergunte como a peça é feita.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Livraria Assis",
+      "texto": "Livros novos e usados, na Travessa Tibiriçá, das 9h30 às 16h30.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Largo dos Jesuítas",
+      "texto": "A praça em frente ao Museu de Arte Sacra, boa para uma pausa.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Comidinhas",
+      "texto": "Doces, salgados e cafés pelo caminho.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Chegue cedo",
+      "texto": "No meio da tarde as ruas ficam cheias e difíceis para carrinho.",
+      "icone": "relogio",
+      "link": "https://cidadeembudasartes.sp.gov.br/turismo/feira-de-artes/"
+    },
+    {
+      "titulo": "Combine um valor",
+      "texto": "Dar um dinheirinho para a criança escolher vira parte do passeio.",
+      "icone": "ingresso"
+    }
+  ]
 }

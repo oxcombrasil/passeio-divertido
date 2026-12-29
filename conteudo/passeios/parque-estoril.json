@@ -51,5 +51,49 @@
   "fonte_nome": "Turismo de São Bernardo",
   "fonte_link": "https://turismosaobernardo.com.br/parque-estoril-natureza-lazer-e-preservacao-em-sao-bernardo-do-campo/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "À beira da represa Billings, o Parque Estoril existe desde 1955 e guarda 373 mil metros quadrados, quase tudo Mata Atlântica. É um dos passeios de natureza mais tradicionais do ABC.\nO zoológico fica lá dentro e já está incluído na entrada. São cerca de 250 animais de 70 espécies, quase todos brasileiros, e muitos ameaçados de extinção.\nA entrada custa R$ 5 e já dá direito a ver os animais.",
+  "atracoes": [
+    {
+      "titulo": "Zoológico Municipal",
+      "texto": "Aves, répteis e mamíferos do Brasil.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Teleférico",
+      "texto": "A represa e a mata vistas do alto.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Tirolesa e arvorismo",
+      "texto": "Para quem gosta de aventura.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Trilhas",
+      "texto": "Caminhadas no meio da mata.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Quem não paga",
+      "texto": "Crianças de até 7 anos, maiores de 65 e moradores com carteirinha.",
+      "icone": "ingresso",
+      "link": "https://turismosaobernardo.com.br/parque-estoril-natureza-lazer-e-preservacao-em-sao-bernardo-do-campo/"
+    },
+    {
+      "titulo": "Ligue em dia de chuva forte ou feriado",
+      "texto": "O funcionamento pode mudar. O telefone é (11) 4354-9087.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Bicho de estimação e caixa de som ficam em casa",
+      "texto": "Não podem entrar.",
+      "icone": "bicho"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Rua Portugal, 1100, no Riacho Grande."
+  }
 }

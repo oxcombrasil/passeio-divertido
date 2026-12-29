@@ -41,5 +41,40 @@
   "fonte_nome": "Metrô de São Paulo",
   "fonte_link": "https://www.metro.sp.gov.br/sua-viagem/horarios/",
   "fonte_data": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Um passeio de trem custa uma passagem e pode ser o ponto alto do dia de uma criança pequena. A Linha 15-Prata corre em um trilho só, entre 15 e 20 metros acima da rua.\nO trem não tem barulho de roda em trilho e passa na altura dos telhados. Pela janela, a zona leste aparece como em um mapa: casas, escolas, praças, campos de futebol.\nVá de Vila Prudente até Jardim Colonial e volte. Escolha um horário vazio e fique perto do vidro.",
+  "atracoes": [
+    {
+      "titulo": "Viagem na altura dos prédios",
+      "texto": "Trilho suspenso, a até 20 metros do chão.",
+      "icone": "metro"
+    },
+    {
+      "titulo": "Janela grande",
+      "texto": "Um jogo: quem acha primeiro uma piscina, um campinho, uma igreja?",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Trem de sete carros",
+      "texto": "Leva até mil pessoas de uma vez.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Fuja do horário de pico",
+      "texto": "Fim de semana e meio da manhã são mais tranquilos.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "De metrô até lá",
+      "texto": "Vila Prudente faz ligação com a Linha 2-Verde.",
+      "icone": "metro",
+      "link": "https://www.metro.sp.gov.br/sua-viagem/linhas-estacoes/linha-15-prata/"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Comece na estação Vila Prudente, que liga com a Linha 2-Verde."
+  },
+  "fonte_consultada": "dez/2026"
 }

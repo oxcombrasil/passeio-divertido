@@ -35,5 +35,36 @@
   "fonte_nome": "Prefeitura de São Paulo",
   "fonte_link": "https://prefeitura.sp.gov.br/web/sao_miguel_paulista/w/vila-de-natal-de-s%C3%A3o-miguel-paulista-re%C3%BAne-fam%C3%ADlias-e-movimenta-a-pra%C3%A7a-do-forr%C3%B3-no-primeiro-fim-de-semana",
   "fonte_data": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "A Praça do Forró, em São Miguel Paulista, entrou no clima de Natal com pista de patinação, dois trenzinhos, Papai Noel e shows. Tudo de graça, até 10 de janeiro.\nÉ uma chance de patinar sem pagar e sem atravessar a cidade para quem mora na zona leste.",
+  "atracoes": [
+    {
+      "titulo": "Pista de patinação",
+      "texto": "A partir de 6 anos.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Dois trenzinhos",
+      "texto": "Para passear com os menores.",
+      "icone": "metro"
+    },
+    {
+      "titulo": "Papai Noel e shows",
+      "texto": "Conforme a programação do dia.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Reserve pela Sympla",
+      "texto": "A pista e os trenzinhos são gratuitos, mas pedem reserva.",
+      "icone": "ingresso"
+    },
+    {
+      "titulo": "Leve meia grossa",
+      "texto": "Protege o pé dentro do patins.",
+      "icone": "crianca"
+    }
+  ],
+  "fonte_consultada": "dez/2026"
 }

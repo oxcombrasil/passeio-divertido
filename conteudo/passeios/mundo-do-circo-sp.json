@@ -22,11 +22,10 @@
   "lugar": "coberto",
   "idade_min": 3,
   "idade_max": 14,
-  "horario": "Terça a domingo, 11h às 18h. Espetáculos aos sábados e domingos, às 17h",
+  "horario": "Quarta a sexta, 10h às 17h. Sábado e domingo, 11h às 18h",
   "confirmar_horario": true,
   "dias": [
     "dom",
-    "ter",
     "qua",
     "qui",
     "sex",
@@ -38,8 +37,48 @@
   "primeiro_domingo_gratis": false,
   "site": "mundodocircosp.com.br",
   "instagram": "omundodocircosp",
-  "fonte_nome": "Governo de São Paulo",
-  "fonte_link": "https://www.poupatempo.sp.gov.br/carta/83059A65-DB76-469B-B87C-8661D173B9D1",
+  "fonte_nome": "Amigos da Arte",
+  "fonte_link": "https://amigosdaarte.org.br/equipamentos/mundo-circo/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "No Parque da Juventude, quatro espaços contam e mostram o que é o circo. Tem lona grande para os espetáculos, lona menor para as oficinas, uma exposição interativa e um picadeiro ao ar livre.\nA Grande Lona recebe circos que viajam pelo país, mostras de números e shows. Na exposição, a criança descobre as modalidades, do malabarismo ao trapézio, e o mundo por trás do espetáculo.\nA programação é gratuita e muda sempre. Dá para juntar com a Biblioteca de São Paulo, no mesmo parque.",
+  "atracoes": [
+    {
+      "titulo": "Grande Lona",
+      "texto": "Temporadas de circos, mostras e shows.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Lona Exposição",
+      "texto": "Uma mostra interativa sobre o circo.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Oficinas",
+      "texto": "Acontecem na Lona Multiuso, com grupos e artistas.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Picadeiro a céu aberto",
+      "texto": "Números de rua, bem perto do público.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Veja a programação da semana",
+      "texto": "Nem todo dia tem espetáculo.",
+      "icone": "calendario",
+      "link": "https://amigosdaarte.org.br/equipamentos/mundo-circo/"
+    },
+    {
+      "titulo": "Chegue antes",
+      "texto": "Espetáculo gratuito costuma encher.",
+      "icone": "relogio"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Vá pela Linha 1-Azul do metrô. Também param perto os ônibus 107T-10, 179X-10, 271A-10, 271M-10, 2032-10 e 2033-10.",
+    "estacionamento": "O Parque da Juventude tem estacionamento pago."
+  }
 }

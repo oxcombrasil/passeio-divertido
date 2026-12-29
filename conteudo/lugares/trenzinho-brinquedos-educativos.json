@@ -17,5 +17,31 @@
   "whatsapp": "(11) 97388-8688",
   "telefone": "(11) 3088-0936",
   "fonte_link": "https://www.trenzinho.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Fundada em 1970, a Trenzinho se apresenta como a primeira loja de brinquedos educativos do Brasil. Mais de 50 anos depois, continua em Pinheiros.\nTem casinhas, instrumentos, ciências, bonecas, jogos e livros, separados por idade.",
+  "atracoes": [
+    {
+      "titulo": "Casinhas de boneca",
+      "texto": "Algumas com três andares.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Música",
+      "texto": "Ukulele, guitarra e outros instrumentos.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Ciências e artes",
+      "texto": "Para experimentar em casa.",
+      "icone": "ciencia"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Confirme o horário",
+      "texto": "O site não informa. O telefone é (11) 3088-0936.",
+      "icone": "relogio",
+      "link": "https://www.trenzinho.com.br/"
+    }
+  ]
 }

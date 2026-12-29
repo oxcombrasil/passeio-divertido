@@ -29,5 +29,31 @@
   "telefone": "(11) 2673-7799",
   "email": "cliente@espacosophia.com.br",
   "fonte_link": "https://www.espacosophia.com.br",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "O Espaço Sophia junta livraria, café e escritório compartilhado em uma casa no Jardim Anália Franco. Um dos adultos trabalha um pouco, e a criança lê.\nOs pequenos têm uma livraria própria, chamada Corujinha, com livros educativos e divertidos. O café aposta em comida mais saudável.",
+  "atracoes": [
+    {
+      "titulo": "Livraria Corujinha",
+      "texto": "Um canto só de livros infantis.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Café",
+      "texto": "Cardápio saudável.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Livros para os adultos",
+      "texto": "Romance, clássicos, artes e policial.",
+      "icone": "casa"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Não abre aos domingos",
+      "texto": "No sábado, das 9h às 19h.",
+      "icone": "calendario",
+      "link": "https://www.espacosophia.com.br"
+    }
+  ]
 }

@@ -34,5 +34,26 @@
   "whatsapp": "(11) 97132-0725",
   "telefone": "(11) 5178-5555",
   "fonte_link": "https://www.livrariamegafauna.com.br",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A segunda Megafauna fica dentro do Teatro Cultura Artística, na Rua Nestor Pestana. Tem um espaço para a leitura das crianças e a mesma seleção caprichada da loja do Copan.\nVale passar antes de um espetáculo ou só para escolher um livro com calma.",
+  "atracoes": [
+    {
+      "titulo": "Espaço de leitura infantil",
+      "texto": "Para sentar e folhear.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Dentro do teatro",
+      "texto": "Um passeio com dois assuntos.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Recesso de fim de ano",
+      "texto": "De 30 de dezembro a 4 de janeiro.",
+      "icone": "calendario",
+      "link": "https://www.livrariamegafauna.com.br"
+    }
+  ]
 }

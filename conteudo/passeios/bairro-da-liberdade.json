@@ -41,5 +41,49 @@
   "fonte_nome": "Feira da Liberdade",
   "fonte_link": "https://www.feirapracadaliberdade.com.br",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": true
+  "fonte_incompleta": true,
+  "sobre": "Lanternas vermelhas, placas em japonês e cheiro de comida na rua. A Liberdade é o bairro oriental mais tradicional de São Paulo, formado por imigrantes japoneses e, depois, chineses e coreanos.\nAos sábados e domingos, a praça ao lado do metrô recebe a feira, com artesanato e barracas de comida. Nas ruas em volta, há mercados com balas diferentes, lojas de mangá e papelarias difíceis de largar.\nÉ um passeio de provar coisas novas. Deixe a criança escolher um doce que ela nunca viu.",
+  "atracoes": [
+    {
+      "titulo": "Feira da Liberdade",
+      "texto": "Artesanato e comida oriental, nos fins de semana.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Mercados japoneses",
+      "texto": "Balas, biscoitos e bebidas com embalagens divertidas.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Lojas de mangá e papelaria",
+      "texto": "Perigo para o bolso dos fãs de desenho.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Lanternas e portal",
+      "texto": "As fotos clássicas do bairro.",
+      "icone": "lua"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "De manhã é mais fácil",
+      "texto": "No domingo à tarde a feira lota. Dê a mão.",
+      "icone": "relogio",
+      "link": "https://www.feirapracadaliberdade.com.br"
+    },
+    {
+      "titulo": "Carrinho atrapalha",
+      "texto": "As calçadas são estreitas e cheias. Canguru funciona melhor.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Junte com um café temático",
+      "texto": "A Hello Kitty tem três endereços no bairro.",
+      "icone": "comida"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Desça na estação Japão-Liberdade, da Linha 1-Azul. A saída já é na praça da feira."
+  }
 }

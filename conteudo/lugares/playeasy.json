@@ -16,5 +16,31 @@
   "instagram": "playeasyjogos",
   "telefone": "(11) 2594-9933",
   "fonte_link": "https://www.playeasy.com.br/faq",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Loja especializada em jogos de tabuleiro desde 2017, entre as estações Consolação e Higienópolis-Mackenzie. Tem jogos infantis, de família, cooperativos e os bem difíceis.\nQuem gosta de RPG encontra Dungeons & Dragons e acessórios.",
+  "atracoes": [
+    {
+      "titulo": "Jogos para crianças",
+      "texto": "Regras simples e partidas curtas.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Cooperativos",
+      "texto": "Todos contra o jogo. Bom para quem não gosta de perder.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "RPG e cartas",
+      "texto": "Para adolescentes e adultos.",
+      "icone": "raio"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Pergunte o horário",
+      "texto": "O site não informa. O WhatsApp é (11) 2594-9933.",
+      "icone": "relogio",
+      "link": "https://www.playeasy.com.br/faq"
+    }
+  ]
 }

@@ -26,5 +26,36 @@
   "whatsapp": "(11) 98904-1226",
   "telefone": "(11) 3032-7871",
   "fonte_link": "https://pindoramabrinquedos.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Há mais de 20 anos na Vila Madalena, a Pindorama escolhe brinquedos que fogem dos estereótipos. Ferramenta, panelinha, boneca e carrinho são para todas as crianças.\nAs prateleiras têm arte, ciência, música, jogos, casinhas e móveis infantis, com várias opções em madeira.",
+  "atracoes": [
+    {
+      "titulo": "Cozinhas e bancadas",
+      "texto": "Para imitar o mundo dos adultos.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Quebra-cabeças de madeira",
+      "texto": "E jogos de memória e equilíbrio.",
+      "icone": "ciencia"
+    },
+    {
+      "titulo": "Instrumentos musicais",
+      "texto": "Os vizinhos que perdoem.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Perto do Beco do Batman",
+      "texto": "Dá para juntar os dois na mesma tarde.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Abre aos sábados",
+      "texto": "Das 10h às 19h. Domingo, não.",
+      "icone": "calendario",
+      "link": "https://pindoramabrinquedos.com.br/"
+    }
+  ]
 }

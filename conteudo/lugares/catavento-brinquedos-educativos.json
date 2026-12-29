@@ -29,5 +29,31 @@
   "telefone": "(11) 2979-9666",
   "email": "cataventosantana@gmail.com",
   "fonte_link": "https://www.cataventobrinquedos.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A Catavento, em Santana, fabrica parte do que vende: a linha própria se chama Educadidática. O resto das prateleiras tem brinquedos de madeira, jogos, quebra-cabeças, fantoches e livros.\nTudo é separado por idade, dos recém-nascidos aos 7 anos ou mais. Quem compra pela internet pode retirar na loja.",
+  "atracoes": [
+    {
+      "titulo": "Madeira",
+      "texto": "Brinquedos que passam de um irmão para o outro.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Faz de conta",
+      "texto": "Bonecas, panelinhas, berços e carrinhos.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Artes e música",
+      "texto": "Giz, tinta e instrumentos.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Confira o dia",
+      "texto": "Abre de terça a sábado.",
+      "icone": "calendario",
+      "link": "https://www.cataventobrinquedos.com.br/"
+    }
+  ]
 }

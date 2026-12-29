@@ -34,5 +34,41 @@
   "fonte_nome": "ND Mais",
   "fonte_link": "https://ndmais.com.br/turismo/passeios-com-criancas-em-sao-paulo-ferias-2027/",
   "fonte_data": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Museu de Arte Moderna fica dentro do Ibirapuera e, todo janeiro, abre as férias para as famílias. Em 2027, a programação vai de 9 a 22 e tem atividades para bebês, crianças e adultos.\nOs educadores do museu conduzem oficinas, brincadeiras e apresentações ligadas às obras. A criança sai com alguma coisa feita por ela.\nDepois, o parque está na porta. Leve a bola.",
+  "atracoes": [
+    {
+      "titulo": "Oficinas de arte",
+      "texto": "Cada dia tem uma proposta diferente.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Para bebês",
+      "texto": "Encontros feitos para os bem pequenos com seus adultos.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Jardim de Esculturas",
+      "texto": "Obras ao ar livre, em frente ao museu.",
+      "icone": "foto"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Olhe a agenda no site do museu",
+      "texto": "Cada atividade tem horário, idade e número de vagas.",
+      "icone": "calendario",
+      "link": "https://mam.org.br/"
+    },
+    {
+      "titulo": "Chegue antes",
+      "texto": "As vagas são limitadas.",
+      "icone": "ingresso"
+    }
+  ],
+  "como_chegar": {
+    "carro": "Fica no Parque Ibirapuera, na Av. Pedro Álvares Cabral.",
+    "estacionamento": "O mais perto é o do portão 3 do parque, que é pago."
+  },
+  "fonte_consultada": "dez/2026"
 }

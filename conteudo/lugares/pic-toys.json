@@ -21,5 +21,31 @@
   "instagram": "pictoysbrinquedos",
   "telefone": "(11) 2283-1509",
   "fonte_link": "https://www.pictoys.com.br/quem-somos",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A PicToys fabrica e vende brinquedos e playgrounds há 25 anos. No showroom do Carandiru tem um brinquedão montado, além da loja.\nÉ o lugar certo para quem está planejando um parquinho em casa, no condomínio ou na escola: balanço, escorregador, cama elástica, piscina de bolinhas e piso emborrachado.",
+  "atracoes": [
+    {
+      "titulo": "Brinquedão montado",
+      "texto": "Para ver como fica de verdade.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Playgrounds",
+      "texto": "De quintal a área de lazer grande.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Loja de brinquedos",
+      "texto": "Com linha educativa.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Só em dia de semana",
+      "texto": "De segunda a sexta, das 9h às 18h, com estacionamento gratuito.",
+      "icone": "calendario",
+      "link": "https://www.pictoys.com.br/quem-somos"
+    }
+  ]
 }

@@ -30,5 +30,46 @@
   "telefone": "(11) 96429-0977",
   "email": "comercial@afrikapark.com.br",
   "fonte_link": "https://afrikapark.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "No Afrika Park, a mesa fica no meio de uma selva. O restaurante tem trenzinho, brinquedão de escalada e personagens que saem para cumprimentar as crianças.\nDurante a refeição acontecem os shows da Bandinha da Savana. O cardápio é de comida que criança conhece: hambúrguer com nome de bicho, parmegiana, espaguete e costelinha.\nDá para transformar o almoço em passeio da tarde inteira.",
+  "atracoes": [
+    {
+      "titulo": "Expresso da Onça",
+      "texto": "O trenzinho do restaurante.",
+      "icone": "metro"
+    },
+    {
+      "titulo": "Brinquedão de escalada",
+      "texto": "Para subir e atravessar.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Bandinha da Savana",
+      "texto": "Shows e encontro com os personagens.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Área de jogos",
+      "texto": "Air hockey e máquinas eletrônicas.",
+      "icone": "crianca"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Reserve a mesa",
+      "texto": "O atendimento é por ordem de chegada, mas a casa recomenda reservar.",
+      "icone": "ingresso",
+      "link": "https://afrikapark.com.br/"
+    },
+    {
+      "titulo": "Hambúrguer Girafa, Onça ou Flamingo",
+      "texto": "Os nomes ajudam os indecisos.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Aniversário",
+      "texto": "Tem salão próprio, recreador e os mascotes na hora do parabéns.",
+      "icone": "estrela"
+    }
+  ]
 }

@@ -42,5 +42,44 @@
   "fonte_nome": "Vila Don Patto",
   "fonte_link": "https://www.viladonpatto.com.br/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": true
+  "fonte_incompleta": true,
+  "sobre": "No Roteiro do Vinho, em São Roque, a Vila Don Patto junta restaurantes, sorveteria, playground e hotel. É a parada em que adultos e crianças ficam contentes ao mesmo tempo.\nOs pequenos brincam no playground antes ou depois da comida. Nos fins de semana, abrem também brinquedos pagos à parte.\nA entrada é gratuita, e a Estrada do Vinho tem outras paradas para emendar.",
+  "atracoes": [
+    {
+      "titulo": "Playground",
+      "texto": "Para gastar energia antes ou depois da comida.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Sorveteria",
+      "texto": "Argumento forte para a criança andar mais um pouco.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Restaurantes",
+      "texto": "Opções diferentes no mesmo lugar.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Estrada do Vinho",
+      "texto": "Vinícolas e paisagem no caminho.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Chegue antes do meio-dia",
+      "texto": "No fim de semana, a espera por mesa cresce depois disso.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Tire dúvidas antes",
+      "texto": "O telefone é (11) 4711-1930.",
+      "icone": "estrela",
+      "link": "https://www.viladonpatto.com.br/"
+    }
+  ],
+  "como_chegar": {
+    "carro": "Fica no km 2,5 da Estrada do Vinho, em São Roque."
+  }
 }

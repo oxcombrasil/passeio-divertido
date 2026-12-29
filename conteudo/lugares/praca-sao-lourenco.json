@@ -35,5 +35,46 @@
   "whatsapp": "(11) 99204-0838",
   "telefone": "(11) 3053-9300",
   "fonte_link": "https://pracasaolourenco.com.br/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "No meio dos prédios da Vila Olímpia, um jardim com lago de carpas, fontes, ponte de madeira e casa na árvore. A Praça São Lourenço é restaurante, mas a criança acha que é parque.\nA comida mistura Brasil, Itália e Mediterrâneo, com muita coisa saindo do forno a lenha. Sábado tem feijoada, e domingo, paella.\nA área externa é acessível para cadeira de rodas e carrinho.",
+  "atracoes": [
+    {
+      "titulo": "Casa na árvore",
+      "texto": "Aberta em dias de sol.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Lago de carpas",
+      "texto": "Peixes grandes embaixo da ponte.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Monitoria no fim de semana",
+      "texto": "A partir de 3 anos, das 12h às 16h.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Forno a lenha",
+      "texto": "Pizza, massa recheada e legumes.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Peça mesa no jardim",
+      "texto": "Fica mais fácil acompanhar as crianças.",
+      "icone": "sol",
+      "link": "https://pracasaolourenco.com.br/"
+    },
+    {
+      "titulo": "Cachorro pode",
+      "texto": "A casa aceita animais.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Tem manobrista",
+      "texto": "O serviço é terceirizado.",
+      "icone": "carro"
+    }
+  ]
 }

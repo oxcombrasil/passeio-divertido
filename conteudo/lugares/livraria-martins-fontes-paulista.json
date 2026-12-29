@@ -12,7 +12,7 @@
   "zona": "centro",
   "bairro": "Avenida Paulista",
   "endereco": "Av. Paulista, 509",
-  "horario": "Segunda a sábado, 8h às 23h. Domingo e feriado, 9h às 22h",
+  "horario": "Segunda a sábado, 8h às 22h. Domingo e feriado, 9h às 21h",
   "confirmar_horario": false,
   "dias": [
     "dom",

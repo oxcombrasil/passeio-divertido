@@ -28,5 +28,31 @@
   "instagram": "livrariadavila",
   "telefone": "(11) 4210-5771",
   "fonte_link": "https://www.livrariadavila.com.br/institucional/lojas",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A Livraria da Vila tem várias lojas em São Paulo e no interior.\nA loja da Paulista, no número 1.063, é ampla, com espaço infantil, cafeteria e eventos. É uma parada boa entre um museu e outro.",
+  "atracoes": [
+    {
+      "titulo": "Espaço infantil",
+      "texto": "Um canto para os pequenos leitores.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Cafeteria",
+      "texto": "Para descansar da caminhada.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Eventos literários",
+      "texto": "Lançamentos e encontros.",
+      "icone": "calendario"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Abre todos os dias",
+      "texto": "Domingo e feriado, das 10h às 20h.",
+      "icone": "relogio",
+      "link": "https://www.livrariadavila.com.br/institucional/lojas"
+    }
+  ]
 }

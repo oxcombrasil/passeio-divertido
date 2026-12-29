@@ -39,5 +39,40 @@
   "fonte_nome": "Prefeitura de São Paulo",
   "fonte_link": "https://prefeitura.sp.gov.br/web/turismo/w/noticias/299695",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Na Vila Madalena, algumas vielas viraram uma galeria a céu aberto. Os muros são cobertos de grafite de ponta a ponta, e as pinturas mudam, então nenhuma visita é igual à outra.\nCriança entende o lugar na hora: é desenho por todo lado, do tamanho da parede. Dá para brincar de achar bichos, monstros e rostos escondidos.\nO passeio é curto e gratuito. Em volta há galerias, ateliês, cafés e lojas para completar a tarde.",
+  "atracoes": [
+    {
+      "titulo": "Caça aos personagens",
+      "texto": "Faça uma lista de coisas para achar nos muros.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Fotos",
+      "texto": "Cada muro é um fundo diferente.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Galerias e ateliês",
+      "texto": "Arte também do lado de dentro.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Cafés e sorvetes",
+      "texto": "Para terminar o passeio.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Vá cedo",
+      "texto": "De manhã tem menos gente nas fotos.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Leve papel e lápis",
+      "texto": "Depois da visita, a criança inventa o próprio grafite.",
+      "icone": "crianca"
+    }
+  ]
 }

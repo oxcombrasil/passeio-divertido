@@ -35,5 +35,50 @@
   "fonte_nome": "Parque Marisa",
   "fonte_link": "https://www.parquemarisa.com.br/horarios.asp",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Parque Marisa começou pequeno, em 1973, e está em Itaquera desde 1987. É daqueles parques de bairro com carrossel, guloseimas e barraca de pescaria.\nSão 20 brinquedos. Os pequenos vão direto para o carrossel, o Jumbinho e o Fusquinha. Os maiores fazem fila na montanha-russa e no Crazy Dance.\nVocê entra de graça e paga só o que usar, então dá para ir por uma hora ou ficar até a noite.",
+  "atracoes": [
+    {
+      "titulo": "Para os menores",
+      "texto": "Carrossel, Jumbinho, Fusquinha, comboio de caminhões e mini-autopista.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Para os maiores",
+      "texto": "Montanha-russa, Disko e Crazy Dance.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Barracas de jogos",
+      "texto": "Tiro ao alvo, pescaria e argolas.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Lanchonetes e guloseimas",
+      "texto": "O lanche faz parte do programa.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Dez brinquedos saem mais barato",
+      "texto": "R$ 80 o pacote, contra R$ 10 cada um.",
+      "icone": "ingresso",
+      "link": "https://www.parquemarisa.com.br/precos.asp"
+    },
+    {
+      "titulo": "Só abre no fim de semana",
+      "texto": "Sábado, domingo e feriado, das 15h às 23h.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Com bebê",
+      "texto": "Tem fraldário e banheiros.",
+      "icone": "crianca"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Rua Doutor Areliano Barreiros, 183, em Itaquera.",
+    "estacionamento": "Tem estacionamento."
+  }
 }

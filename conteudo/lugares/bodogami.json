@@ -27,5 +27,36 @@
   "whatsapp": "(11) 97702-8516",
   "telefone": "(11) 97702-8516",
   "fonte_link": "https://www.bodogami.com.br/venha-conhecer/",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Na Bodogami, a comida japonesa divide a mesa com mais de 700 jogos de tabuleiro. Você escolhe o jogo, pede o almoço e esquece o celular.\nTem opção para quem nunca passou do dominó e para quem já é craque. O cardápio serve almoço, jantar e café da tarde, com pratos vegetarianos e veganos.\nFica na Avenida da Liberdade, então combina com um passeio pelo bairro.",
+  "atracoes": [
+    {
+      "titulo": "Mais de 700 jogos",
+      "texto": "De partidas rápidas a aventuras longas.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Comida japonesa",
+      "texto": "Pratos, petiscos e lanches.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Café da tarde",
+      "texto": "Bom horário para ir com crianças.",
+      "icone": "relogio"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Peça ajuda para escolher",
+      "texto": "Diga a idade das crianças e quantos vão jogar.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Reserve no fim de semana",
+      "texto": "Pelo site ou no WhatsApp (11) 97702-8516.",
+      "icone": "calendario",
+      "link": "https://www.bodogami.com.br/venha-conhecer/"
+    }
+  ]
 }
