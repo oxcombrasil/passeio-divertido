@@ -65,12 +65,12 @@ header{position:absolute;z-index:3;inset:0 0 auto;padding:18px clamp(16px,2.4vw,
 @media(max-width:900px){.gl{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
 /* Eventos: mais destaque que os lugares fixos */
-.evs{background:#1d2f22;color:#fff;margin-top:52px;padding-block:6px 40px}main{display:flex;flex-direction:column}main>*{flex:none;width:100%}.evs.antes{order:-1;margin-top:28px}.noite .evs{background:#1b2a4a}.evs .cab p{color:#d5ddd6}
+.evs{background:#fbfbf8;border-block:1px solid #eeeee9;margin-top:52px;padding-block:6px 40px}main{display:flex;flex-direction:column}main>*{flex:none;width:100%}.evs.antes{order:-1;margin-top:28px}.noite .evs{background:#141b29;border-color:#222c40}.evs .cab p{color:var(--soft)}
 .fila{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.fila::-webkit-scrollbar{display:none}.fila>*{flex:0 0 calc((100% - 28px)/3);scroll-snap-align:start}
 .setas{display:flex;gap:8px;flex:none}.setas button{width:50px;height:50px;border-radius:50%;border:1px solid currentColor;background:none;display:grid;place-items:center;padding:0;transition:opacity .2s}.setas button:disabled{opacity:.35;cursor:default}
-@media(hover:hover){.setas button:enabled:hover{background:var(--bt);color:var(--btx)}.evs .setas button:enabled:hover{background:#fff;color:#141d2e}}
+@media(hover:hover){.setas button:enabled:hover{background:var(--bt);color:var(--btx)}}
 .cab.cs2{flex-wrap:nowrap}.cab.cs2>div:first-child{flex:1}.cab.cs2>.setas{flex:none}.ev a:focus-visible{outline:0}.ev a:focus-visible::after{outline:3px solid #2f7bf0;outline-offset:-3px;border-radius:var(--curva)}
-.ev{position:relative;border-radius:var(--curva);overflow:hidden;background:#fff;color:#141d2e}.ev img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.ev{border:1px solid #e6e6e0;position:relative;border-radius:var(--curva);overflow:hidden;background:#fff;color:#141d2e}.ev img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
 .ev a{display:block;text-decoration:none;padding:14px 18px 18px}.ev a::after{content:"";position:absolute;inset:0}.ev .sv{z-index:1}.ev h3{font-size:22px;margin:2px 0 6px}.ev p{font-size:15px;color:#4b5361}.ev strong{color:#b8380a;font-size:16px}.ev small{font-size:14px;font-weight:600;display:block;margin-top:8px}
 
 .bl{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,2.6fr);gap:clamp(20px,3vw,44px);padding-block:40px;border-top:1px solid var(--line)}
