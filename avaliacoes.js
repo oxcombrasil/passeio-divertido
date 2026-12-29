@@ -30,9 +30,10 @@ if(ligado){
 <label class="ca">Seu e-mail<input name="email" type="email" required maxlength="160" autocomplete="email" aria-describedby="avh"><small id="avh">Não aparece no site.</small></label>
 <label class="mel" aria-hidden="true">Deixe em branco<input name="site" tabindex="-1" autocomplete="off"></label>
 <label class="ck"><input type="checkbox" name="novidades"><span>Quero receber dicas de passeios por e-mail</span></label>
-<details><summary>Como usamos seus dados</summary><p>Seu nome, seu @ e sua opinião aparecem no site depois que a gente revisa. O e-mail fica guardado em um banco fechado e serve para falar com você sobre a avaliação. Só mandamos dicas de passeios se você marcar a opção acima, e dá para cancelar quando quiser. Para ver, corrigir ou apagar seus dados, ${C.contato?`escreva para <a href="mailto:${esc(C.contato)}">${esc(C.contato)}</a>`:'fale com a gente'}.</p></details>
+<details><summary>Como usamos seus dados</summary><p>Seu nome, seu @ e sua opinião aparecem no site. Um filtro automático segura palavrões, ofensas, links e telefones para a gente revisar antes. O e-mail fica guardado em um banco fechado e serve para falar com você sobre a avaliação. Só mandamos dicas de passeios se você marcar a opção acima, e dá para cancelar quando quiser. Para ver, corrigir ou apagar seus dados, ${C.contato?`escreva para <a href="mailto:${esc(C.contato)}">${esc(C.contato)}</a>`:'fale com a gente'}.</p></details>
 <p id="ave" role="alert"></p><button class="ok">Enviar avaliação</button></form>
-<div id="avo" hidden><h2 tabindex="-1">Obrigado por contar!</h2><p>Sua avaliação foi enviada e aparece no site depois que a gente revisar.</p><button class="ok" type="button">Fechar</button></div></div></dialog>`);
+<div id="avo" hidden><h2 tabindex="-1">Obrigado por contar!</h2><p>Sua avaliação foi enviada. Se ela não aparecer no site agora, é porque vai passar por uma revisão antes.</p><button class="ok" type="button">Fechar</button></div></div></dialog>`);
+  const atualiza=()=>chama('listar_avaliacoes',{}).then(r=>{D=r;lista();document.dispatchEvent(new Event('avaliacoes'));const v=$('dlg');if(v.open&&v.querySelector('.avd'))v.querySelector('.avd').outerHTML=AV.detalhe(v.querySelector('[data-avaliar]').dataset.avaliar)}).catch(()=>{});
   const d=$('dav'),f=$('avf');let enviando=false;
   const abre=n=>{if(!$('avo').hidden)f.reset();f.hidden=false;$('avo').hidden=true;$('ave').textContent='';if(n)f.passeio.value=n;d.showModal();d.scrollTop=0};
   $('avx').onclick=()=>d.close();$('avo').querySelector('button').onclick=()=>d.close();
@@ -45,10 +46,10 @@ if(ligado){
     for(const k of['nome','opiniao'])if(v[k].trim().length<(k==='nome'?2:3)){$('ave').textContent=k==='nome'?'Escreva seu nome.':'Escreva sua opinião.';f[k].focus();return}
     const b=f.querySelector('.ok');enviando=true;b.disabled=true;b.textContent='Enviando';$('ave').textContent='';
     try{if(!demo&&!v.site)await chama('enviar_avaliacao',{p_passeio:v.passeio,p_nota:+v.nota,p_nome:v.nome.trim(),p_email:v.email.trim(),p_opiniao:v.opiniao.trim(),p_instagram:ig||null,p_novidades:!!v.novidades});
-      f.hidden=true;$('avo').hidden=false;$('avo').querySelector('h2').focus();d.scrollTop=0}
+      if(!demo)atualiza();f.hidden=true;$('avo').hidden=false;$('avo').querySelector('h2').focus();d.scrollTop=0}
     catch(x){$('ave').textContent=/limite_de_envios/.test(x.message)?'Recebemos muitas avaliações agora. Tente de novo mais tarde.':'Não deu para enviar. Confira a internet e tente de novo. O que você escreveu continua aqui.'}
     enviando=false;b.disabled=false;b.textContent='Enviar avaliação'});
   lista();
-  if(!demo)chama('listar_avaliacoes',{}).then(r=>{D=r;lista();document.dispatchEvent(new Event('avaliacoes'))}).catch(()=>{});
+  if(!demo)atualiza();
 }
 }
