@@ -51,5 +51,59 @@
   "fonte_nome": "Cidade das Abelhas",
   "fonte_link": "https://www.cidadedasabelhas.com.br/comprar-ingressos",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": true
+  "fonte_incompleta": true,
+  "sobre": "A Cidade das Abelhas existe desde 1980 e fica dentro de mais de 100 mil metros quadrados de Mata Atlântica preservada, em Cotia. Tudo ali gira em torno de uma pergunta: como vivem as abelhas?\nA criança observa abelhas de verdade em segurança, prova mel e descobre por que elas são tão importantes para as plantas. Entre uma explicação e outra, tem trilha, labirinto e brinquedo gigante em forma de abelha.\nÉ um passeio de meio período, mais calmo do que um parque de diversões e com bastante natureza em volta.",
+  "atracoes": [
+    {
+      "titulo": "Observatório de abelhas",
+      "texto": "Ver a colmeia funcionando bem de perto.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Abelha e colmeia gigantes",
+      "texto": "Construções enormes, que rendem brincadeira e foto.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Labeerinto e Abelhossauro",
+      "texto": "Um labirinto e um dinossauro com cara de abelha.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Escorregadores e arvorismo",
+      "texto": "Brincadeiras no meio das árvores.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Museu Apícola e prova de mel",
+      "texto": "Como o mel é feito, com degustação.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Trilhas",
+      "texto": "Caminhada curta pela Mata Atlântica.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Lanchonete simples",
+      "texto": "Hambúrguer, salgado, pipoca e cachorro-quente.",
+      "icone": "comida",
+      "link": "https://www.cidadedasabelhas.com.br/pagina/o-parque.html"
+    },
+    {
+      "titulo": "Alergia a picada",
+      "texto": "Se alguém da família tem alergia, avise a equipe na chegada e leve o remédio.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Roupa de trilha",
+      "texto": "Calça leve, tênis e repelente combinam com o lugar.",
+      "icone": "sol"
+    }
+  ],
+  "como_chegar": {
+    "estacionamento": "É gratuito."
+  }
 }

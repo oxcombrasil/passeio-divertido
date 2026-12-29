@@ -50,5 +50,55 @@
   "fonte_nome": "Sampa Sky, bilheteria oficial",
   "fonte_link": "https://www.ticketmaster.com.br/event/sampasky",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Sampa Sky fica no 42º andar do Mirante do Vale, o prédio mais alto do centro de São Paulo. São quatro caixas de vidro que saem da fachada, e a família pisa ali com a cidade inteira embaixo.\nEm cada caixa dá para ficar um minuto e meio, tempo de respirar fundo, olhar para baixo e fazer a foto. O resto da visita é livre: o espaço tem cerca de 700 metros quadrados, janelas grandes, cafeteria e bar.\nAs caixas ficam dos dois lados do prédio, leste e oeste. O ingresso 360 graus dá direito às quatro.",
+  "atracoes": [
+    {
+      "titulo": "Quatro caixas de vidro",
+      "texto": "Duas olham para o leste e duas para o oeste da cidade.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Foto que todo mundo quer",
+      "texto": "Um minuto e meio por caixa. Combine a pose antes de entrar.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Vista do centro",
+      "texto": "Procure com a criança os prédios, as pontes e os viadutos que ela conhece.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Pôr do sol",
+      "texto": "O próprio mirante sugere chegar perto das 15h30 para dar tempo.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "A fila é virtual e pode demorar",
+      "texto": "De 30 minutos a 2 horas, conforme o dia. Você espera lá dentro, com a vista.",
+      "icone": "relogio",
+      "link": "https://www.sampasky.com.br/faq"
+    },
+    {
+      "titulo": "Olho no sapato",
+      "texto": "Salto e sola de couro não entram nas caixas de vidro. Tênis é a melhor escolha.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Para comer",
+      "texto": "Tem cafeteria com doces e salgados.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Data marcada",
+      "texto": "Não há troca de data depois da compra.",
+      "icone": "calendario"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Praça Pedro Lessa, 110, no centro.",
+    "estacionamento": "Há três estacionamentos pagos no quarteirão, sem convênio."
+  }
 }

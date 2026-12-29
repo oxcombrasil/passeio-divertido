@@ -39,5 +39,44 @@
   "fonte_nome": "Japan House São Paulo",
   "fonte_link": "https://www.japanhousesp.com.br",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "A Japan House mostra o Japão de hoje, com arte, design e tecnologia, na ponta da Avenida Paulista. A fachada de madeira encaixada já dá vontade de entrar.\nAté 25 de abril de 2027, a exposição Pictogramas conta como os japoneses transformam ideias em símbolos simples, daqueles de placa e de aeroporto. É um tema perfeito para criança, que entende o desenho antes mesmo de saber ler.\nTambém está em cartaz Cerâmica em curso, até 30 de maio. A entrada é gratuita.",
+  "atracoes": [
+    {
+      "titulo": "Pictogramas",
+      "texto": "Tente adivinhar o significado de cada símbolo antes de ler.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Cerâmica em curso",
+      "texto": "Uma mostra inteira dedicada à cerâmica.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Lojas japonesas",
+      "texto": "São duas. Uma delas leva o nome do furoshiki, o pano que vira embrulho.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Aizomê",
+      "texto": "Café e restaurante com sabores do Japão.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Desenhe um pictograma em casa",
+      "texto": "Uma boa brincadeira para continuar o passeio.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Fecha às segundas",
+      "texto": "Sábado, domingo e feriado, abre das 10h às 19h.",
+      "icone": "calendario",
+      "link": "https://www.japanhousesp.com.br"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Av. Paulista, 52, perto da Casa das Rosas."
+  }
 }

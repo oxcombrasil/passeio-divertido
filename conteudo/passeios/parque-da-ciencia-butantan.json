@@ -59,5 +59,49 @@
   "fonte_nome": "Parque da Ciência Butantan",
   "fonte_link": "https://parquedaciencia.butantan.gov.br/ingressos",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Butantan é famoso pelas vacinas e pelos soros contra picada de cobra, e o parque mostra às crianças como essa ciência funciona. O Museu Biológico, o mais antigo do instituto, nasceu em 1914 e ocupa uma antiga cocheira da década de 1920.\nDentro dele estão serpentes, lagartos, sapos, aranhas e escorpiões vivos, quase todos do Brasil, em viveiros que imitam o lugar onde eles moram. É perto o bastante para reparar nas escamas e longe o bastante para ficar tranquilo.\nDo lado de fora, o parque é cheio de árvores e tem entrada gratuita. Dá para fazer um passeio longo entre um museu e outro.",
+  "atracoes": [
+    {
+      "titulo": "Cobras de verdade",
+      "texto": "Várias espécies brasileiras, vivas.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Aranhas e escorpiões",
+      "texto": "Para conhecer sem susto e aprender o que fazer em caso de picada.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Museu de Microbiologia",
+      "texto": "O mundo das bactérias e dos vírus, pequeno demais para ver sem ajuda.",
+      "icone": "ciencia"
+    },
+    {
+      "titulo": "Parque arborizado",
+      "texto": "Espaço para andar, descansar e correr entre as atrações.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Um ingresso para os museus",
+      "texto": "A entrada do parque é gratuita. Até 7 anos, o museu também.",
+      "icone": "ingresso",
+      "link": "https://parquedaciencia.butantan.gov.br/ingressos"
+    },
+    {
+      "titulo": "Museus fecham às segundas",
+      "texto": "O parque abre todos os dias.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Reserve meio período",
+      "texto": "São vários museus e muito espaço ao ar livre.",
+      "icone": "relogio"
+    }
+  ],
+  "como_chegar": {
+    "carro": "A entrada é pela Av. Vital Brasil, 1500."
+  }
 }

@@ -62,5 +62,44 @@
   "fonte_nome": "MIS",
   "fonte_link": "https://mis-sp.org.br/exposicao/marilia-mendonca-sentimento-louco/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Museu da Imagem e do Som é conhecido por exposições em que o público entra no cenário, com som, luz e vídeo por todos os lados.\nAté 25 de janeiro de 2027, a atração é Marília Mendonça: Sentimento Louco. São cerca de mil metros quadrados, em dois andares, com ambientes inspirados nas músicas, figurinos, objetos pessoais, manuscritos e instalações para interagir.\nA classificação é livre. Funciona melhor para famílias que já cantam as músicas em casa.",
+  "atracoes": [
+    {
+      "titulo": "Ambientes das músicas",
+      "texto": "Cenários inspirados nas canções da artista.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Figurinos e objetos",
+      "texto": "Roupas de show, fotos e letras escritas à mão.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Instalações interativas",
+      "texto": "Telas, sons e audioguia próprio.",
+      "icone": "raio"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Terça é grátis",
+      "texto": "Menos em feriado. O ingresso só sai na bilheteria, no dia.",
+      "icone": "ingresso",
+      "link": "https://mis-sp.org.br/exposicao/marilia-mendonca-sentimento-louco/"
+    },
+    {
+      "titulo": "Atraso máximo de 15 minutos",
+      "texto": "O ingresso tem horário marcado.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Depois de 25 de janeiro",
+      "texto": "A programação muda. Confira o que entra em cartaz.",
+      "icone": "calendario"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Av. Europa, 158, no Jardim Europa."
+  }
 }

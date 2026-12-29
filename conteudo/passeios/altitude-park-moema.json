@@ -47,5 +47,54 @@
   "fonte_nome": "Altitude Park",
   "fonte_link": "https://altitudepark.com.br/moema",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Altitude é um parque de camas elásticas em um galpão coberto, na Avenida dos Bandeirantes. O chão inteiro pula, e a criança também.\nAlém da área livre, tem circuito de parkour, basquete com salto, half pipe e a guerra de cotonetes, em que dois jogadores tentam se equilibrar enquanto se cutucam com bastões gigantes e macios.\nUma hora parece pouco, mas cansa de verdade. É uma ótima saída para dia de chuva com criança agitada.",
+  "atracoes": [
+    {
+      "titulo": "Free Jump",
+      "texto": "A área de pulo livre.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Guerra de Cotonetes",
+      "texto": "Bastões macios e muita risada.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Basketball",
+      "texto": "Enterrar a bola com a ajuda da cama elástica.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Parkour, Half Pipe e Loop",
+      "texto": "Para quem quer mais desafio.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Inflável e Crazy Bubble",
+      "texto": "Opções para variar entre um pulo e outro.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Meia antiderrapante",
+      "texto": "É obrigatória e vendida no local. Se já tiver um par, leve.",
+      "icone": "ingresso"
+    },
+    {
+      "titulo": "Lanche leve antes",
+      "texto": "Pular de barriga cheia não combina. Leve água e uma camiseta extra.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Festa no parque",
+      "texto": "O pacote para 15 crianças e 15 convidados dura duas horas.",
+      "icone": "calendario",
+      "link": "https://altitudepark.com.br/moema"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Av. dos Bandeirantes, 5000."
+  }
 }

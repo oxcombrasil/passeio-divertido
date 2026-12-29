@@ -35,5 +35,40 @@
   "fonte_nome": "Parque Villa-Lobos",
   "fonte_link": "https://parquevillalobos.com.br/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": true
+  "fonte_incompleta": true,
+  "sobre": "O Família no Parque monta uma área de brinquedos dentro do Villa-Lobos, com infláveis, tirolesa e um canto para os menores.\nEntrar não custa nada. Cada brinquedo é pago separado, e dá para controlar o gasto escolhendo um ou dois.\nCombine com o próprio parque: ciclovia, playground gratuito e piquenique ficam ao lado.",
+  "atracoes": [
+    {
+      "titulo": "Infláveis",
+      "texto": "Para pular e escorregar.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Tirolesa",
+      "texto": "A mais disputada pelos maiores.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Espaço dos pequenos",
+      "texto": "Brinquedos para quem ainda não encara os grandes.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Combine o número de brinquedos",
+      "texto": "Decidir antes evita discussão na hora de ir embora.",
+      "icone": "ingresso"
+    },
+    {
+      "titulo": "Se chover, confirme",
+      "texto": "É tudo ao ar livre.",
+      "icone": "sol"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Desça na estação Villa-Lobos-Jaguaré, da Linha 9-Esmeralda.",
+    "carro": "A entrada principal do parque é na Av. Professor Fonseca Rodrigues, 2001.",
+    "estacionamento": "O do Parque Villa-Lobos, que é pago."
+  }
 }

@@ -46,5 +46,50 @@
   "fonte_nome": "Escape 60",
   "fonte_link": "https://escape60.com.br/unidades/sao-paulo-vila-olimpia/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "A porta fecha, o relógio começa a correr e a família tem uma hora para achar as pistas e resolver os enigmas. No Escape 60, cada sala tem uma história, e todo mundo precisa ajudar.\nPara ir com crianças, a escolha certa é a sala do Irmão do Jorel, inspirada no desenho. As outras têm temas mais adultos, algumas de terror.\nFunciona muito bem com primos e avós, porque cada um repara em uma coisa diferente.",
+  "atracoes": [
+    {
+      "titulo": "Irmão do Jorel",
+      "texto": "A sala com o tema mais infantil, para 4 a 8 jogadores.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "O Castelo Mal Assombrado de Brasov",
+      "texto": "De 2 a 8 jogadores. Dá para jogar em dupla.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "FBI: Ataque em Nova York",
+      "texto": "Mistério policial, de 4 a 8 jogadores.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "A Floresta Proibida",
+      "texto": "Aventura para 4 a 8 jogadores.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Um adulto dentro da sala",
+      "texto": "É obrigatório para menores de 12 anos.",
+      "icone": "crianca",
+      "link": "https://escape60.com.br/unidades/sao-paulo-vila-olimpia/"
+    },
+    {
+      "titulo": "Uma criança de até 5 anos não paga",
+      "texto": "Vale para uma por sala.",
+      "icone": "ingresso"
+    },
+    {
+      "titulo": "Evite as salas de terror",
+      "texto": "Necrotério e Cidade Fantasma não são para os pequenos. Na dúvida, pergunte ao reservar.",
+      "icone": "lua"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Rua Baluarte, 18, na Vila Olímpia.",
+    "estacionamento": "É gratuito."
+  }
 }

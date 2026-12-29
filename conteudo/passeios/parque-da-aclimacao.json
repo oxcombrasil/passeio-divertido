@@ -37,5 +37,46 @@
   "fonte_nome": "Prefeitura de São Paulo",
   "fonte_link": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/parques/regiao_centrooeste/5728",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O nome vem do Jardin d'Acclimatation, de Paris, que o antigo dono das terras quis recriar aqui. O primeiro zoológico de São Paulo funcionou neste lugar, muito antes do atual.\nHoje são 112 mil metros quadrados em volta de um lago, com aves por toda parte. O jardim japonês tem espelho d'água, e há playgrounds, pista de caminhada e campo de futebol.\nÉ um parque para ir a pé, sem pressa. O tamanho médio ajuda quem tem filho pequeno.",
+  "atracoes": [
+    {
+      "titulo": "Lago e aves",
+      "texto": "Irerês, garças, martins-pescadores e caracarás. São 111 espécies de animais registradas.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Jardim japonês",
+      "texto": "Um canto calmo, com espelho d'água.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Playgrounds",
+      "texto": "Brinquedos para várias idades.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Esculturas",
+      "texto": "Três obras de Arcângelo Ianelli para encontrar no caminho.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Cachorródromo",
+      "texto": "Espaço para soltar o cachorro.",
+      "icone": "bicho"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Sem bicicleta, patins ou skate",
+      "texto": "São proibidos, assim como pipa e drone. A regra protege as aves.",
+      "icone": "raio",
+      "link": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/noticias/335116"
+    },
+    {
+      "titulo": "Bom para um fim de tarde",
+      "texto": "O parque fecha às 20h.",
+      "icone": "relogio"
+    }
+  ]
 }

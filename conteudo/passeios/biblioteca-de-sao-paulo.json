@@ -44,5 +44,51 @@
   "telefone": "(11) 2089-0800",
   "fonte_nome": "Biblioteca de São Paulo",
   "fonte_link": "https://bsp.org.br/en",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Onde antes ficava a Casa de Detenção do Carandiru, hoje tem um parque e uma biblioteca. Ela abriu em 2010, inspirada em bibliotecas do Chile e da Colômbia, e já ganhou prêmios.\nO térreo inteiro é das crianças e dos jovens, organizado por idade. Além dos livros, tem brinquedos, jogos de tabuleiro, videogame, filmes e gente contando história.\nÉ um lugar para ficar a tarde toda, com o Parque da Juventude do lado de fora.",
+  "atracoes": [
+    {
+      "titulo": "Livros por idade",
+      "texto": "Dos livrinhos para bebês às histórias em quadrinhos.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Sala de games",
+      "texto": "Videogame, jogos de tabuleiro e de cartas.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Contação de histórias",
+      "texto": "Tem sessões com língua de sinais e jogos sensoriais.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Mais de 42 mil itens",
+      "texto": "Livros, gibis, filmes, audiolivros e brinquedos, com novidades toda semana.",
+      "icone": "foto"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Tudo de graça",
+      "texto": "A programação muda todo mês. Consulte antes de ir.",
+      "icone": "ingresso",
+      "link": "https://bsp.org.br/"
+    },
+    {
+      "titulo": "Dias em que fecha",
+      "texto": "Segundas-feiras, 24, 25 e 31 de dezembro, 1º de janeiro e terça de Carnaval.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Aproveite o parque",
+      "texto": "O Parque da Juventude tem gramado e espaço para correr.",
+      "icone": "sol"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Desça na estação Carandiru, da Linha 1-Azul. A entrada fica ao lado da saída, em frente à Etec.",
+    "estacionamento": "O Parque da Juventude tem estacionamento pago."
+  },
+  "fonte_consultada": "dez/2026"
 }

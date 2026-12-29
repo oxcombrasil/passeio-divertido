@@ -40,5 +40,50 @@
   "fonte_nome": "Urbia Parques",
   "fonte_link": "https://www.urbiaparques.com.br/parques/horto-florestal",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Horto começou em 1896, quando a cidade resolveu ter um lugar para estudar árvores e produzir mudas. Hoje são 73,9 hectares abertos ao público, ao lado da Serra da Cantareira.\nTem cara de parque de interior, com lagos, ilhas, um palácio de verão antigo e árvores altíssimas. As crianças pequenas ficam no playground, e as maiores aproveitam as trilhas e as quadras.\nO Museu Florestal, todo decorado com madeiras brasileiras, fica dentro do parque e abre de sexta a domingo.",
+  "atracoes": [
+    {
+      "titulo": "Lagos e ilhas",
+      "texto": "Um passeio para ver a água, as aves e as ilhas do Pinheiro do Brejo.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Playground",
+      "texto": "Área de brinquedos para os menores.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Duas trilhas",
+      "texto": "Caminhadas no meio da Mata Atlântica.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Quadras, campo e ciclofaixa",
+      "texto": "Cinco quadras, campo de futebol e espaço para pedalar.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Mirante e Palácio de Verão",
+      "texto": "Construções antigas para descobrir no caminho.",
+      "icone": "casa"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Chegue cedo no fim de semana",
+      "texto": "O parque abre às 5h30 e fecha às 18h.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Junte com o museu",
+      "texto": "Às sextas, o Museu Florestal é grátis.",
+      "icone": "casa",
+      "link": "https://www.urbiaparques.com.br/eventos/museu-florestal-horto"
+    }
+  ],
+  "como_chegar": {
+    "carro": "A entrada principal é na Rua do Horto, 931. O estacionamento fica na Av. José da Rocha Viana.",
+    "estacionamento": "De segunda a sexta, R$ 12 por até 3 horas. Fim de semana e feriado, R$ 19."
+  }
 }

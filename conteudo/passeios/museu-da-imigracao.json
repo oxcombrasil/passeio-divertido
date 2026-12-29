@@ -53,5 +53,55 @@
   "fonte_nome": "Museu da Imigração",
   "fonte_link": "https://museudaimigracao.org.br/visite-o-museu",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Neste prédio da Mooca funcionou a Hospedaria de Imigrantes, a primeira parada de muita gente que chegou ao Brasil para recomeçar a vida. Se a sua família tem um bisavô italiano, japonês ou espanhol, vale procurar essa história com a criança.\nA exposição principal, Migrar: histórias compartilhadas sobre nós, conta quem veio e o que trouxe. Até abril de 2027, a mostra Resiliências reúne mais de 50 fotos e vídeos sobre refugiados.\nO jardim é amplo e bom para descansar. Em algumas datas, sai dali um passeio de maria-fumaça, que costuma ser a parte favorita dos pequenos.",
+  "atracoes": [
+    {
+      "titulo": "Maria-fumaça",
+      "texto": "Trem antigo de verdade, operado pela ABPF em datas marcadas. Até 5 anos, no colo, não paga.",
+      "icone": "metro"
+    },
+    {
+      "titulo": "Espaço de Leitura Infantil",
+      "texto": "Cerca de mil livros e materiais. Em janeiro, de quinta a domingo, das 11h às 17h.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Brincando no Museu",
+      "texto": "Área de brincadeiras de férias, de quarta a domingo, das 11h às 17h.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Retratos de época",
+      "texto": "A família se veste como antigamente e tira uma foto.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Sala da Maquete",
+      "texto": "Visita guiada de 30 a 40 minutos nos fins de semana, às 11h ou às 15h.",
+      "icone": "casa"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Sábado é grátis",
+      "texto": "Vale para as exposições, menos em dias de evento especial. O trem é pago à parte.",
+      "icone": "ingresso",
+      "link": "https://museudaimigracao.org.br/visite-o-museu"
+    },
+    {
+      "titulo": "Confira a data do trem",
+      "texto": "Ele não sai todos os dias.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Cafeteria",
+      "texto": "A cafeteria tem jeito antigo e serve petiscos.",
+      "icone": "comida"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Desça na estação Bresser-Mooca, da Linha 3-Vermelha, saia pela direita e siga pela Rua Visconde de Parnaíba até o número 1.316. São 8 minutos a pé, em linha reta.",
+    "estacionamento": "O museu não tem estacionamento, só bicicletário."
+  }
 }

@@ -39,5 +39,52 @@
   "telefone": "(11) 4297-0600",
   "fonte_nome": "CCBB São Paulo",
   "fonte_link": "https://ccbb.com.br/sao-paulo/normas-de-visitacao/",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Centro Cultural Banco do Brasil ocupa um prédio histórico no centro da cidade desde 2001. Só a entrada, com o pé-direito alto, já impressiona as crianças.\nAs exposições mudam ao longo do ano e costumam ser gratuitas. No mesmo prédio funcionam cinema, teatro, música e um programa educativo que recebe famílias.\nEm janeiro de 2027 estão em cartaz as mostras de Marlene Barros e de Fause Haten, até o dia 25.",
+  "atracoes": [
+    {
+      "titulo": "Exposições que mudam sempre",
+      "texto": "Vale voltar em outra época do ano.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "O prédio",
+      "texto": "Procure com a criança os detalhes do teto, do piso e das escadas.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "CCBB Educativo",
+      "texto": "Atividades e visitas que ajudam a criança a entender o que está vendo.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Café",
+      "texto": "Uma pausa dentro do próprio prédio.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Retire o ingresso antes",
+      "texto": "Mesmo grátis, ele é pedido a partir dos 3 anos.",
+      "icone": "ingresso",
+      "link": "https://ccbb.com.br/sao-paulo/normas-de-visitacao/"
+    },
+    {
+      "titulo": "Fecha às terças",
+      "texto": "Nos outros dias, abre das 9h às 20h.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Mochila no armário",
+      "texto": "Não entra nas salas. A equipe também guarda o carrinho de bebê se estiver cheio.",
+      "icone": "casa"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "A estação São Bento, da Linha 1-Azul, fica a uns 5 minutos a pé.",
+    "carro": "As ruas em volta são de pedestres.",
+    "estacionamento": "O conveniado é na Rua da Consolação, 228: R$ 14 por 6 horas, com o tíquete validado no CCBB. Uma van gratuita faz o trajeto."
+  },
+  "fonte_consultada": "dez/2026"
 }

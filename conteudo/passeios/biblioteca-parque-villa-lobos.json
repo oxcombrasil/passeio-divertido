@@ -47,5 +47,52 @@
   "fonte_nome": "Biblioteca Parque Villa-Lobos",
   "fonte_link": "https://bvl.org.br/perguntas-frequentes/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "No meio do Parque Villa-Lobos, esta biblioteca tem atividade para criança todos os dias: contação de histórias, jogos e brincadeiras, tudo de graça.\nA ludoteca reúne jogos e brinquedos, e há salas de leitura para todas as idades. O playground do parque fica logo ao lado.\nCom a carteirinha, que é gratuita, a criança escolhe um livro e leva para casa. É um bom motivo para voltar.",
+  "atracoes": [
+    {
+      "titulo": "Contação de histórias",
+      "texto": "Faz parte da programação da semana.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Ludoteca",
+      "texto": "Jogos e brinquedos para usar ali mesmo.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Lê no Ninho",
+      "texto": "Encontro de leitura para bebês de 6 meses a 4 anos.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Livro para levar",
+      "texto": "O empréstimo é gratuito.",
+      "icone": "casa"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Faça a carteirinha na hora",
+      "texto": "Basta um documento oficial com foto no balcão.",
+      "icone": "ingresso",
+      "link": "https://bvl.org.br/perguntas-frequentes/"
+    },
+    {
+      "titulo": "Leve só o necessário",
+      "texto": "O guarda-volumes tem pouco espaço.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Olhe a agenda do dia",
+      "texto": "Os horários das atividades mudam.",
+      "icone": "calendario",
+      "link": "https://bvl.org.br/agenda"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Fica perto da estação Villa-Lobos-Jaguaré, da Linha 9-Esmeralda.",
+    "carro": "O endereço é Av. Queiroz Filho, 1205.",
+    "estacionamento": "O do Parque Villa-Lobos, que é pago."
+  }
 }

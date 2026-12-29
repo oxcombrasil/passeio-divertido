@@ -28,5 +28,40 @@
   "fonte_nome": "Prefeitura de São Paulo",
   "fonte_link": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/programacao-sessoes-planet%C3%A1rio",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "No extremo leste da cidade, dentro do Parque do Carmo, o Planetário Professor Acácio Riberi leva a criança para o espaço sem cobrar nada.\nAs luzes se apagam e a cúpula mostra as estrelas, os planetas e as constelações. É uma chance de ver um céu que a iluminação da cidade quase nunca deixa aparecer.\nComo fica no parque, o passeio rende: primeiro o gramado, o lago e os brinquedos, depois a sessão.",
+  "atracoes": [
+    {
+      "titulo": "Sessões na cúpula",
+      "texto": "Estrelas e planetas projetados em volta do público.",
+      "icone": "planeta"
+    },
+    {
+      "titulo": "Parque do Carmo",
+      "texto": "Playground, fonte interativa e lagos do lado de fora.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Veja a programação antes",
+      "texto": "Dias, horários e temas mudam.",
+      "icone": "calendario",
+      "link": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/programacao-sessoes-planet%C3%A1rio"
+    },
+    {
+      "titulo": "Chegue antes",
+      "texto": "As sessões têm lugares limitados.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Medo de escuro",
+      "texto": "Conte antes que a sala fica escura durante a sessão.",
+      "icone": "lua"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Os ônibus 2522-10, 3027-10 e 3062-10 passam pelo Parque do Carmo.",
+    "estacionamento": "Há estacionamento no Parque do Carmo."
+  }
 }

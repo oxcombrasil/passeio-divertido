@@ -39,5 +39,49 @@
   "fonte_nome": "Guia de Áreas Protegidas, Governo de São Paulo",
   "fonte_link": "https://guiadeareasprotegidas.sp.gov.br/ap/parque-estadual-jaragua/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Com 1.135 metros, o Jaraguá é o ponto mais alto da cidade e aparece no horizonte de vários bairros. Do mirante, dá para mostrar à criança como São Paulo é grande.\nO pico fica dentro de um parque estadual com Mata Atlântica, trilhas e playground. Nas caminhadas, com um pouco de sorte, aparecem macaco-prego, tucano-de-bico-verde e até bicho-preguiça.\nTem estrada até perto do alto, então quem está com crianças pequenas não precisa subir tudo a pé.",
+  "atracoes": [
+    {
+      "titulo": "Mirante",
+      "texto": "A cidade inteira na vista, melhor ainda em dia de céu limpo.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Trilhas na mata",
+      "texto": "Escolha na portaria a mais adequada para a idade das crianças.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Macacos e tucanos",
+      "texto": "Vá em silêncio e olhe para o alto das árvores.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Playground",
+      "texto": "Para brincar antes ou depois da subida.",
+      "icone": "crianca"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Agende a visita",
+      "texto": "É o que pede o site oficial.",
+      "icone": "calendario",
+      "link": "https://guiadeareasprotegidas.sp.gov.br/ap/parque-estadual-jaragua/"
+    },
+    {
+      "titulo": "Leve água, lanche e casaco",
+      "texto": "No alto venta mais, mesmo em dia quente.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Não alimente os macacos",
+      "texto": "Comida de gente faz mal a eles.",
+      "icone": "bicho"
+    }
+  ],
+  "como_chegar": {
+    "estacionamento": "Há estacionamento no parque."
+  }
 }

@@ -41,5 +41,61 @@
   "telefone": "(11) 4522-0499",
   "fonte_nome": "Mundo das Crianças",
   "fonte_link": "https://mundodascriancasjundiai.com.br",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Mundo das Crianças é um parque público de Jundiaí pensado, do começo ao fim, para a infância. A entrada é livre, e o mapa tem 22 pontos para explorar.\nUm foguete para subir, casa na árvore, fontes para se molhar, pedalinho e muito playground. Os maiores têm parkour, pista de skate, escalada e quadras.\nÉ um bate e volta que rende o dia inteiro sem gastar com ingresso.",
+  "atracoes": [
+    {
+      "titulo": "Foguete",
+      "texto": "Um brinquedo para se sentir astronauta.",
+      "icone": "planeta"
+    },
+    {
+      "titulo": "Prainha e fontes",
+      "texto": "Água para brincar e se refrescar.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Casa da Árvore e mirantes",
+      "texto": "Para subir e olhar tudo do alto.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Pedalinhos",
+      "texto": "Para pedalar em cima da água.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Parkour, skate e escalada",
+      "texto": "Para crianças maiores e adolescentes.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Espaço Pet",
+      "texto": "O cachorro também tem lugar.",
+      "icone": "bicho"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Leve troca de roupa e toalha",
+      "texto": "Ninguém resiste às fontes.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Entrada até as 16h",
+      "texto": "Não abre às segundas. Em dias de chuva e vento forte, o parque pode fechar.",
+      "icone": "calendario",
+      "link": "https://mundodascriancasjundiai.com.br"
+    },
+    {
+      "titulo": "Lanchonete no parque",
+      "texto": "Fica no ponto 12 do mapa.",
+      "icone": "comida"
+    }
+  ],
+  "como_chegar": {
+    "carro": "Siga pela Rodovia João Cereser, pista sul, até o km 64, no bairro Pinheirinho.",
+    "estacionamento": "Há estacionamento no parque, no ponto 2 do mapa."
+  },
+  "fonte_consultada": "dez/2026"
 }

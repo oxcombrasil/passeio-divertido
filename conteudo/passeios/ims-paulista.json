@@ -38,5 +38,50 @@
   "telefone": "(11) 2842-9120",
   "fonte_nome": "Instituto Moreira Salles",
   "fonte_link": "https://ims.com.br/ims-paulista-welcome",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Instituto Moreira Salles é a casa da fotografia na Avenida Paulista. O prédio de vidro sobe por escadas rolantes, e a chegada ao andar aberto, com a avenida lá embaixo, já faz parte do passeio.\nFoto é uma arte fácil de conversar com criança: quem são essas pessoas, onde elas estão, o que aconteceu antes do clique? Dá para montar uma história em cada parede.\nAs exposições são gratuitas e mudam ao longo do ano. No prédio há também biblioteca, cinema e restaurante.",
+  "atracoes": [
+    {
+      "titulo": "Exposições de fotografia",
+      "texto": "Imagens de várias épocas e lugares do mundo.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "A Paulista vista de cima",
+      "texto": "Um bom lugar para a criança tirar as próprias fotos.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Biblioteca de fotografia",
+      "texto": "Livros grandes, cheios de imagens.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Cinema",
+      "texto": "Veja a programação e a classificação antes.",
+      "icone": "lua"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Guarda-volumes gratuito",
+      "texto": "Mochila, guarda-chuva e comida não entram nas exposições.",
+      "icone": "casa",
+      "link": "https://ims.com.br/ims-paulista-welcome"
+    },
+    {
+      "titulo": "Última entrada às 19h30",
+      "texto": "Fecha às segundas-feiras.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Veja o tema antes",
+      "texto": "Algumas mostras tratam de assuntos fortes para crianças pequenas.",
+      "icone": "crianca"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Av. Paulista, 2424."
+  },
+  "fonte_consultada": "dez/2026"
 }

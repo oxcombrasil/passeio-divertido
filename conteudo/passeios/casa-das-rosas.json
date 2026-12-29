@@ -38,5 +38,40 @@
   "telefone": "(11) 3285-6986",
   "fonte_nome": "Casa das Rosas",
   "fonte_link": "https://casadasrosas.org.br",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Entre os prédios altos do começo da Avenida Paulista, sobrou um casarão antigo com jardim de roseiras. A Casa das Rosas é um dos últimos lugares para ver como era a avenida quando ali só havia mansões.\nHoje ela é um museu dedicado à poesia e à literatura, com exposições e atividades gratuitas. O jardim abre todos os dias, das 7h às 22h, e serve de respiro no meio do passeio.\nFica a poucos passos da Japan House. As duas visitas são curtas e cabem na mesma tarde.",
+  "atracoes": [
+    {
+      "titulo": "Jardim de rosas",
+      "texto": "Um lugar para sentar, cheirar as flores e tirar fotos.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "O casarão",
+      "texto": "Escadas, janelas e salas de uma casa de outro tempo.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Literatura e poesia",
+      "texto": "Exposições e oficinas ligadas aos livros.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Jardim aberto até a noite",
+      "texto": "Mesmo quando o museu está fechado.",
+      "icone": "lua",
+      "link": "https://casadasrosas.org.br"
+    },
+    {
+      "titulo": "Junte com a Paulista",
+      "texto": "Aos domingos, a avenida fecha para carros e vira área de brincadeira.",
+      "icone": "sol"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Av. Paulista, 37."
+  },
+  "fonte_consultada": "dez/2026"
 }

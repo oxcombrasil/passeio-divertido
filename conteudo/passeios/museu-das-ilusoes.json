@@ -54,5 +54,56 @@
   "fonte_nome": "Museu das Ilusões",
   "fonte_link": "https://museudasilusoes.com.br",
   "fonte_data": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "No Museu das Ilusões, o cenário só faz sentido quando a câmera entra em ação. Tem cadeira que transforma o pai em miniatura, pés de gigante, panquecas enormes e uma sala de espelhos cheia de luzes que parecem não acabar.\nA visita leva cerca de uma hora, mas ninguém apressa ninguém. A brincadeira é achar o ponto certo para a foto e entender por que o olho se enganou.\nFica dentro do shopping SP Market, então funciona com qualquer tempo.",
+  "atracoes": [
+    {
+      "titulo": "Sala de espelhos",
+      "texto": "Luzes que se repetem até parecer um céu sem fim.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Família em miniatura",
+      "texto": "Dependendo de onde cada um fica, o adulto encolhe e a criança cresce.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Túnel de luzes",
+      "texto": "Atravessar já é uma brincadeira.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Pés de gigante e gorila",
+      "texto": "Cenários grandes para fotos engraçadas.",
+      "icone": "foto"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Três pessoas já pagam menos",
+      "texto": "Em grupo de três ou mais, cada um paga R$ 45. Menores de 5 anos não pagam.",
+      "icone": "ingresso",
+      "link": "https://museudasilusoes.com.br/"
+    },
+    {
+      "titulo": "Bateria cheia no celular",
+      "texto": "Todo o passeio é feito de fotos.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Hora marcada",
+      "texto": "O ingresso vale para o dia e o horário comprados. A última entrada é uma hora antes de fechar.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Lanche antes ou depois",
+      "texto": "Comida e bebida não entram. A praça de alimentação do shopping resolve.",
+      "icone": "comida"
+    }
+  ],
+  "como_chegar": {
+    "carro": "A entrada é pelo shopping SP Market, na Av. das Nações Unidas, 22.540.",
+    "estacionamento": "É o do shopping, pago à parte e sem desconto."
+  },
+  "fonte_consultada": "dez/2026"
 }

@@ -60,5 +60,45 @@
   "fonte_nome": "Museu das Culturas Indígenas",
   "fonte_link": "https://museudasculturasindigenas.org.br/visite/ingressos-e-gratuidade/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Neste museu, quem conta a história são os próprios povos indígenas. As exposições são criadas com a participação de indígenas de várias etnias, e a comissão que cuida delas é formada por artistas indígenas.\nPara a criança, é um jeito de entender que não existe um povo indígena só. São muitos, vivos hoje, e com muito a ensinar sobre a natureza, a arte e o modo de viver.\nO prédio tem vários andares e um pátio externo, onde dá para fazer o lanche. Fica ao lado do Parque da Água Branca, então os dois passeios se completam.",
+  "atracoes": [
+    {
+      "titulo": "Arte de vários povos",
+      "texto": "Pinturas, objetos, vídeos e histórias contadas por quem vive essas culturas.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Peças para tocar",
+      "texto": "Parte do acervo é tátil, com vídeos em Libras e audiodescrição.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Pátio externo",
+      "texto": "Bom para uma pausa e para comer.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Quinta é grátis",
+      "texto": "E o museu abre até as 20h. Até 7 anos não paga em nenhum dia, com documento.",
+      "icone": "ingresso",
+      "link": "https://museudasculturasindigenas.org.br/visite/ingressos-e-gratuidade/"
+    },
+    {
+      "titulo": "Fotos só com o celular",
+      "texto": "Sem flash. Câmeras fotográficas não entram.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Menores de 12 anos",
+      "texto": "Precisam ficar sempre com um adulto.",
+      "icone": "crianca"
+    }
+  ],
+  "como_chegar": {
+    "carro": "O endereço é Rua Dona Germaine Burchard, 451.",
+    "estacionamento": "O museu não tem, mas há opções pagas no bairro. Tem bicicletário."
+  }
 }

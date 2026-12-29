@@ -41,5 +41,46 @@
   "fonte_nome": "Prefeitura de Santana de Parnaíba",
   "fonte_link": "https://www.santanadeparnaiba.sp.gov.br/culturaeturismo/PontosTuristicos/index.html",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Perto da capital, Santana de Parnaíba guarda o maior conjunto colonial protegido do estado: 209 construções, algumas do século 16. Andar pelo centro é como entrar em outro tempo.\nO passeio é a pé, entre casas coloniais. No meio do caminho aparecem a igreja matriz, o coreto de 1898 e um casarão do século 17 que virou museu.\nNo Caminhos do Tietê, um conjunto de 36 esculturas conta a história dos bandeirantes e dos indígenas. É bom conversar com as crianças sobre os dois lados dessa história.",
+  "atracoes": [
+    {
+      "titulo": "Centro Histórico",
+      "texto": "Um museu a céu aberto, de graça.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Caminhos do Tietê",
+      "texto": "36 esculturas, pista para caminhar e uma cascata.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Museu Anhanguera",
+      "texto": "Um casarão do século 17, com objetos, fotos e mapas.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Praça e coreto",
+      "texto": "Uma pausa ao lado da igreja, com espaço para correr um pouco.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Morro do Cruzeiro",
+      "texto": "Mirante com vista da cidade e do rio.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Igreja matriz",
+      "texto": "Abre de terça a sábado, das 8h às 17h.",
+      "icone": "relogio",
+      "link": "https://www.santanadeparnaiba.sp.gov.br/culturaeturismo/PontosTuristicos/index.html"
+    },
+    {
+      "titulo": "Tênis no pé",
+      "texto": "O centro histórico se visita andando.",
+      "icone": "crianca"
+    }
+  ]
 }

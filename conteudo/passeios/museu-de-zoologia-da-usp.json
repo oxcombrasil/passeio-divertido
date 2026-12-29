@@ -42,5 +42,45 @@
   "fonte_nome": "Museu de Zoologia da USP",
   "fonte_link": "https://mz.usp.br/pt/visitas/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Museu de Zoologia faz parte da USP e é, ao mesmo tempo, um centro de pesquisa. Atrás das vitrines trabalham cientistas que estudam insetos, animais marinhos, peixes, aves e mamíferos.\nA exposição atual se chama Biodiversidade: conhecer para preservar. Ela ajuda a criança a entender por que existem tantos bichos diferentes e o que acontece quando um deles desaparece.\nÉ gratuito, sem agendamento para famílias, e fica a poucos minutos do Museu do Ipiranga. Dá para fazer os dois no mesmo dia.",
+  "atracoes": [
+    {
+      "titulo": "Bichos em tamanho real",
+      "texto": "A chance de chegar perto e comparar tamanhos, dentes, asas e patas.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Biodiversidade",
+      "texto": "A exposição mostra a variedade da vida e por que ela precisa de cuidado.",
+      "icone": "ciencia"
+    },
+    {
+      "titulo": "Visita no seu tempo",
+      "texto": "Não há limite de duração.",
+      "icone": "relogio"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Mochila no armário",
+      "texto": "Bolsas não entram na exposição. O guarda-volumes é gratuito, com espaço limitado.",
+      "icone": "casa",
+      "link": "https://mz.usp.br/pt/visitas/"
+    },
+    {
+      "titulo": "Pode ter fila",
+      "texto": "Quando lota, a entrada é controlada.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Família não precisa agendar",
+      "texto": "Só grupos com mais de 15 pessoas.",
+      "icone": "crianca"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "A estação é a Alto do Ipiranga, da Linha 2-Verde. Dezesseis linhas de ônibus da cidade passam perto.",
+    "carro": "O endereço é Av. Nazaré, 481."
+  }
 }

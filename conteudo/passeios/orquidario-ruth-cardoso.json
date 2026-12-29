@@ -36,5 +36,46 @@
   "fonte_nome": "Parque Villa-Lobos",
   "fonte_link": "https://parquevillalobos.com.br/orquidario/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Dentro do Parque Villa-Lobos, uma construção redonda em forma de oca guarda dezenas de espécies de orquídeas. O projeto é do arquiteto Décio Tozzi, e o nome homenageia a antropóloga Ruth Cardoso.\nCada orquídea tem um apelido e um formato. Transforme a visita em brincadeira: qual delas parece uma borboleta? Qual lembra a Branca de Neve?\nÉ uma parada curta, de graça, ótima para descansar do sol no meio de um dia de parque.",
+  "atracoes": [
+    {
+      "titulo": "Orquídea-borboleta",
+      "texto": "As pétalas parecem asas abertas.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Branca-de-Neve",
+      "texto": "Pequena e toda branca.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Orquídea-tigre",
+      "texto": "Manchada como o bicho.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "A oca",
+      "texto": "Repare no teto e em como a luz entra.",
+      "icone": "casa"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Olhar sem tocar",
+      "texto": "As flores são delicadas. Combine isso antes de entrar.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Fecha segunda e terça",
+      "texto": "Abre de quarta a domingo, das 10h às 18h.",
+      "icone": "calendario",
+      "link": "https://parquevillalobos.com.br/orquidario/"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Desça na estação Villa-Lobos-Jaguaré, da Linha 9-Esmeralda, e siga pela passarela.",
+    "carro": "Fica dentro do Parque Villa-Lobos.",
+    "estacionamento": "O do parque, que é pago."
+  }
 }

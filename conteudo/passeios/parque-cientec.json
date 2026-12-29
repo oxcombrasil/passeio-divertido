@@ -37,5 +37,55 @@
   "fonte_nome": "Parque CienTec USP",
   "fonte_link": "https://www.parquecientec.usp.br/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O CienTec é um museu a céu aberto da USP, em frente ao Zoológico, e pouca gente conhece. São mais de vinte brinquedos de física espalhados pelo parque, feitos para mexer, subir e testar.\nQuem recebe a família são estudantes da USP, que explicam cada experiência. Dá para arrepiar o cabelo no gerador de Van de Graaff, deitar em uma cama de pregos e andar de bicicleta no alto.\nTudo é gratuito, inclusive o estacionamento.",
+  "atracoes": [
+    {
+      "titulo": "Gerador de Van de Graaff",
+      "texto": "Aquele que deixa o cabelo em pé.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Cama de pregos e bicicleta aérea",
+      "texto": "A física explica por que ninguém se machuca e ninguém cai.",
+      "icone": "ciencia"
+    },
+    {
+      "titulo": "Planetário e Alameda do Sistema Solar",
+      "texto": "Os planetas em um passeio a pé.",
+      "icone": "planeta"
+    },
+    {
+      "titulo": "Trilha do Lago",
+      "texto": "Mata Atlântica dentro da cidade.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Estação meteorológica",
+      "texto": "Como se mede a chuva, o vento e a temperatura.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Leve lanche",
+      "texto": "Não vendem comida no parque.",
+      "icone": "comida",
+      "link": "https://www.parquecientec.usp.br/"
+    },
+    {
+      "titulo": "Não abre aos domingos",
+      "texto": "Funciona de segunda a sábado, e fecha em feriados e emendas.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Família não agenda",
+      "texto": "Só é obrigatório para mais de 10 pessoas. Vale ligar antes para saber a programação do dia: (11) 2648-4312.",
+      "icone": "crianca"
+    }
+  ],
+  "como_chegar": {
+    "carro": "Fica na Av. Miguel Estefano, 4200, em frente ao Zoológico.",
+    "estacionamento": "É gratuito durante o horário de visita."
+  }
 }

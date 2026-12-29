@@ -43,5 +43,50 @@
   "fonte_nome": "Urbia Parques",
   "fonte_link": "https://www.urbiaparques.com.br/eventos/museu-florestal-horto",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "Inaugurado em 1931, este é um museu em que o próprio prédio faz parte da coleção. Portas, forros e pisos foram feitos com madeiras de mais de 30 espécies brasileiras.\nO acervo tem peças entalhadas, sementes, aquarelas e gravuras em madeira. Os vitrais coloridos e a pintura das árvores nativas chamam a atenção dos pequenos.\nA visita é curta e combina com uma manhã no Horto Florestal, que fica em volta.",
+  "atracoes": [
+    {
+      "titulo": "Uma casa feita de árvores",
+      "texto": "Tente contar com a criança quantas cores de madeira aparecem no chão.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Sementes e entalhes",
+      "texto": "Peças de vários tamanhos e formatos.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Vitrais coloridos",
+      "texto": "Feitos pela Casa Conrado.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Pinturas gigantes",
+      "texto": "Um painel a óleo conta a história de São Paulo.",
+      "icone": "foto"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Você entra de pantufa",
+      "texto": "A visita é com sapatilhas emprestadas na entrada ou de meia, para não riscar o piso.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Não pode tocar",
+      "texto": "Fotos podem, sem flash. Comida e bichos ficam fora.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Sexta é grátis",
+      "texto": "O ingresso é retirado no próprio museu.",
+      "icone": "ingresso",
+      "link": "https://www.urbiaparques.com.br/eventos/museu-florestal-horto"
+    }
+  ],
+  "como_chegar": {
+    "carro": "Fica dentro do Horto Florestal, com entrada pela Rua do Horto, 931.",
+    "estacionamento": "O do parque, na Av. José da Rocha Viana: R$ 12 por até 3 horas em dia útil e R$ 19 em fim de semana e feriado."
+  }
 }
