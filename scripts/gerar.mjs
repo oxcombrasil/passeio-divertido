@@ -68,6 +68,9 @@ const destaques = ler('conteudo/destaques.json').destaques.flatMap(d => {
 });
 if (!destaques.length) erros.push('destaques: precisa de pelo menos um passeio publicado');
 
+// Boas ideias da home: a ordem é a do painel. Quem não estiver aberto no dia dá a vez ao próximo da lista.
+const ideias = ler('conteudo/ideias.json').ideias.filter(s => passeios.some(p => p.im === s) || console.warn(`Ideia sem passeio publicado, ficou de fora: ${s}`));
+
 if (erros.length) {
   for (const e of erros) console.error(`${process.env.GITHUB_ACTIONS ? '::error::' : 'Erro: '}${e}`);
   process.exit(1);
@@ -85,6 +88,7 @@ const PASSEIOS=[
 ${linhas(passeios)}
 ];
 const DESTAQUES=${JSON.stringify(destaques)};
+const IDEIAS=${JSON.stringify(ideias)};
 // Troca o preço sozinho quando chega a data marcada no painel
 {const h=new Date(),hoje=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(n=>String(n).padStart(2,'0')).join('-');
 for(const p of PASSEIOS)for(const f of p.pf||[])if(f.de<=hoje){p.a=f.a;if(f.c)p.c=f.c;if(f.gp)p.gp=f.gp}}

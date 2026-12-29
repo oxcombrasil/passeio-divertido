@@ -304,3 +304,17 @@ singletons:
           - { name: passeio, label: Passeio, widget: relation, collection: passeios, value_field: '{{slug}}', display_fields: [nome], search_fields: [nome] }
           - { name: titulo, label: Frase grande, widget: string }
           - { name: foto, label: Foto grande, widget: object, fields: [{ include: foto }] }
+  - name: ideias
+    label: Boas ideias da home
+    icon: lightbulb
+    file: conteudo/ideias.json
+    fields:
+      - name: ideias
+        label: Passeios, do mais importante para o menos
+        widget: relation
+        multiple: true
+        collection: passeios
+        value_field: '{{slug}}'
+        display_fields: [nome]
+        search_fields: [nome, bairro]
+        hint: 'A home mostra seis por vez: os primeiros da lista que estiverem abertos no dia escolhido, variando tipo e zona. Vale deixar uns 20, para sempre ter opção.'
