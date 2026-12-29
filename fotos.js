@@ -56,7 +56,6 @@ const FOTOS={
 "masp":{"titulo":"Avenida Paulista vista da Gazeta","autor":"Leonardo Aguiar","url":"https://www.flickr.com/photos/sensechange/6875385194","lic":"CC BY 2.0"},
 "ims-paulista":{"titulo":"Photo exhibition","autor":"lirneasia","url":"https://www.flickr.com/photos/lirneasia/4208575092","lic":"CC BY 2.0"},
 "centro-cultural-coreano":{"titulo":"Gyeongbokgung","autor":"whyyan","url":"https://www.flickr.com/photos/whyyan/8192773702","lic":"CC BY 2.0"},
-"mercado-municipal":{"titulo":"Conservas no Mercado Municipal de São Paulo","autor":"Pedro Antunes","url":"https://www.flickr.com/photos/peantunes/3431349975","lic":"CC BY 2.0"},
 "ccbb":{"titulo":"CCBB Rio","autor":"Cesar Cardoso","url":"https://www.flickr.com/photos/cesarcardoso/6697722157","lic":"CC BY 2.0"},
 "casa-das-rosas":{"titulo":"Point Defiance Park's rose garden","autor":"Jason Riedy","url":"https://www.flickr.com/photos/jason-riedy/3608381700","lic":"CC BY 2.0"},
 "livraria-martins-fontes":{"titulo":"Wy'East Book Store, Welches - horizontal - 249","autor":"Mt. Hood Territory","url":"https://www.flickr.com/photos/mt_hood_territory/8426372813","lic":"CC BY 2.0"},

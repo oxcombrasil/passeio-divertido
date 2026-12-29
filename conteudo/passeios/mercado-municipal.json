@@ -3,7 +3,7 @@
   "nome": "Mercado Municipal de São Paulo",
   "frase": "Frutas que ninguém conhece, vitrais enormes e o sanduíche de mortadela.",
   "tema": "show",
-  "oculto": false,
+  "oculto": true,
   "fotos": [
     {
       "arquivo": "/img/mercado-municipal.jpg",
