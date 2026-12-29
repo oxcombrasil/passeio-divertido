@@ -5,7 +5,12 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/capa-oficina-1.jpg"
+      "arquivo": "/img/ferias-no-catavento.jpg",
+      "legenda": "Foto ilustrativa: criança plantando sementes em um vaso",
+      "titulo": "Criança plantando sementes em um vaso",
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
     }
   ],
   "comeca_em": "2027-01-05",

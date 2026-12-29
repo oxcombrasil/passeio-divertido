@@ -10,10 +10,11 @@
   "fotos": [
     {
       "arquivo": "/img/ferias-no-mam.jpg",
-      "titulo": "wall",
-      "autor": "Lauren  Lonergan",
-      "licenca": "CC BY 2.0",
-      "link": "https://www.flickr.com/photos/57890884@N05/20285273788"
+      "legenda": "Foto ilustrativa: crianças mostrando peças feitas com palitos coloridos",
+      "titulo": "Crianças mostrando peças feitas com palitos coloridos",
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
     }
   ],
   "zona": "sul",

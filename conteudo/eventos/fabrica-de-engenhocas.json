@@ -5,7 +5,12 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/capa-oficina-3.jpg"
+      "arquivo": "/img/fabrica-de-engenhocas.jpg",
+      "legenda": "Foto ilustrativa: criança montando blocos de madeira",
+      "titulo": "Criança montando blocos de madeira",
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
     }
   ],
   "comeca_em": "2027-01-02",

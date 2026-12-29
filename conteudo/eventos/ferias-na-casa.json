@@ -5,7 +5,12 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/capa-oficina-1.jpg"
+      "arquivo": "/img/ferias-na-casa.jpg",
+      "legenda": "Foto ilustrativa: crianças fazendo trabalhos manuais",
+      "titulo": "Crianças fazendo trabalhos manuais",
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
     }
   ],
   "comeca_em": "2027-01-14",

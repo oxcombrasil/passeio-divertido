@@ -10,10 +10,11 @@
   "fotos": [
     {
       "arquivo": "/img/estacao-ferias.jpg",
-      "titulo": "crayola-crayons-bucket",
-      "autor": "Meaghan  O'Neill",
-      "licenca": "CC BY 2.0",
-      "link": "https://www.flickr.com/photos/princesswhycome/4512890809"
+      "legenda": "Foto ilustrativa: crianças brincando juntas em volta da mesa",
+      "titulo": "Crianças brincando juntas em volta da mesa",
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
     }
   ],
   "zona": "centro",

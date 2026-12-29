@@ -10,10 +10,9 @@
   "fotos": [
     {
       "arquivo": "/img/museu-da-imaginacao.jpg",
-      "titulo": "childrens museum t-rex hunting",
-      "autor": "Paul J Everett",
-      "licenca": "CC BY 2.0",
-      "link": "https://www.flickr.com/photos/paul_everett82/331333342"
+      "legenda": "Fachada do Museu da Imaginação",
+      "do_lugar": true,
+      "titulo": "Fachada do Museu da Imaginação"
     }
   ],
   "zona": "oeste",

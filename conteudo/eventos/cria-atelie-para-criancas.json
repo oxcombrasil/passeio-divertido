@@ -5,7 +5,12 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/capa-oficina-1.jpg"
+      "arquivo": "/img/cria-atelie-para-criancas.jpg",
+      "legenda": "Foto ilustrativa: criança pintando com tinta",
+      "titulo": "Criança pintando com tinta",
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
     }
   ],
   "comeca_em": "2027-01-03",

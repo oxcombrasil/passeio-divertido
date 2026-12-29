@@ -7,10 +7,12 @@
   "fotos": [
     {
       "arquivo": "/img/parque-ibirapuera.jpg",
-      "titulo": "IMG_0284",
-      "autor": "Adam",
-      "licenca": "CC BY 2.0",
-      "link": "https://www.flickr.com/photos/adpal80/65780966/"
+      "legenda": "Lago do Parque Ibirapuera com a cidade ao fundo",
+      "do_lugar": true,
+      "titulo": "Lago do Parque Ibirapuera com a cidade ao fundo",
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
     }
   ],
   "zona": "sul",

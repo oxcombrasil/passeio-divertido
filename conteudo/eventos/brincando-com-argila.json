@@ -5,7 +5,12 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/capa-oficina-2.jpg"
+      "arquivo": "/img/brincando-com-argila.jpg",
+      "legenda": "Foto ilustrativa: duas crianças modelando argila à mesa",
+      "titulo": "Duas crianças modelando argila à mesa",
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
     }
   ],
   "comeca_em": "2027-01-07",
