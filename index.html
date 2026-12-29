@@ -21,7 +21,7 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .noite .topo{box-shadow:0 0 0 3px #fff}.noite .sl img{filter:brightness(.6) saturate(.8)}
 .sl>div{position:relative;z-index:1;max-width:560px}
 .sl h2{font-size:clamp(38px,5.4vw,70px);margin:8px 0 14px}.sl p{font-size:18px;max-width:42ch}
-.pil{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:99px;border:0;background:#fff;color:#141d2e;font-weight:600;margin-top:24px}
+.pil{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:99px;border:0;background:#fff;color:#141d2e;font-weight:600;margin-top:24px;text-decoration:none}
 header{position:absolute;z-index:3;inset:0 0 auto;padding:18px clamp(16px,2.4vw,32px);display:flex;align-items:center;gap:10px}
 .lg{display:block;height:54px;aspect-ratio:1207/331;fill:var(--l1,currentColor)}
 .logo{margin-right:auto;display:flex;align-items:center;gap:12px;text-decoration:none;white-space:nowrap;flex:none;transition:color .25s}.logo small{font-size:14px;font-weight:600;line-height:1.1;border-left:1.5px solid;padding-left:12px}
@@ -61,7 +61,7 @@ header .ig{display:none;width:48px;height:48px;padding:0;place-items:center}head
 .cd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s;z-index:-2}.cd:hover img{transform:scale(1.04)}
 .cd::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0a121c40,#0a121c00 30%,#0a121c00 45%,#0a121ce0)}
 .noite .cd img{filter:brightness(.8)}
-.ab{position:absolute;inset:0;border:0;background:none;color:inherit;text-align:left;padding:16px 60px 16px 16px;display:flex;flex-direction:column;justify-content:flex-end;gap:5px;width:100%;border-radius:20px}.ab:focus-visible{outline-offset:-5px}
+.ab{position:absolute;inset:0;border:0;background:none;color:inherit;text-align:left;padding:16px 60px 16px 16px;display:flex;flex-direction:column;justify-content:flex-end;gap:5px;width:100%;border-radius:20px;text-decoration:none}.ab:focus-visible{outline-offset:-5px}
 .ab h3{font-size:20px}.ab span{display:flex;gap:6px;font-size:14px;align-items:flex-start;line-height:1.35}.ab .i{width:16px;height:16px;margin-top:1px}
 .tg{position:absolute;left:12px;top:12px;max-width:calc(100% - 72px);background:#fff;color:#141d2e;border-radius:18px;padding:5px 12px;font-size:14px;font-weight:600;line-height:1.3;pointer-events:none}
 .cd .ro{position:absolute;right:12px;pointer-events:none;bottom:14px;width:40px;height:40px}.cd .sv{pointer-events:auto;top:8px;bottom:auto;right:8px;width:44px;height:44px}
@@ -84,7 +84,7 @@ footer{background:var(--faixa);padding-block:34px;font-size:15px;color:var(--sof
 .ops{padding-block:clamp(36px,5vw,60px);border-top:1px solid var(--line)}.ops h2{font-size:clamp(28px,2.9vw,40px);margin-bottom:22px}
 #oplista,.avd ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}#oplista{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
 .op{background:var(--faixa);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:10px}.op p{flex:1}.op small{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px}.op b{color:var(--ink)}
-.op button{border:0;background:none;padding:0;min-height:44px;flex:1 0 100%;text-align:left;text-decoration:underline;font-weight:600}
+.op small a[href^=passeios]{display:flex;align-items:center;min-height:44px;flex:1 0 100%;font-weight:600}
 .avd{border-top:1px solid var(--line);margin-top:10px;padding-top:20px}.avd h3{font-size:21px;margin-bottom:6px}.avd>p{color:var(--soft);margin-bottom:14px}.avd ul{margin-bottom:16px}
 #avx{position:absolute;right:12px;top:12px;width:46px;height:46px}#avf{display:grid;gap:16px}#avf h2{padding-right:52px}
 .ca{display:block;border:0;padding:0;margin:0;font-weight:600;font-size:15px}.ca legend{padding:0}.ca small{font-weight:400;font-size:14px;color:var(--soft)}
@@ -119,7 +119,6 @@ footer{background:var(--faixa);padding-block:34px;font-size:15px;color:var(--sof
 <dialog id="cal" aria-labelledby="cm"><div class="ct"><h2 id="cm" aria-live="polite"></h2><button type="button" id="ca" aria-label="Mês anterior"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="cp" aria-label="Próximo mês"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 <div class="cs" aria-hidden="true"><span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span></div><div id="cg" role="group" aria-labelledby="cm"></div>
 <div class="cr"><button type="button" class="lk" id="cq0">Qualquer dia</button><button type="button" class="lk" id="cf">Fechar</button></div></dialog>
-<dialog id="dlg" aria-labelledby="dn"><button class="ro" id="fecha" type="button" aria-label="Fechar"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="det"></div></dialog>
 <script src="passeios.js"></script><script src="fotos.js"></script><script src="config.js"></script><script src="avaliacoes.js"></script>
 <script>
 {
@@ -162,17 +161,8 @@ const selo=p=>{const v=custo(p,S);return v===0?(p.extra?'Entrada grátis':'Grát
 const heart=p=>`<button class="ro sv" type="button" data-sal="${esc(p.n)}" aria-pressed="${sal.includes(p.n)}" aria-label="Salvar ${esc(p.n)}">${CORA}</button>`;
 const turno=p=>{if(!abreNoite(p,S.q))return '';const d=!S.q&&p.nt?.includes?p.nt:null;
   return p.sn?`<span>${LUA}Só à noite</span>`:d?`<span>${LUA}Noite ${d.length<3?d.map(x=>DIAS[x]).join(' e '):'de '+DIA[d[0]]+' a '+DIA[d.at(-1)]}</span>`:`<span>${SOL}${LUA}Dia e noite</span>`};
-const cartao=p=>`<article class="cd"><img src="${foto(p)}" alt="" loading="lazy"><button class="ab" type="button" data-ver="${esc(p.n)}"><h3>${esc(p.n)}</h3><span>${PINO}${esc(p.b)}</span><span>${RIR}${idade(p)}</span>${turno(p)}${AV.selo(p.n)}${!S.q&&p.g&&cheio(p,S)?`<span>${TIQ}Grátis ${p.g.map(x=>DIAS[x]).join(' e ')}</span>`:''}</button><span class="tg">${selo(p)}</span><span class="ro" aria-hidden="true">${SETA}</span>${heart(p)}</article>`;
+const cartao=p=>`<article class="cd"><img src="${foto(p)}" alt="" loading="lazy"><a class="ab" href="passeios/${p.im}/"><h3>${esc(p.n)}</h3><span>${PINO}${esc(p.b)}</span><span>${RIR}${idade(p)}</span>${turno(p)}${AV.selo(p.n)}${!S.q&&p.g&&cheio(p,S)?`<span>${TIQ}Grátis ${p.g.map(x=>DIAS[x]).join(' e ')}</span>`:''}</a><span class="tg">${selo(p)}</span><span class="ro" aria-hidden="true">${SETA}</span>${heart(p)}</article>`;
 
-const contato=p=>{const num=t=>t.replace(/\D/g,''),l=[];
-  if(p.ig)l.push(`Instagram: <a href="https://www.instagram.com/${esc(p.ig)}/">@${esc(p.ig)}</a>`);
-  if(p.s)l.push(`Site: <a href="https://${esc(p.s)}">${esc(p.s.replace(/^www\./,'').replace(/\/$/,''))}</a>`);
-  if(p.wa)l.push(`WhatsApp: <a href="https://wa.me/55${num(p.wa)}">${esc(p.wa)}</a>`);
-  if(p.tel)l.push(`Telefone: <a href="tel:${/^0800/.test(p.tel)?num(p.tel):'+55'+num(p.tel)}">${esc(p.tel)}</a>`);
-  if(p.em)l.push(`E-mail: <a href="mailto:${esc(p.em)}">${esc(p.em)}</a>`);
-  return l.length?`<dt>Redes e contato</dt><dd>${l.join('<br>')}</dd>`:''};
-function abre(n){const p=PASSEIOS.find(x=>x.n===n),g=(p.g||[]).map(x=>DIAS[x]).join(' e ');
-  $('det').innerHTML=`<img src="${foto(p)}" alt=""><div class="dt"><h2 id="dn">${esc(p.n)}</h2><p style="margin-top:10px">${esc(p.x)}</p><dl><dt>Horário</dt><dd>${esc(p.h)}${p.conf?'. Confirme antes de ir.':''}</dd><dt>Endereço</dt><dd>${esc(p.e)}. <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.n+(p.z==='arredores'?', '+p.e+', SP':' São Paulo'))}">Ver no Google Maps</a></dd><dt>Entradas</dt><dd>${p.gp?`${rs(p.gp)} no total.`:p.a===0&&!p.c?'Gratuitas.':`${rs(cheio(p,S))} no total. Adulto: ${rs(p.a)}. ${S.i.map(i=>`Criança, ${anos(i)}: ${rs(crianca(p,i))}`).join('. ')}.`}${g?` Grátis ${g}.`:''} ${esc(p.k||'')}</dd><dt>Idade</dt><dd>${idade(p)}</dd>${contato(p)}<dt>Fonte</dt><dd><a href="${esc(p.l)}">${esc(p.f)}</a>, ${p.v?'consultado em '+p.v:p.u==='sem data'?'página sem data':'atualizada em '+p.u}${p.nc?'. O site oficial não informa tudo, então confirme horário e preço com o lugar.':''}</dd></dl>${AV.detalhe(p.n)}</div>`;$('dlg').showModal();$('dlg').scrollTop=0}
 
 function pop(){$('pop').innerHTML=`<div class="li"><span>Adultos</span><button type="button" data-ad="-1" aria-label="Menos adultos">−</button><b>${S.ad}</b><button type="button" data-ad="1" aria-label="Mais adultos">+</button></div>`+S.i.map((i,k)=>`<div class="li"><span>${S.i.length>1?`Criança ${k+1}`:'Criança'}</span><button type="button" data-k="${k}" data-v="-1" aria-label="Diminuir idade">−</button><b>${anos(i)}</b><button type="button" data-k="${k}" data-v="1" aria-label="Aumentar idade">+</button></div>`).join('')+`<div class="li">${S.i.length<4?'<button type="button" class="lk" style="width:auto;border-radius:99px;font-size:15px" data-nova>Mais uma</button>':''}${S.i.length>1?'<button type="button" class="lk" style="width:auto;border-radius:99px;font-size:15px" data-tira>Tirar última</button>':''}</div>`}
 
@@ -211,7 +201,7 @@ function entende(t){
   if(/dia (e|ou) (a |de )?noite|qualquer hor/.test(s))m.t='';else if(/noite/.test(s))m.t='noite';else if(/de dia|manha\b|tarde/.test(s))m.t='dia';
   if(/chuva|cobert|fechado/.test(s))m.l='coberto';else if(/ar livre|parque|sol\b/.test(s))m.l='ar';return m}
 
-$('slides').innerHTML=DEST.map(([n,t],k)=>{const p=PASSEIOS.find(x=>x.n===n);return `<div class="sl"><img src="img/${FOTOS['hero-'+p.im]?.arq||'hero-'+p.im+'.jpg'}" alt="" ${k?'loading="lazy"':''}><div><p>Destaque em ${esc(p.b)}</p><h2>${t}</h2><p>${esc(p.x)}</p><button class="pil" type="button" data-ver="${esc(n)}">Ver o passeio ${SETA}</button></div></div>`}).join('');
+$('slides').innerHTML=DEST.map(([n,t],k)=>{const p=PASSEIOS.find(x=>x.n===n);return `<div class="sl"><img src="img/${FOTOS['hero-'+p.im]?.arq||'hero-'+p.im+'.jpg'}" alt="" ${k?'loading="lazy"':''}><div><p>Destaque em ${esc(p.b)}</p><h2>${t}</h2><p>${esc(p.x)}</p><a class="pil" href="passeios/${p.im}/">Ver o passeio ${SETA}</a></div></div>`}).join('');
 // Logo automático: mede a foto atrás do logo e usa preto quando ele contrasta mais que o branco e passa de 3:1 até nos trechos escuros; senão, branco com sombra
 const linear=v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4,tela=document.createElement('canvas').getContext('2d',{willReadFrequently:true});
 function fotoClara(img){const c=img.getBoundingClientRect(),l=document.querySelector('.logo').getBoundingClientRect(),t=$('slides').getBoundingClientRect();
@@ -229,14 +219,14 @@ const vai=k=>{cur=(k+DEST.length)%DEST.length;$('slides').scrollTo({left:cur*$('
 $('ant').onclick=()=>vai(cur-1);$('seg').onclick=()=>vai(cur+1);marca();
 $('slides').addEventListener('scrollend',()=>{cur=Math.round($('slides').scrollLeft/$('slides').clientWidth);marca()});
 $('slides').addEventListener('keydown',e=>{if(e.target===$('slides')&&/Arrow(Left|Right)/.test(e.key)){e.preventDefault();vai(cur+(e.key==='ArrowRight'?1:-1))}});
-$('cmd').addEventListener('submit',e=>{e.preventDefault();fechaPop();const t=$('frase').value;if(t.trim()){const m=entende(t);if(!Object.keys(m).length){const p=PASSEIOS.find(x=>x.n.toLowerCase().includes(t.trim().toLowerCase()));if(p)abre(p.n);else{$('frase').value='';$('frase').placeholder='Tente: zona sul, 4 anos, grátis'}return}muda(m)}$('resultados').scrollIntoView()});
+$('cmd').addEventListener('submit',e=>{e.preventDefault();fechaPop();const t=$('frase').value;if(t.trim()){const m=entende(t);if(!Object.keys(m).length){const p=PASSEIOS.find(x=>x.n.toLowerCase().includes(t.trim().toLowerCase()));if(p)location.href=`passeios/${p.im}/`;else{$('frase').value='';$('frase').placeholder='Tente: zona sul, 4 anos, grátis'}return}muda(m)}$('resultados').scrollIntoView()});
 const fechaPop=()=>{$('pop').hidden=true;$('quem').setAttribute('aria-expanded',false)};
 $('quem').onclick=()=>{const a=$('pop').hidden;pop();$('pop').hidden=!a;$('quem').setAttribute('aria-expanded',a)};
 $('pop').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;e.stopPropagation();const d=b.dataset;
   if(d.ad)S.ad=Math.min(4,Math.max(1,S.ad+ +d.ad));else if(d.k)S.i=S.i.map((v,k)=>k==d.k?Math.min(14,Math.max(0,v+ +d.v)):v);else if('nova'in d)S.i=[...S.i,4];else S.i=S.i.slice(0,-1);
   const s=[...$('pop').querySelectorAll('button')].indexOf(b);muda({});pop();$('pop').querySelectorAll('button')[s]?.focus()});
-document.addEventListener('click',e=>{if(!e.target.closest('#cq'))fechaPop();const a=e.target.closest('[data-z],[data-t],[data-ver],[data-sal],[data-m],[data-limpa]');if(!a)return;const d=a.dataset;
-  if(d.z)muda({z:S.z===d.z?'todas':d.z});else if(d.t)muda({t:S.t===d.t?'':d.t});else if(d.ver)abre(d.ver);else if(d.m)muda(JSON.parse(d.m));else if('limpa'in d)$('limpar').click();
+document.addEventListener('click',e=>{if(!e.target.closest('#cq'))fechaPop();const a=e.target.closest('[data-z],[data-t],[data-sal],[data-m],[data-limpa]');if(!a)return;const d=a.dataset;
+  if(d.z)muda({z:S.z===d.z?'todas':d.z});else if(d.t)muda({t:S.t===d.t?'':d.t});else if(d.m)muda(JSON.parse(d.m));else if('limpa'in d)$('limpar').click();
   else{sal=sal.includes(d.sal)?sal.filter(n=>n!==d.sal):[...sal,d.sal];guarda('cp-salvos',sal);if(soSal)desenha();else{a.setAttribute('aria-pressed',sal.includes(d.sal));$('salvos').textContent=`Salvos (${sal.length})`}}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('pop').hidden){fechaPop();$('quem').focus()}});
 $('hoje').onclick=()=>muda({q:S.q===mais(0)?'':mais(0)});
@@ -258,7 +248,7 @@ $('cal').onclick=e=>{if(e.target!==$('cal'))return;const r=$('cal').getBoundingC
 
 $('gasto').onchange=e=>muda({r:e.target.value==='null'?null:+e.target.value});$('lugar').onchange=e=>muda({l:e.target.value});
 $('limpar').onclick=()=>{$('frase').value='';muda({...PADRAO})};$('salvos').onclick=()=>{soSal=!soSal;desenha()};
-$('fecha').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+
 $('total').textContent=PASSEIOS.length;$('notafoto').textContent=NOTA_FOTOS;
 $('cred').innerHTML=[...new Map(Object.values(FOTOS).map(f=>[f.url,f])).values()].map(f=>`<li><a href="${esc(f.url)}">${esc(f.titulo)}</a>, ${esc(f.autor)}, ${esc(f.lic)}</li>`).join('');
 function rota(){const m=location.hash.match(/^#(todas|norte|sul|leste|oeste|centro|arredores)-(\d+)-(\d+|livre)$/);if(!m)return false;S={...PADRAO,z:m[1],i:[Math.min(14,+m[2])],r:m[3]==='livre'?null:+m[3]};soSal=false;desenha();$('resultados').scrollIntoView();return true}

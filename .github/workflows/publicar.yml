@@ -1,9 +1,9 @@
-# Quando algo muda em conteudo/ (pelo painel ou à mão), refaz passeios.js e fotos.js e pede a publicação do site.
+# Quando algo muda em conteudo/ (pelo painel ou à mão), refaz passeios.js, fotos.js e as páginas em passeios/ e pede a publicação do site.
 name: Atualizar o site
 on:
   push:
     branches: [main]
-    paths: ['conteudo/**', 'scripts/gerar.mjs', 'passeios.js', 'fotos.js', '.github/workflows/publicar.yml']
+    paths: ['conteudo/**', 'scripts/**', 'passeios.js', 'fotos.js', '.github/workflows/publicar.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -23,7 +23,7 @@ jobs:
           for tentativa in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
             node scripts/gerar.mjs
-            git add passeios.js fotos.js conteudo/avaliacoes-nomes.json
+            git add -A passeios passeios.js fotos.js conteudo/avaliacoes-nomes.json
             if git diff --cached --quiet; then echo 'Nada mudou.'; exit 0; fi
             git commit -qm 'Atualiza o site com o conteúdo do painel'
             if git push -q origin HEAD:main; then

@@ -9,7 +9,7 @@ const chama=async(f,corpo)=>{const r=await fetch(`${C.url}/rest/v1/rpc/${f}`,{me
 const EST='<path d="M12 2.800l2.800 5.900 6.400.8-4.700 4.500 1.200 6.400L12 17.300l-5.700 3.100 1.200-6.400L2.800 9.500l6.400-.8z"/>';
 const nota=v=>Number(v).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1});
 const estrelas=n=>`<span class="es" role="img" aria-label="${n} de 5 estrelas">${[1,2,3,4,5].map(k=>`<svg class="i${k<=n?' ch':''}" viewBox="0 0 24 24" aria-hidden="true">${EST}</svg>`).join('')}</span>`;
-const opiniao=(o,onde)=>`<li class="op">${estrelas(o.nota)}<p>${esc(o.opiniao)}</p><small><b>${esc(o.nome)}</b>${o.instagram?` <a href="https://www.instagram.com/${encodeURIComponent(o.instagram)}/" rel="nofollow ugc noopener" target="_blank">@${esc(o.instagram)}</a>`:''}${onde?`<button type="button" data-ver="${esc(atual(o.passeio))}">${esc(atual(o.passeio))}</button>`:''}</small></li>`;
+const opiniao=(o,onde)=>`<li class="op">${estrelas(o.nota)}<p>${esc(o.opiniao)}</p><small><b>${esc(o.nome)}</b>${o.instagram?` <a href="https://www.instagram.com/${encodeURIComponent(o.instagram)}/" rel="nofollow ugc noopener" target="_blank">@${esc(o.instagram)}</a>`:''}${onde?`<a href="passeios/${esc(PASSEIOS.find(p=>p.n===atual(o.passeio)).im)}/">${esc(atual(o.passeio))}</a>`:''}</small></li>`;
 
 const chave=n=>PASSEIOS.find(p=>p.n===n)?.av||n,atual=c=>PASSEIOS.find(p=>(p.av||p.n)===c)?.n;
 window.AV={
@@ -19,8 +19,8 @@ window.AV={
 };
 
 if(ligado){
-  $('avaliar').hidden=false;
-  const lista=()=>{const l=D.opinioes.filter(o=>atual(o.passeio)).slice(0,6);$('opinioes').hidden=!l.length;$('oplista').innerHTML=l.map(o=>opiniao(o,true)).join('')};
+  if($('avaliar'))$('avaliar').hidden=false;
+  const lista=()=>{if(!$('opinioes'))return;const l=D.opinioes.filter(o=>atual(o.passeio)).slice(0,6);$('opinioes').hidden=!l.length;$('oplista').innerHTML=l.map(o=>opiniao(o,true)).join('')};
   document.body.insertAdjacentHTML('beforeend',`<dialog id="dav" aria-labelledby="avt"><button class="ro" id="avx" type="button" aria-label="Fechar"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="dt">
 <form id="avf"><h2 id="avt">Como foi o passeio?</h2>${demo?"<p>Prévia: nada do que você escrever é enviado ou guardado.</p>":""}
 <label class="ca">Lugar ou evento<select name="passeio" required><option value="">Escolha qual</option>${PASSEIOS.map(p=>p.n).sort((a,b)=>a.localeCompare(b,'pt-BR')).map(n=>`<option>${esc(n)}</option>`).join('')}</select></label>
@@ -34,7 +34,7 @@ if(ligado){
 <details><summary>Como usamos seus dados</summary><p>Seu nome, seu @ e sua opinião aparecem no site. Um filtro automático segura palavrões, ofensas, links e telefones para a gente revisar antes. O e-mail fica guardado em um banco fechado e serve para falar com você sobre a avaliação. Só mandamos dicas de passeios se você marcar a opção acima, e dá para cancelar quando quiser. Para ver, corrigir ou apagar seus dados, ${C.contato?`escreva para <a href="mailto:${esc(C.contato)}">${esc(C.contato)}</a>`:'fale com a gente'}.</p></details>
 <p id="ave" role="alert"></p><button class="ok">Enviar avaliação</button></form>
 <div id="avo" hidden><h2 tabindex="-1">Obrigado por contar!</h2><p>Sua avaliação foi enviada. Se ela não aparecer no site agora, é porque vai passar por uma revisão antes.</p><button class="ok" type="button">Fechar</button></div></div></dialog>`);
-  const atualiza=()=>chama('listar_avaliacoes',{}).then(r=>{D=r;lista();document.dispatchEvent(new Event('avaliacoes'));const v=$('dlg');if(v.open&&v.querySelector('.avd'))v.querySelector('.avd').outerHTML=AV.detalhe(v.querySelector('[data-avaliar]').dataset.avaliar)}).catch(()=>{});
+  const atualiza=()=>chama('listar_avaliacoes',{}).then(r=>{D=r;lista();document.dispatchEvent(new Event('avaliacoes'))}).catch(()=>{});
   const d=$('dav'),f=$('avf');let enviando=false;
   const abre=n=>{if(!$('avo').hidden)f.reset();f.hidden=false;$('avo').hidden=true;$('ave').textContent='';if(n)f.passeio.value=n;d.showModal();d.scrollTop=0};
   $('avx').onclick=()=>d.close();$('avo').querySelector('button').onclick=()=>d.close();

@@ -35,6 +35,7 @@ fieldsets:
   foto:
     - { name: arquivo, label: Foto, widget: image, choose_url: false }
     - { name: legenda, label: Legenda, widget: string, required: false, hint: 'O que aparece na foto.' }
+    - { name: do_lugar, label: A foto é do próprio lugar, widget: boolean, required: false, default: false, hint: 'Se nenhuma foto for do lugar, a página mostra o aviso "Foto ilustrativa".' }
     - { name: titulo, label: Título original da foto, widget: string, required: false }
     - { name: autor, label: Autor, widget: string, required: false, hint: 'Aparece nos créditos, no fim do site.' }
     - { name: licenca, label: Licença, widget: string, required: false, hint: 'Ex.: CC BY 2.0, ou "Cedida pelo lugar".' }
@@ -54,7 +55,28 @@ fieldsets:
   dicas:
     - { name: titulo, label: Título, widget: string }
     - { name: texto, label: Texto, widget: text }
-    - { name: icone, label: Ícone, widget: string, required: false }
+    - name: icone
+      label: Ícone
+      widget: select
+      required: false
+      options:
+        - { label: Estrela, value: estrela }
+        - { label: Criança, value: crianca }
+        - { label: Ingresso, value: ingresso }
+        - { label: Relógio, value: relogio }
+        - { label: Calendário, value: calendario }
+        - { label: Comida, value: comida }
+        - { label: Sol, value: sol }
+        - { label: Lua, value: lua }
+        - { label: Casa, value: casa }
+        - { label: Metrô, value: metro }
+        - { label: Carro, value: carro }
+        - { label: Foto, value: foto }
+        - { label: Bicho, value: bicho }
+        - { label: Planeta, value: planeta }
+        - { label: Ciência, value: ciencia }
+        - { label: DNA, value: dna }
+        - { label: Raio, value: raio }
 
 collections:
   - name: passeios
@@ -233,7 +255,7 @@ collections:
             widget: list
             required: false
             summary: '{{titulo}}'
-            hint: 'Os campos desta aba serão usados na página própria de cada passeio, que ainda não está no ar.'
+            hint: 'Aparece na página do passeio. Sem nada aqui, essa parte não é mostrada.'
             fields: [{ include: dicas }]
           - name: dicas
             label: Bom saber antes de ir
@@ -249,6 +271,7 @@ collections:
             label_singular: pergunta
             widget: list
             required: false
+            hint: 'Sem nenhuma, a página responde sozinha sobre preço, dia grátis, horário, idade e chuva.'
             summary: '{{pergunta}}'
             fields:
               - { name: pergunta, label: Pergunta, widget: string }

@@ -6,11 +6,68 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/museu-catavento.jpg",
-      "titulo": "Canadian Museum of Nature, McLeod St, Ottawa (492037)",
-      "autor": "Robert Linsdell",
-      "licenca": "CC BY 2.0",
-      "link": "https://www.flickr.com/photos/boblinsdell/9447770293"
+      "arquivo": "/img/museu-catavento-1.jpg",
+      "legenda": "Fachada do Palácio das Indústrias, onde fica o museu",
+      "do_lugar": true,
+      "autor": "Mike Peel (mikepeel.net)",
+      "licenca": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:At_Catavento%2C_S%C3%A3o_Paulo_2019_113.jpg"
+    },
+    {
+      "arquivo": "/img/museu-catavento-2.jpg",
+      "legenda": "A Via Láctea no chão da sala do Universo",
+      "do_lugar": true,
+      "autor": "Mike Peel (mikepeel.net)",
+      "licenca": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:At_Catavento%2C_S%C3%A3o_Paulo_2019_139.jpg"
+    },
+    {
+      "arquivo": "/img/museu-catavento-3.jpg",
+      "legenda": "Sala com painéis dos continentes",
+      "do_lugar": true,
+      "autor": "Mike Peel (mikepeel.net)",
+      "licenca": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:At_Catavento%2C_S%C3%A3o_Paulo_2019_237.jpg"
+    },
+    {
+      "arquivo": "/img/museu-catavento-4.jpg",
+      "legenda": "Carroça antiga no pátio coberto",
+      "do_lugar": true,
+      "autor": "Mike Peel (mikepeel.net)",
+      "licenca": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:At_Catavento%2C_S%C3%A3o_Paulo_2019_066.jpg"
+    },
+    {
+      "arquivo": "/img/museu-catavento-5.jpg",
+      "legenda": "Caverna iluminada",
+      "do_lugar": true,
+      "autor": "Mike Peel (mikepeel.net)",
+      "licenca": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:At_Catavento%2C_S%C3%A3o_Paulo_2019_145.jpg"
+    },
+    {
+      "arquivo": "/img/museu-catavento-6.jpg",
+      "legenda": "Projetor de cinema antigo",
+      "do_lugar": true,
+      "autor": "Mike Peel (mikepeel.net)",
+      "licenca": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:At_Catavento%2C_S%C3%A3o_Paulo_2019_170.jpg"
+    },
+    {
+      "arquivo": "/img/museu-catavento-7.jpg",
+      "legenda": "Máquinas antigas no pátio coberto",
+      "do_lugar": true,
+      "autor": "Mike Peel (mikepeel.net)",
+      "licenca": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:At_Catavento%2C_S%C3%A3o_Paulo_2019_063.jpg"
+    },
+    {
+      "arquivo": "/img/museu-catavento-8.jpg",
+      "legenda": "Fonte e esculturas do palácio",
+      "do_lugar": true,
+      "autor": "Mike Peel (mikepeel.net)",
+      "licenca": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:At_Catavento%2C_S%C3%A3o_Paulo_2019_255.jpg"
     }
   ],
   "zona": "centro",
@@ -54,5 +111,64 @@
   "fonte_nome": "Museu Catavento",
   "fonte_link": "https://museucatavento.org.br/horarios-e-precos",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "ultima_entrada": "Bilheteria até as 16h",
+  "ingresso_link": "https://megapass.com.br/eventos/museu-catavento-janeiro-2027",
+  "whatsapp_link": "https://wa.me/message/DCBDEOC4SZLPI1",
+  "como_chegar": {
+    "transporte": "Desça na estação Pedro II, da Linha 3-Vermelha, ou na São Bento, da Linha 1-Azul. O terminal de ônibus Parque Dom Pedro II fica a poucos metros.",
+    "carro": "A entrada é pela Av. Mercúrio.",
+    "estacionamento": "Tem estacionamento no local: R$ 30 por até 4 horas e R$ 8 por hora a mais. Pode lotar nas férias."
+  },
+  "atracoes": [
+    {
+      "titulo": "Elevador do DNA",
+      "texto": "Uma cabine com nove telas conta a evolução da vida em 11 minutos.",
+      "icone": "dna"
+    },
+    {
+      "titulo": "Gabinete do Dr. Bicho-Pau",
+      "texto": "Insetos de verdade, alguns com mais de 60 cm, e gavetas para abrir.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Laboratório de Química",
+      "texto": "Experimentos em grupo, com senha.",
+      "icone": "ciencia"
+    },
+    {
+      "titulo": "Profissões do Futuro",
+      "texto": "A criança conta do que gosta e a tela inventa uma profissão para ela.",
+      "icone": "raio"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Algumas salas pedem senha",
+      "texto": "Isso acontece em fins de semana, feriados e férias. A senha é grátis, sai pelo site uma hora antes da atração, e cada pessoa pode pegar duas por dia.",
+      "icone": "ingresso",
+      "link": "https://megapass.com.br/catavento/atracoes"
+    },
+    {
+      "titulo": "Só água nas salas de exposição",
+      "texto": "O museu tem lanchonete. O Mercado Municipal também fica perto, para almoçar depois.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Aproveita mais quem já lê",
+      "texto": "Todas as idades entram, e o museu recomenda a visita a partir dos 7 anos. A parede de escalada pede 1,30 m de altura e tênis.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Férias de janeiro",
+      "texto": "De 5 a 31 de janeiro de 2027 tem bolhas gigantes, oficinas e, até o dia 17, o espetáculo Química em Show.",
+      "icone": "calendario",
+      "link": "https://museucatavento.org.br/ferias-catavento-2027"
+    }
+  ],
+  "proximos": [
+    "mercado-municipal",
+    "sampa-sky",
+    "museu-da-lingua-portuguesa"
+  ]
 }

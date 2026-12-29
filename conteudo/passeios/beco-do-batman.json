@@ -10,7 +10,8 @@
       "titulo": "Beco do Batman, Vários artistas",
       "autor": "Arte Fora do Museu",
       "licenca": "CC BY 2.0",
-      "link": "https://www.flickr.com/photos/arteforadomuseu/5878226812"
+      "link": "https://www.flickr.com/photos/arteforadomuseu/5878226812",
+      "do_lugar": true
     }
   ],
   "zona": "oeste",

@@ -1,7 +1,8 @@
-// Lê conteudo/ (editado no painel em /admin/) e escreve passeios.js e fotos.js, que o site usa.
+// Lê conteudo/ (editado no painel em /admin/) e escreve passeios.js, fotos.js e a página de cada passeio em passeios/<slug>/.
 // Roda sozinho no GitHub a cada mudança em conteudo/. Para rodar à mão: node scripts/gerar.mjs
-import {readFileSync, writeFileSync, readdirSync, existsSync} from 'node:fs';
+import {readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, rmSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
+import {pagina} from './pagina.mjs';
 
 const RAIZ = fileURLToPath(new URL('..', import.meta.url));
 const ler = c => JSON.parse(readFileSync(RAIZ + c, 'utf8'));
@@ -95,4 +96,16 @@ ${Object.entries(fotos).map(([k, f]) => `${JSON.stringify(k)}:${JSON.stringify(f
 };
 `);
 writeFileSync(RAIZ + NOMES, JSON.stringify(Object.fromEntries(Object.entries(nomes).sort(([a], [b]) => a < b ? -1 : 1)), null, 2) + '\n');
+
+// Uma página por passeio. A pasta passeios/ é refeita inteira, então quem foi escondido ou apagado some do site.
+const SITE = 'https://' + readFileSync(RAIZ + 'CNAME', 'utf8').trim();
+const HOJE = new Date().toLocaleDateString('en-CA', {timeZone: 'America/Sao_Paulo'});
+const capa = slug => fotos[slug].arq || slug + '.jpg';
+rmSync(RAIZ + 'passeios', {recursive: true, force: true});
+for (const p of passeios) {
+  const c = visiveis.find(x => x.slug === p.im);
+  const album = c.fotos.map(f => ({src: arquivo(f.arquivo), legenda: texto(f.legenda), titulo: texto(f.titulo), autor: f.autor || 'autor não informado', lic: f.licenca || '', url: f.link || '', real: !!f.do_lugar}));
+  mkdirSync(`${RAIZ}passeios/${p.im}`, {recursive: true});
+  writeFileSync(`${RAIZ}passeios/${p.im}/index.html`, pagina(p, c, album, passeios, capa, SITE, HOJE));
+}
 console.log(`${passeios.length} passeios publicados, ${lista.length - visiveis.length} escondidos, ${destaques.length} destaques.`);

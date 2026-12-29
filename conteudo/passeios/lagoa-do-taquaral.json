@@ -10,7 +10,8 @@
       "titulo": "Lagoa do Taquaral - Campinas",
       "autor": "Vitor Lima",
       "licenca": "CC BY 2.0",
-      "link": "https://www.flickr.com/photos/vitorcastillo/15508091668"
+      "link": "https://www.flickr.com/photos/vitorcastillo/15508091668",
+      "do_lugar": true
     }
   ],
   "zona": "arredores",
