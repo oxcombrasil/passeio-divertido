@@ -1,7 +1,7 @@
 /* Base de passeios. Preços em reais.
    z: zona | id: [idade mín, máx] sugerida | a: preço adulto | c: faixas da criança [idade até, preço]
    d: dias que abre (0=dom) | g: dias grátis | g1: grátis no 1º domingo do mês | de/ate: período | t: ar, coberto ou misto
-   u: mês em que a fonte foi atualizada | tm: divisão da página | nt: aberto depois das 19h (ou os dias em que fica) | im: foto em img/
+   u: mês em que a fonte foi atualizada | tm: divisão da página | nt: aberto depois das 19h (ou os dias em que fica), vale para dia e noite | sn: só à noite | im: foto em img/
    conf: horário precisa ser confirmado | gp: preço fechado do grupo
    s: site | tel: telefone | wa: WhatsApp | ig: Instagram, sem @ | em: e-mail */
 const TODOS=[0,1,2,3,4,5,6], SEM_SEG=[0,2,3,4,5,6], QUA_DOM=[0,3,4,5,6];

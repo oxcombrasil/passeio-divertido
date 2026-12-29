@@ -121,7 +121,7 @@ const ZN={norte:'Zona Norte',sul:'Zona Sul',oeste:'Zona Oeste',centro:'Centro',l
 const TEMAS=[['ar','Parques para correr e gastar energia','Gramado, parquinho, trilha e água. Leve lanche, protetor e uma troca de roupa.'],['museu','Museus que as crianças curtem','Ciência, futebol, palavras e planetas. Boa parte tem um dia de entrada grátis.'],['bicho','Bichos e plantas de perto','De cobras a tubarões, para quem adora perguntar o nome de tudo.'],['show','Brinquedos, circo e histórias','Para pular, dar risada e ouvir uma boa história.'],['ferias','Só nestas férias','Programação com data para acabar. Veja o período antes de combinar.']];
 const DEST=[['Parque Ibirapuera','Um dia inteiro no Ibirapuera'],['Museu Catavento','Ciência para pôr a mão'],['Museu do Ipiranga','Um palácio para explorar'],['Jardim Botânico','Verde por todos os lados'],['Museu do Futebol','Para quem vive com a bola']];
 const DIA=['domingo','segunda','terça','quarta','quinta','sexta','sábado'],DIAS=['aos domingos','às segundas','às terças','às quartas','às quintas','às sextas','aos sábados'];
-const PADRAO={z:'todas',i:[7],ad:1,r:null,q:'',l:'',t:'dia'};
+const PADRAO={z:'todas',i:[7],ad:1,r:null,q:'',l:'',t:''};
 let S={...PADRAO},sal=[],soSal=false,cur=0;
 const guarda=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}},pega=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
@@ -132,11 +132,14 @@ const cheio=(p,s)=>p.gp?p.gp:Math.round((p.a*s.ad+s.i.reduce((t,i)=>t+crianca(p,
 const gratisEm=(p,d)=>(p.g||[]).includes(d.getDay())||(p.g1&&d.getDay()===0&&d.getDate()<=7);
 const custo=(p,s)=>s.q&&gratisEm(p,dt(s.q))?0:cheio(p,s);
 const foto=p=>`img/${FOTOS[p.im]?.arq||p.im+'.jpg'}`;
+const abreNoite=(p,q)=>!!(p.sn||p.nt)&&!(p.nt?.includes&&q&&!p.nt.includes(dt(q).getDay()));
 function serve(p,s){
   if(s.z!=='todas'&&p.z!=='todas'&&p.z!==s.z)return false;
   if(!s.i.every(i=>i>=p.id[0]&&i<=p.id[1]))return false;
   if(s.l&&p.t!==s.l&&p.t!=='misto')return false;
-  if(s.t==='noite'&&(!p.nt||(p.nt.includes&&s.q&&!p.nt.includes(dt(s.q).getDay()))))return false;
+  // Quem serve para dia e noite (nt) aparece nos dois filtros; só some do "Dia" quem é apenas noturno (sn)
+  if(s.t==='noite'&&!abreNoite(p,s.q))return false;
+  if(s.t==='dia'&&p.sn)return false;
   if(s.q){const d=dt(s.q);if((p.de&&s.q<p.de)||(p.ate&&s.q>p.ate)||(p.d&&!p.d.includes(d.getDay()))||(p.fecha||[]).includes(s.q.slice(5)))return false}
   else if(p.ate&&p.ate<mais(0))return false;
   return s.r===null||custo(p,s)<=s.r||(!s.q&&(p.g||p.g1));
@@ -147,7 +150,9 @@ const quando=q=>q===mais(0)?'hoje':q===mais(1)?'amanhã':DIA[dt(q).getDay()]+', 
 const idade=p=>(p.id[0]===0?'Até '+p.id[1]:p.id[0]+' a '+p.id[1])+' anos';
 const selo=p=>{const v=custo(p,S);return v===0?(p.extra?'Entrada grátis':'Grátis'):rs(v)+' a família'};
 const heart=p=>`<button class="ro sv" type="button" data-sal="${esc(p.n)}" aria-pressed="${sal.includes(p.n)}" aria-label="Salvar ${esc(p.n)}">${CORA}</button>`;
-const cartao=p=>`<article class="cd"><img src="${foto(p)}" alt="" loading="lazy"><button class="ab" type="button" data-ver="${esc(p.n)}"><h3>${esc(p.n)}</h3><span>${PINO}${esc(p.b)}</span><span>${RIR}${idade(p)}</span>${AV.selo(p.n)}${!S.q&&p.g&&cheio(p,S)?`<span>${TIQ}Grátis ${p.g.map(x=>DIAS[x]).join(' e ')}</span>`:''}</button><span class="tg">${selo(p)}</span><span class="ro" aria-hidden="true">${SETA}</span>${heart(p)}</article>`;
+const turno=p=>{if(!abreNoite(p,S.q))return '';const d=!S.q&&p.nt?.includes?p.nt:null;
+  return p.sn?`<span>${LUA}Só à noite</span>`:d?`<span>${LUA}Noite ${d.length<3?d.map(x=>DIAS[x]).join(' e '):'de '+DIA[d[0]]+' a '+DIA[d.at(-1)]}</span>`:`<span>${SOL}${LUA}Dia e noite</span>`};
+const cartao=p=>`<article class="cd"><img src="${foto(p)}" alt="" loading="lazy"><button class="ab" type="button" data-ver="${esc(p.n)}"><h3>${esc(p.n)}</h3><span>${PINO}${esc(p.b)}</span><span>${RIR}${idade(p)}</span>${turno(p)}${AV.selo(p.n)}${!S.q&&p.g&&cheio(p,S)?`<span>${TIQ}Grátis ${p.g.map(x=>DIAS[x]).join(' e ')}</span>`:''}</button><span class="tg">${selo(p)}</span><span class="ro" aria-hidden="true">${SETA}</span>${heart(p)}</article>`;
 
 const contato=p=>{const num=t=>t.replace(/\D/g,''),l=[];
   if(p.ig)l.push(`Instagram: <a href="https://www.instagram.com/${esc(p.ig)}/">@${esc(p.ig)}</a>`);
@@ -172,11 +177,11 @@ function desenha(){
   $('gasto').innerHTML=vs.map(v=>`<option value="${v}" ${v===S.r?'selected':''}>${v===null?'Qualquer valor':v===0?'Só grátis':'Até R$ '+v}</option>`).join('');$('lugar').value=S.l;
   const l=soSal?PASSEIOS.filter(p=>sal.includes(p.n)):acha(S),n=l.length;
   $('conta').textContent=n===0?(soSal?'Nada salvo ainda':'Nenhum passeio encontrado'):soSal?(n===1?'1 passeio salvo':n+' passeios salvos'):n===1?'1 passeio para vocês':n+' passeios para vocês';
-  $('resumo').textContent=[ZN[S.z]||'São Paulo e arredores',S.i.map(anos).join(' e '),S.r===null?'qualquer valor':S.r===0?'só grátis':'até R$ '+S.r+' no total',S.q?quando(S.q):'qualquer dia',S.t==='noite'?'aberto depois das 19h':'',S.l==='coberto'?'coberto':S.l==='ar'?'ar livre':''].filter(Boolean).join(', ');
+  $('resumo').textContent=[ZN[S.z]||'São Paulo e arredores',S.i.map(anos).join(' e '),S.r===null?'qualquer valor':S.r===0?'só grátis':'até R$ '+S.r+' no total',S.q?quando(S.q):'qualquer dia',S.t==='noite'?'aberto depois das 19h':S.t==='dia'?'de dia':'',S.l==='coberto'?'coberto':S.l==='ar'?'ar livre':''].filter(Boolean).join(', ');
   $('salvos').textContent=soSal?'Voltar à busca':`Salvos (${sal.length})`;$('salvos').setAttribute('aria-pressed',soSal);
   $('aviso').textContent=S.q&&/12-(24|25|31)|01-(01|25)/.test(S.q.slice(5))?'Esta data é feriado ou véspera. Muitos lugares fecham ou mudam o horário, então confirme antes de sair.':'';
   let h2=TEMAS.map(([t,a,b])=>{const c=l.filter(p=>p.tm===t).sort((x,y)=>(x.conf||0)-(y.conf||0));return c.length?`<section class="bl"><div class="tx"><h2>${a}</h2><p>${b}</p></div><div class="gd">${c.map(cartao).join('')}</div></section>`:''}).join('');
-  if(!soSal&&n<3){const op=[['São Paulo e arredores',{z:'todas'}],['Qualquer dia',{q:''}],['Qualquer valor',{r:null}],['De dia',{t:'dia'}],['Qualquer lugar',{l:''}]].map(([t,m])=>[t,m,acha({...S,...m}).length]).filter(o=>o[2]>n);
+  if(!soSal&&n<3){const op=[['São Paulo e arredores',{z:'todas'}],['Qualquer dia',{q:''}],['Qualquer valor',{r:null}],['Dia ou noite',{t:''}],['Qualquer lugar',{l:''}]].map(([t,m])=>[t,m,acha({...S,...m}).length]).filter(o=>o[2]>n);
     h2+=`<div class="vz"><h2>${n?'Quer mais opções?':'Vamos afrouxar a busca'}</h2><div>${op.length?op.map(o=>`<button class="lk" type="button" data-m='${JSON.stringify(o[1])}'>${o[0]} (${o[2]})</button>`).join(''):'<button class="lk" type="button" data-limpa>Limpar filtros</button>'}</div></div>`}
   else if(soSal&&!n)h2='<div class="vz"><h2>Toque no coração de um passeio para guardar aqui</h2></div>';
   $('blocos').innerHTML=h2;if(f)document.querySelector(`[data-f="${f}"]`)?.focus({preventScroll:true});guarda('pd-filtros',S)}
@@ -193,7 +198,7 @@ function entende(t){
   if(/\bbebe|meses/.test(s))m.i=[...new Set([0,...(m.i||[])])].slice(0,4);
   const ad=s.match(/(\d)\s*adultos?/);if(ad)m.ad=Math.min(4,Math.max(1,+ad[1]));
   if(/hoje/.test(s))m.q=mais(0);else if(/amanha/.test(s))m.q=mais(1);else if(/qualquer dia/.test(s))m.q='';else{const w=['domingo','segunda','terca','quarta','quinta','sexta','sabado'].findIndex(d=>new RegExp('\\b'+d+'\\b').test(s));if(w>=0)m.q=prox(w)}
-  if(/noite/.test(s))m.t='noite';else if(/de dia|manha\b|tarde/.test(s))m.t='dia';
+  if(/dia (e|ou) (a |de )?noite|qualquer hor/.test(s))m.t='';else if(/noite/.test(s))m.t='noite';else if(/de dia|manha\b|tarde/.test(s))m.t='dia';
   if(/chuva|cobert|fechado/.test(s))m.l='coberto';else if(/ar livre|parque|sol\b/.test(s))m.l='ar';return m}
 
 $('slides').innerHTML=DEST.map(([n,t],k)=>{const p=PASSEIOS.find(x=>x.n===n);return `<div class="sl"><img src="img/${FOTOS['hero-'+p.im]?.arq||'hero-'+p.im+'.jpg'}" alt="" ${k?'loading="lazy"':''}><div><p>Destaque em ${esc(p.b)}</p><h2>${t}</h2><p>${esc(p.x)}</p><button class="pil" type="button" data-ver="${esc(n)}">Ver o passeio ${SETA}</button></div></div>`}).join('');
@@ -221,7 +226,7 @@ $('pop').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   if(d.ad)S.ad=Math.min(4,Math.max(1,S.ad+ +d.ad));else if(d.k)S.i=S.i.map((v,k)=>k==d.k?Math.min(14,Math.max(0,v+ +d.v)):v);else if('nova'in d)S.i=[...S.i,4];else S.i=S.i.slice(0,-1);
   const s=[...$('pop').querySelectorAll('button')].indexOf(b);muda({});pop();$('pop').querySelectorAll('button')[s]?.focus()});
 document.addEventListener('click',e=>{if(!e.target.closest('#cq'))fechaPop();const a=e.target.closest('[data-z],[data-t],[data-ver],[data-sal],[data-m],[data-limpa]');if(!a)return;const d=a.dataset;
-  if(d.z)muda({z:S.z===d.z?'todas':d.z});else if(d.t)muda({t:d.t});else if(d.ver)abre(d.ver);else if(d.m)muda(JSON.parse(d.m));else if('limpa'in d)$('limpar').click();
+  if(d.z)muda({z:S.z===d.z?'todas':d.z});else if(d.t)muda({t:S.t===d.t?'':d.t});else if(d.ver)abre(d.ver);else if(d.m)muda(JSON.parse(d.m));else if('limpa'in d)$('limpar').click();
   else{sal=sal.includes(d.sal)?sal.filter(n=>n!==d.sal):[...sal,d.sal];guarda('cp-salvos',sal);if(soSal)desenha();else{a.setAttribute('aria-pressed',sal.includes(d.sal));$('salvos').textContent=`Salvos (${sal.length})`}}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('pop').hidden){fechaPop();$('quem').focus()}});
 $('hoje').onclick=()=>muda({q:S.q===mais(0)?'':mais(0)});$('data').onchange=e=>muda({q:e.target.value});$('data').onclick=e=>{try{e.target.showPicker()}catch{}};
