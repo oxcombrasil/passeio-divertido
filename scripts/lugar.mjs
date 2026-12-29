@@ -67,7 +67,7 @@ ${perto.length ? `<div class="pto"><div class="w"><h2>${longe ? 'Passeios fora d
 <footer class="w"><p>Informações consultadas em ${esc(c.fonte_consultada || 'dez/2026')}. Os horários podem mudar, então confirme antes de sair.</p>${n ? `<details><summary>Créditos das fotos</summary><ul>${fotos.map(f => `<li>${[f.titulo, f.autor, f.lic].filter(Boolean).map(esc).join(', ')}</li>`).join('')}</ul></details>` : ''}</footer>
 <div class="fixa">${bt(rota, 'pin', 'Como chegar', !reserva)}${reserva ? bt(esc(reserva), 'calendario', 'Reservar', 1) : zap ? bt(zap, 'zap', 'WhatsApp') : ''}</div>
 ${n ? `<dialog id="dlg" aria-label="Fotos"><span id="fn"></span><button id="fx" type="button" aria-label="Fechar">${ic('x')}</button><button id="fa" type="button" aria-label="Foto anterior">${ic('esq')}</button><button id="fp" type="button" aria-label="Próxima foto">${ic('dir')}</button><div id="rolo" tabindex="0">${fotos.map(f => `<figure><img src="${R}img/${esc(f.src)}" alt="${alt(f)}" loading="lazy"><figcaption>${alt(f)}</figcaption></figure>`).join('')}</div></dialog>` : ''}
-<script src="${R}pagina.js?v=2"></script><script src="${R}menu.js?v=1"></script>
+<script src="${R}pagina.js?v=2"></script><script src="${R}menu.js?v=2"></script>
 </body></html>
 `;
 }

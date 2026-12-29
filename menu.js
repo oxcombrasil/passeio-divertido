@@ -12,13 +12,13 @@ document.head.insertAdjacentHTML('beforeend',`<style>
 #menu[open]{display:flex;flex-direction:column;animation:menu .22s ease-out}#menu::backdrop{background:#0a121c80}@keyframes menu{from{transform:translateX(40px);opacity:0}}
 #menu a{color:inherit;text-decoration:none;border-radius:10px;display:flex;align-items:center}#menu a:hover{background:var(--faixa)}
 #menu svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
-#menu .m1{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px 14px 16px;border-bottom:1px solid var(--line)}#menu .m1 a{font-size:22px;font-weight:700;letter-spacing:-.02em;min-height:48px;padding:0 12px}
+#menu .m1{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px 14px 16px;border-bottom:1px solid var(--line)}#menu .m1 a{font-size:19.8px;font-weight:700;letter-spacing:-.02em;min-height:48px;padding:0 12px}
 #menu .m1 button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:none;color:inherit;display:grid;place-items:center;padding:0;cursor:pointer}
 #menu nav{flex:1 1 auto;min-height:0;overflow-y:auto;scrollbar-width:none;padding:6px 16px 18px}#menu nav::-webkit-scrollbar{display:none}
 #menu h2{font-size:14px;font-weight:500;line-height:1.3;letter-spacing:0;color:var(--soft);margin:16px 12px 4px}#menu ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:8px}
-#menu li a{min-height:44px;padding:5px 12px;font-size:16px;font-weight:600;line-height:1.25}
+#menu li a{min-height:44px;padding:5px 12px;font-size:14.4px;font-weight:600;line-height:1.25}
 #menu .m3{border-top:1px solid var(--line);padding:0 16px calc(14px + env(safe-area-inset-bottom))}#menu .m3 a{gap:12px;min-height:46px;padding:0 12px;font-size:16px}
-@media(max-width:420px){#menu li a{font-size:15px}#menu ul{column-gap:0}}@media(prefers-reduced-motion:reduce){#menu[open]{animation:none}}
+@media(max-width:420px){#menu li a{font-size:14px}#menu ul{column-gap:0}}@media(prefers-reduced-motion:reduce){#menu[open]{animation:none}}
 </style>`);
 document.body.insertAdjacentHTML('beforeend',`<dialog id="menu" aria-label="Menu"><div class="m1"><a href="${raiz}sobre/">Sobre nós</a><button type="button" aria-label="Fechar menu">${ic('<path d="M6 6l12 12M18 6L6 18"/>')}</button></div>
 <nav aria-label="Categorias">${GRUPOS.map(([t,l])=>`<h2>${t}</h2><ul>${l.map(([h,n])=>`<li><a href="${raiz}#${h}">${n}</a></li>`).join('')}</ul>`).join('')}</nav>
