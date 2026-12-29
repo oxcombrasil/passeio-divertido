@@ -256,7 +256,10 @@ $('divulgue').hidden=!m;for(const a of document.querySelectorAll('[data-divulga]
 document.querySelector('[data-email]').textContent=m;
 $('copia').onclick=e=>navigator.clipboard.writeText(m).then(()=>{e.target.textContent='Copiado'},()=>getSelection().selectAllChildren(document.querySelector('[data-email]')))}
 /* Vem do caminho no alto da página do passeio: #zona-idade-valor, por exemplo #sul-7-livre. Só a zona e o valor contam: a idade é a que a pessoa já escolheu */
-function rota(){const c=location.hash.slice(1);if(CATS[c]){S={...PADRAO(),i:S.i,ad:S.ad,q:'',cat:c};soSal=false;desenha();$('ideias').scrollIntoView();return true}
+/* Do menu: #tipo-ar abre um tipo de passeio e #eventos vai para a faixa de eventos */
+function rota(){const c=location.hash.slice(1),tm=c.startsWith('tipo-')?c.slice(5):'';
+  if(TIPOS[tm]||c==='eventos'){S={...PADRAO(),i:S.i,ad:S.ad,q:'',tm};soSal=false;desenha();const e=$('evs');(!e.hidden&&(c==='eventos'||$('ideias').hidden||EVT[tm])?e:$('ideias')).scrollIntoView();return true}
+  if(CATS[c]){S={...PADRAO(),i:S.i,ad:S.ad,q:'',cat:c};soSal=false;desenha();$('ideias').scrollIntoView();return true}
   const m=location.hash.match(/^#(todas|norte|sul|leste|oeste|centro|arredores)-(\d+)-(\d+|livre)$/);if(!m)return false;
   S={...PADRAO(),q:'',z:m[1],i:S.i,ad:S.ad,r:m[3]==='livre'?null:+m[3]};soSal=false;desenha();$('ideias').scrollIntoView();return true}
 addEventListener('hashchange',rota);document.addEventListener('avaliacoes',desenha);

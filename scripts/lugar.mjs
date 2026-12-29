@@ -43,7 +43,7 @@ export function paginaLugar(v, c, tipo, fotos, todos, capa, SITE, hoje) {
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body>
 <header class="w topo"><a href="${R}"><img src="${R}img/logo.svg" alt="Passeio Divertido, página inicial"></a>
-<a class="bt" href="https://wa.me/?text=${encodeURIComponent(`Que tal este lugar? ${v.n} ${url}`)}" ${fora}>${ic('envia')}<span>Mandar no WhatsApp</span></a></header>
+<a class="bt" href="https://wa.me/?text=${encodeURIComponent(`Que tal este lugar? ${v.n} ${url}`)}" ${fora}>${ic('envia')}<span>Mandar no WhatsApp</span></a><button type="button" class="bt" data-menu aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></header>
 <main><div class="w">
 ${n ? `<div class="gal"><div id="fotos" class="f${Math.min(n, 5)}">${fotos.map((f, i) => `<button type="button" data-i="${i}" aria-label="Ampliar foto: ${alt(f)}"><img src="${R}img/${esc(f.src)}" alt="${alt(f)}"${i > 4 ? ' loading="lazy"' : ''}></button>`).join('')}</div>${n > 1 ? `<button class="bt todas" id="abre" type="button">${ic('foto')}Ver as ${n} fotos</button><div id="cont" aria-hidden="true">1 de ${n}</div>` : ''}</div>`
     : `<div class="dese" style="background:${co[0]};color:${co[1]}"><svg viewBox="0 0 100 100" aria-hidden="true">${DESENHOS[v.m]}</svg></div>`}
@@ -67,7 +67,7 @@ ${perto.length ? `<div class="pto"><div class="w"><h2>${longe ? 'Passeios fora d
 <footer class="w"><p>Informações consultadas em ${esc(c.fonte_consultada || 'dez/2026')}. Os horários podem mudar, então confirme antes de sair.</p>${n ? `<details><summary>Créditos das fotos</summary><ul>${fotos.map(f => `<li>${[f.titulo, f.autor, f.lic].filter(Boolean).map(esc).join(', ')}</li>`).join('')}</ul></details>` : ''}</footer>
 <div class="fixa">${bt(rota, 'pin', 'Como chegar', !reserva)}${reserva ? bt(esc(reserva), 'calendario', 'Reservar', 1) : zap ? bt(zap, 'zap', 'WhatsApp') : ''}</div>
 ${n ? `<dialog id="dlg" aria-label="Fotos"><span id="fn"></span><button id="fx" type="button" aria-label="Fechar">${ic('x')}</button><button id="fa" type="button" aria-label="Foto anterior">${ic('esq')}</button><button id="fp" type="button" aria-label="Próxima foto">${ic('dir')}</button><div id="rolo" tabindex="0">${fotos.map(f => `<figure><img src="${R}img/${esc(f.src)}" alt="${alt(f)}" loading="lazy"><figcaption>${alt(f)}</figcaption></figure>`).join('')}</div></dialog>` : ''}
-<script src="${R}pagina.js?v=2"></script>
+<script src="${R}pagina.js?v=2"></script><script src="${R}menu.js?v=1"></script>
 </body></html>
 `;
 }
