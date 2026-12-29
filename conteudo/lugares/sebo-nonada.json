@@ -24,5 +24,24 @@
     "sab"
   ],
   "noite": "dia",
-  "instagram": "sebo.nonada"
+  "instagram": "sebo.nonada",
+  "sobre": "Um sebo no Butantã com quintal arborizado, café e uma sala só de livros infantis. Dá para ficar um bom tempo entre as estantes e as árvores.\nA surpresa é a parede de escalada para crianças. Poucos lugares juntam leitura e escalada na mesma visita.",
+  "atracoes": [
+    {
+      "titulo": "Sala infantil",
+      "texto": "Um canto só de livros para crianças.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Parede de escalada",
+      "texto": "Feita para as crianças.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Quintal e café",
+      "texto": "Para ler debaixo das árvores.",
+      "icone": "sol"
+    }
+  ],
+  "fonte_consultada": "dez/2026"
 }

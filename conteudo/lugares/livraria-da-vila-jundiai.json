@@ -16,5 +16,26 @@
   "site": "www.livrariadavila.com.br",
   "instagram": "livrariadavila",
   "fonte_link": "https://www.livrariadavila.com.br/institucional/lojas",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "No JundiaíShopping, a Livraria da Vila tem um espaço lúdico para os pequenos leitores. Os livros são separados por faixa etária, o que ajuda na hora do presente.",
+  "atracoes": [
+    {
+      "titulo": "Espaço lúdico",
+      "texto": "Para os pequenos leitores.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Livros por idade",
+      "texto": "Mais fácil de acertar.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Confirme o horário",
+      "texto": "A rede publica o horário de cada loja no site.",
+      "icone": "relogio",
+      "link": "https://www.livrariadavila.com.br/institucional/lojas"
+    }
+  ]
 }

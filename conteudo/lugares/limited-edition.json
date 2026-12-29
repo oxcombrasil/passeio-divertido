@@ -25,5 +25,31 @@
   "instagram": "limitededitionoficial",
   "telefone": "(11) 3081-0128",
   "fonte_link": "https://www.limitededition.com.br/pages/ajuda",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Aberta desde 2009 na Rua da Consolação, a Limited Edition é uma velha conhecida de quem coleciona. As prateleiras têm estátuas e bonecos de Star Wars, Marvel, DC, Pokémon, Dragon Ball e Jurassic Park.\nSão peças de marcas como Iron Studios, Bandai, Hot Toys e Hasbro. Muitas são para olhar, não para brincar, então combine isso com os pequenos antes de entrar.\nDesde 2024, há também uma loja na Liberdade, na Rua Galvão Bueno, 351.",
+  "atracoes": [
+    {
+      "titulo": "Heróis e vilões",
+      "texto": "Marvel, DC e Star Wars.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Animes",
+      "texto": "Dragon Ball, Pokémon, Gundam e Cavaleiros do Zodíaco.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Kits para montar",
+      "texto": "Modelos para quem gosta de paciência.",
+      "icone": "ciencia"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Duas lojas",
+      "texto": "Uma nos Jardins e outra na Liberdade.",
+      "icone": "casa",
+      "link": "https://www.limitededition.com.br"
+    }
+  ]
 }

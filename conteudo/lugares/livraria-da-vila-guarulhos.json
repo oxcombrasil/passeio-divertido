@@ -14,5 +14,21 @@
   "instagram": "livrariadavila",
   "telefone": "(11) 4200-1361",
   "fonte_link": "https://www.livrariadavila.com.br/store/parque-shopping-maia-11-4200-1361-sp-07097-420/9",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "A Livraria da Vila de Guarulhos fica no Parque Shopping Maia, com livros para todas as idades. É um bom respiro no meio das compras.",
+  "atracoes": [
+    {
+      "titulo": "Infantil e juvenil",
+      "texto": "Livros para crianças e adolescentes.",
+      "icone": "crianca"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Confirme o horário",
+      "texto": "A rede publica o horário de cada loja no site.",
+      "icone": "relogio",
+      "link": "https://www.livrariadavila.com.br/institucional/lojas"
+    }
+  ]
 }

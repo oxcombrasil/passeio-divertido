@@ -25,5 +25,25 @@
   ],
   "noite": "dia_e_noite",
   "fonte_link": "https://www.martinsfontespaulista.com.br/institucional/nossas-lojas",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "sobre": "Na Avenida Paulista, a Martins Fontes informa ter mais de 700 mil títulos. A parte infantil convida a folhear sem pressa.\nPara a pausa, a livraria tem o Café Mestiço. É uma boa parada entre os museus da avenida.",
+  "atracoes": [
+    {
+      "titulo": "Livros infantis",
+      "texto": "Para escolher junto com a criança.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Café Mestiço",
+      "texto": "Dentro da livraria.",
+      "icone": "comida"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Abre cedo",
+      "texto": "Às 8h de segunda a sábado e às 9h no domingo.",
+      "icone": "relogio"
+    }
+  ]
 }
