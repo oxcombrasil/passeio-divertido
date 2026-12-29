@@ -1,0 +1,44 @@
+{
+  "ordem": 69,
+  "nome": "Hopi Hari",
+  "frase": "Montanha-russa para os maiores e uma área inteira para os pequenos.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/hopi-hari.jpg",
+      "titulo": "Roller Coaster",
+      "autor": "Jennifer C.",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/29638108@N06/5232928375"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "Vinhedo",
+  "endereco": "Rod. dos Bandeirantes, km 72, Vinhedo",
+  "lugar": "ar",
+  "idade_min": 3,
+  "idade_max": 14,
+  "horario": "Nas férias, de quarta a domingo, 11h às 19h30. Veja o calendário do parque",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 135,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Valor pela internet. Na bilheteria custa R$ 250. Em datas marcadas no calendário, crianças de até 12 anos entram de graça.",
+  "site": "hopihari.com.br",
+  "instagram": "hopihari",
+  "telefone": "(11) 4290-0333",
+  "email": "fale@hopiharicorp.com.br",
+  "fonte_nome": "Hopi Hari",
+  "fonte_link": "https://hopihari.com.br",
+  "fonte_data": "dez/2026",
+  "fonte_incompleta": false
+}

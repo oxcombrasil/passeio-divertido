@@ -1,0 +1,48 @@
+{
+  "ordem": 20,
+  "nome": "Sesc Itaquera",
+  "frase": "Parque lúdico com a Orquestra Mágica e o Bichos da Mata, para escalar e escorregar.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/sesc-itaquera.jpg",
+      "titulo": "Playground",
+      "autor": "Hobbies on a Budget",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/62030038@N02/8400425275"
+    }
+  ],
+  "zona": "leste",
+  "bairro": "Itaquera",
+  "endereco": "Av. Fernando do Espírito Santo Alves de Mattos, 1000",
+  "lugar": "misto",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Quarta a domingo, 9h às 17h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "datas_fechado": [
+    "28/12",
+    "29/12",
+    "30/12",
+    "31/12",
+    "01/01"
+  ],
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "O parque aquático exige Credencial Plena e exame dermatológico.",
+  "site": "www.sescsp.org.br/unidades/itaquera/",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/servicos-sesc-itaquera/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

@@ -1,0 +1,59 @@
+{
+  "ordem": 56,
+  "nome": "Simba Safari",
+  "frase": "Safári para ver leões, girafas e outros bichos de perto.",
+  "tema": "bicho",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/simba-safari.jpg",
+      "titulo": "Female Lion - Lioness - South Africa Safari - Djuma Game Reserve - Sabi Sand - Kruger National Park",
+      "autor": "David Berkowitz",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/davidberkowitz/5588035628"
+    }
+  ],
+  "zona": "sul",
+  "bairro": "Água Funda",
+  "endereco": "Av. do Cursino, 6338",
+  "lugar": "ar",
+  "idade_min": 2,
+  "idade_max": 14,
+  "horario": "Segunda a sexta, 9h às 17h, entrada até 16h. Fim de semana e feriado, 8h30 às 18h, entrada até 17h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 99.9,
+  "precos_crianca": [
+    {
+      "ate": 3,
+      "preco": 0
+    },
+    {
+      "ate": 13,
+      "preco": 59.9
+    },
+    {
+      "ate": 14,
+      "preco": 99.9
+    }
+  ],
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Preços a partir de, pela internet. A meia-entrada vale de 4 a 13 anos, com documento.",
+  "site": "simbasafari.com.br",
+  "instagram": "simbasafarisp",
+  "telefone": "(11) 4934-6805",
+  "fonte_nome": "Simba Safari",
+  "fonte_link": "https://simbasafari.com.br/tickets",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

@@ -1,0 +1,41 @@
+{
+  "ordem": 31,
+  "nome": "Parque CienTec",
+  "frase": "Parque de ciência da USP, com visita guiada gratuita.",
+  "tema": "museu",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/parque-cientec.jpg",
+      "titulo": "Velocaraptor",
+      "autor": "Iain A Wanless",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/reemul/5676236319"
+    }
+  ],
+  "zona": "sul",
+  "bairro": "Água Funda",
+  "endereco": "Av. Miguel Estefno, 4200",
+  "lugar": "misto",
+  "idade_min": 6,
+  "idade_max": 14,
+  "horario": "Segunda a sábado, 9h às 16h, exceto feriados e emendas",
+  "confirmar_horario": false,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "site": "www.parquecientec.usp.br",
+  "fonte_nome": "Parque CienTec USP",
+  "fonte_link": "https://www.parquecientec.usp.br/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

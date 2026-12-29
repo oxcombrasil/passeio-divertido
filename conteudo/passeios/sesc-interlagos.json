@@ -1,0 +1,48 @@
+{
+  "ordem": 36,
+  "nome": "Sesc Interlagos",
+  "frase": "Um jacaré-escorregador de cerca de 40 metros, viveiro e trilha até a represa Billings.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/sesc-interlagos.jpg",
+      "titulo": "When I was little I asked my parents for a playhouse. They bought me a ball instead. Spoiled my nephews are.",
+      "autor": "David Murray",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/davemurr/7055092561"
+    }
+  ],
+  "zona": "sul",
+  "bairro": "Parque Colonial",
+  "endereco": "Av. Manuel Alves Soares, 1100",
+  "lugar": "ar",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Quarta a domingo e feriados, 9h às 17h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "datas_fechado": [
+    "28/12",
+    "29/12",
+    "30/12",
+    "31/12",
+    "01/01"
+  ],
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "As piscinas exigem Credencial Plena e exame dermatológico.",
+  "site": "www.sescsp.org.br/unidades/interlagos/",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/editorial/servicos-sesc-interlagos/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

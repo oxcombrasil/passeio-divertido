@@ -1,0 +1,41 @@
+{
+  "ordem": 66,
+  "nome": "Praça dos Exageros",
+  "frase": "Orelhão, lápis e outros objetos gigantes para fotos divertidas.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/praca-dos-exageros.jpg",
+      "titulo": "Orelhão de arara #arara #macaw #phone #telephone #rua #campogrande #orelhao #ms #matogrossodosul",
+      "autor": "Mark Hillary",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/markhillary/14947054392"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "Itu",
+  "endereco": "Rua José Maria dos Passos, 200, Itu",
+  "lugar": "ar",
+  "idade_min": 2,
+  "idade_max": 14,
+  "horario": "Terça a domingo, 8h às 16h45",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "site": "turismo.itu.sp.gov.br/exageros/",
+  "telefone": "(11) 4022-7199",
+  "fonte_nome": "Turismo de Itu",
+  "fonte_link": "https://turismo.itu.sp.gov.br/exageros/",
+  "fonte_incompleta": false
+}

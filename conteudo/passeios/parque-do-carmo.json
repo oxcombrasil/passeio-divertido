@@ -1,0 +1,42 @@
+{
+  "ordem": 21,
+  "nome": "Parque do Carmo",
+  "frase": "Fonte interativa para se molhar, lagos, parquinhos e bosque de cerejeiras.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/parque-do-carmo.jpg",
+      "titulo": "TSUTSUZI fest. at NEZU Shrine",
+      "autor": "kobakou",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/kobakou/4579759931"
+    }
+  ],
+  "zona": "leste",
+  "bairro": "Itaquera",
+  "endereco": "Av. Afonso de Sampaio e Sousa, 951",
+  "lugar": "ar",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Todos os dias, 5h30 às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "telefone": "(11) 2748-0010",
+  "fonte_nome": "Prefeitura de São Paulo",
+  "fonte_link": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/parques/regiao_leste/5734",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

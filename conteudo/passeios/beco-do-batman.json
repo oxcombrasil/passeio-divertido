@@ -1,0 +1,42 @@
+{
+  "ordem": 41,
+  "nome": "Beco do Batman",
+  "frase": "Vielas cobertas de grafite, boas para fotos e um lanche depois.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/beco-do-batman.jpg",
+      "titulo": "Beco do Batman, Vários artistas",
+      "autor": "Arte Fora do Museu",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/arteforadomuseu/5878226812"
+    }
+  ],
+  "zona": "oeste",
+  "bairro": "Vila Madalena",
+  "endereco": "Rua Gonçalo Afonso",
+  "lugar": "ar",
+  "idade_min": 3,
+  "idade_max": 14,
+  "horario": "Rua aberta o dia todo. As galerias e os cafés têm horário próprio",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "instagram": "becodobatman.oficial",
+  "fonte_nome": "Prefeitura de São Paulo",
+  "fonte_link": "https://prefeitura.sp.gov.br/web/turismo/w/noticias/299695",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

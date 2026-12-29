@@ -1,0 +1,50 @@
+{
+  "ordem": 67,
+  "nome": "Paranapiacaba e Museu Funicular",
+  "frase": "Vila inglesa na serra, com locomotivas antigas e muita neblina.",
+  "tema": "museu",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/paranapiacaba.jpg",
+      "titulo": "Paranapiacaba",
+      "autor": "André Banyai",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/abanyai/2335340463"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "Santo André",
+  "endereco": "Largo dos Padeiros, s/n, Paranapiacaba, Santo André",
+  "lugar": "misto",
+  "idade_min": 5,
+  "idade_max": 14,
+  "horario": "Museu aos sábados, domingos e feriados, 10h às 16h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 10,
+  "precos_crianca": [
+    {
+      "ate": 4,
+      "preco": 0
+    },
+    {
+      "ate": 14,
+      "preco": 10
+    }
+  ],
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "O valor é o do museu. Andar pela vila é gratuito.",
+  "site": "abpf.com.br",
+  "telefone": "(11) 97848-3370",
+  "email": "museufunicular@abpf.com.br",
+  "fonte_nome": "ABPF, que cuida do museu",
+  "fonte_link": "https://www.abpf.com.br/passeios-trens-museus/museu-funicular",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": true
+}

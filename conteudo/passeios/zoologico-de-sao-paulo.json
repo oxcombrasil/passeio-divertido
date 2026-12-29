@@ -1,0 +1,59 @@
+{
+  "ordem": 33,
+  "nome": "Zoológico de São Paulo",
+  "frase": "Bichos do mundo todo em uma grande área verde. Reserve boa parte do dia.",
+  "tema": "bicho",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/zoologico-de-sao-paulo.jpg",
+      "titulo": "P9270583 Oakland Zoo 20130927",
+      "autor": "Sarah Sammis",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/pussreboots/15552974345"
+    }
+  ],
+  "zona": "sul",
+  "bairro": "Água Funda",
+  "endereco": "Av. Miguel Estefano, 4241",
+  "lugar": "ar",
+  "idade_min": 2,
+  "idade_max": 14,
+  "horario": "Segunda a sexta, 9h às 17h. Fim de semana, 8h30 às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 99.9,
+  "precos_crianca": [
+    {
+      "ate": 3,
+      "preco": 0
+    },
+    {
+      "ate": 13,
+      "preco": 19.9
+    },
+    {
+      "ate": 14,
+      "preco": 99.9
+    }
+  ],
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Valor comprando com um dia de antecedência. Confirme a meia-entrada no site do zoo.",
+  "site": "zoologico.com.br",
+  "instagram": "zoosaopaulo",
+  "telefone": "(11) 4934-6804",
+  "fonte_nome": "Zoo São Paulo",
+  "fonte_link": "https://zoologico.com.br/en/tickets",
+  "fonte_data": "dez/2026",
+  "fonte_incompleta": false
+}

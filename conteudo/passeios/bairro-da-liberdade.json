@@ -1,0 +1,44 @@
+{
+  "ordem": 44,
+  "nome": "Bairro da Liberdade",
+  "frase": "Lanternas nas ruas, lojas, doces e a feira de comida oriental.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/bairro-da-liberdade.jpg",
+      "titulo": "35º Tanabata Matsuri, Liberdade, São Paulo",
+      "autor": "Adriano Makoto Suzuki",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/makoto-suzuki/9233154403"
+    }
+  ],
+  "zona": "centro",
+  "bairro": "Liberdade",
+  "endereco": "Praça da Liberdade",
+  "lugar": "ar",
+  "idade_min": 3,
+  "idade_max": 14,
+  "horario": "Feira aos sábados e domingos, 10h às 18h. As lojas têm horário próprio",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "site": "feirapracadaliberdade.com.br",
+  "instagram": "feiradaliberdade",
+  "email": "contato@feirapracadaliberdade.com.br",
+  "fonte_nome": "Feira da Liberdade",
+  "fonte_link": "https://www.feirapracadaliberdade.com.br",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": true
+}

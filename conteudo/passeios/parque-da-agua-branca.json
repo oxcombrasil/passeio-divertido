@@ -1,0 +1,44 @@
+{
+  "ordem": 7,
+  "nome": "Parque da Água Branca",
+  "frase": "Clima de fazenda na cidade, com lago de carpas, trilha e parquinho.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/parque-da-agua-branca.jpg",
+      "titulo": "Rooster.",
+      "autor": "The 5th Ape",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/jamiecampbell/561493947/"
+    }
+  ],
+  "zona": "oeste",
+  "bairro": "Barra Funda",
+  "endereco": "Av. Francisco Matarazzo, 455",
+  "lugar": "ar",
+  "idade_min": 0,
+  "idade_max": 8,
+  "horario": "Todos os dias, 6h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "site": "parqueaguabranca.com.br",
+  "instagram": "aguabrancaparque",
+  "email": "atendimento@aguabrancaparque.com.br",
+  "fonte_nome": "Parque da Água Branca",
+  "fonte_link": "https://parqueaguabranca.com.br",
+  "fonte_data": "dez/2026",
+  "fonte_incompleta": false
+}

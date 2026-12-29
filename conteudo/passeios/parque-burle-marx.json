@@ -1,0 +1,45 @@
+{
+  "ordem": 61,
+  "nome": "Parque Burle Marx",
+  "frase": "Trilhas, jardins e natureza em um canto tranquilo da cidade.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/parque-burle-marx.jpg",
+      "titulo": "Cedar Forest Trail",
+      "autor": "urban.houstonian",
+      "licenca": "CC BY 2.0",
+      "link": "http://flickr.com/photos/12384162@N04/6070539598"
+    }
+  ],
+  "zona": "sul",
+  "bairro": "Panamby",
+  "endereco": "Av. Dona Helena Pereira de Moraes, 200",
+  "lugar": "ar",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Todos os dias, 7h às 19h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "O estacionamento é pago: R$ 10 em dia útil e R$ 15 por duas horas no fim de semana.",
+  "site": "parqueburlemarx.com.br",
+  "whatsapp": "(11) 93115-1247",
+  "telefone": "(11) 3746-7631",
+  "fonte_nome": "Catraca Livre",
+  "fonte_link": "https://catracalivre.com.br/agenda/parque-burle-marx-sp/",
+  "fonte_data": "mai/2024",
+  "fonte_incompleta": false
+}

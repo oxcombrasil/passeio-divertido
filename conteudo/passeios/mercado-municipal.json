@@ -1,0 +1,44 @@
+{
+  "ordem": 49,
+  "nome": "Mercado Municipal de São Paulo",
+  "frase": "Frutas que ninguém conhece, vitrais enormes e o sanduíche de mortadela.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/mercado-municipal.jpg",
+      "titulo": "Conservas no Mercado Municipal de São Paulo",
+      "autor": "Pedro Antunes",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/peantunes/3431349975"
+    }
+  ],
+  "zona": "centro",
+  "bairro": "Centro Histórico",
+  "endereco": "Rua da Cantareira, 306",
+  "lugar": "coberto",
+  "idade_min": 3,
+  "idade_max": 14,
+  "horario": "Segunda a sábado, 6h às 18h. Domingo e feriado, 6h às 16h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": true,
+  "primeiro_domingo_gratis": false,
+  "observacao": "A entrada é gratuita. Comidas são pagas à parte.",
+  "instagram": "mercadaospoficial",
+  "telefone": "(11) 4580-1390",
+  "fonte_nome": "Prefeitura de São Paulo",
+  "fonte_link": "https://prefeitura.sp.gov.br/web/subprefeituras/w/menu/295682",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

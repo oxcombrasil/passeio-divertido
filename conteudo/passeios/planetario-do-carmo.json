@@ -1,0 +1,32 @@
+{
+  "ordem": 22,
+  "nome": "Planetário do Carmo",
+  "frase": "Sessões gratuitas sobre estrelas e planetas.",
+  "tema": "museu",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/planetario-do-carmo.jpg",
+      "titulo": "Galaxy Photographer",
+      "autor": "Robert Pernett",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/pernett/14978363150"
+    }
+  ],
+  "zona": "leste",
+  "bairro": "Itaquera",
+  "endereco": "Parque do Carmo, Rua John Speers, 137",
+  "lugar": "coberto",
+  "idade_min": 5,
+  "idade_max": 14,
+  "horario": "Sessões divulgadas pelo planetário",
+  "confirmar_horario": true,
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "fonte_nome": "Prefeitura de São Paulo",
+  "fonte_link": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/programacao-sessoes-planet%C3%A1rio",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

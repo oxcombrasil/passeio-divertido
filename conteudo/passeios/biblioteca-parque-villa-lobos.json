@@ -1,0 +1,48 @@
+{
+  "ordem": 5,
+  "nome": "Biblioteca Parque Villa-Lobos",
+  "frase": "Contação de histórias, oficinas e o Lê no Ninho, para bebês de 6 meses a 4 anos.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/biblioteca-parque-villa-lobos.jpg",
+      "titulo": "OB Balen - Zicht jeugdafdeling",
+      "autor": "VVBAD",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/vvbad/7067458665"
+    }
+  ],
+  "zona": "oeste",
+  "bairro": "Alto de Pinheiros",
+  "endereco": "Av. Queiroz Filho, 1205",
+  "lugar": "coberto",
+  "idade_min": 0,
+  "idade_max": 12,
+  "horario": "Terça a domingo e feriados, 9h30 às 18h30",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "datas_fechado": [
+    "24/12",
+    "25/12",
+    "31/12",
+    "01/01"
+  ],
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "site": "bvl.org.br",
+  "telefone": "(11) 3024-2500",
+  "fonte_nome": "Biblioteca Parque Villa-Lobos",
+  "fonte_link": "https://bvl.org.br/perguntas-frequentes/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

@@ -1,0 +1,52 @@
+{
+  "ordem": 76,
+  "nome": "Holambra e Moinho Povos Unidos",
+  "frase": "Moinho holandês de verdade, flores por toda parte e doces típicos.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/holambra.jpg",
+      "titulo": "windmill @ zaanse schans #4",
+      "autor": "ilaria",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/1la/3559246997"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "Holambra",
+  "endereco": "Alameda Maurício de Nassau, 249, Holambra",
+  "lugar": "misto",
+  "idade_min": 3,
+  "idade_max": 14,
+  "horario": "Moinho de quarta a domingo e feriados, 10h às 17h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 20,
+  "precos_crianca": [
+    {
+      "ate": 9,
+      "preco": 0
+    },
+    {
+      "ate": 14,
+      "preco": 10
+    }
+  ],
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "O valor é o da visita ao moinho. Leve documento com foto da criança para a gratuidade.",
+  "site": "moinhopovosunidos.com.br",
+  "instagram": "moinhopovosunidos",
+  "telefone": "(19) 3802-4245",
+  "fonte_nome": "Moinho Povos Unidos",
+  "fonte_link": "https://moinhopovosunidos.com.br",
+  "fonte_incompleta": false
+}

@@ -1,0 +1,44 @@
+{
+  "ordem": 15,
+  "nome": "Horto Florestal",
+  "frase": "Parquinhos, duas trilhas e área para piquenique aos pés da Cantareira.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/horto-florestal.jpg",
+      "titulo": "Belum Rainforest Resort Oudoor Walkway",
+      "autor": "wdominic",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/ah-wong/2709311031"
+    }
+  ],
+  "zona": "norte",
+  "bairro": "Horto Florestal",
+  "endereco": "Rua do Horto, 931",
+  "lugar": "ar",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Todos os dias, 5h30 às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "site": "urbiaparques.com.br",
+  "instagram": "hortoflorestaloficial",
+  "email": "faleconosco@urbiaparques.com.br",
+  "fonte_nome": "Urbia Parques",
+  "fonte_link": "https://www.urbiaparques.com.br/parques/horto-florestal",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

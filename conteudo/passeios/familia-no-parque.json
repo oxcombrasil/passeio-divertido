@@ -1,0 +1,39 @@
+{
+  "ordem": 4,
+  "nome": "Família no Parque",
+  "frase": "Infláveis, tirolesa e área para os menores dentro do Villa-Lobos.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/familia-no-parque.jpg",
+      "titulo": "ボールプール1",
+      "autor": "wtnb75t",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/15155041@N05/2700326161"
+    }
+  ],
+  "zona": "oeste",
+  "bairro": "Alto de Pinheiros",
+  "endereco": "Parque Villa-Lobos, Av. Prof. Fonseca Rodrigues, 2001",
+  "lugar": "ar",
+  "idade_min": 2,
+  "idade_max": 12,
+  "horario": "Quinta a domingo, 10h às 18h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": true,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Entrada gratuita. Os brinquedos são pagos à parte, a partir de R$ 10 cada.",
+  "fonte_nome": "Parque Villa-Lobos",
+  "fonte_link": "https://parquevillalobos.com.br/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": true
+}

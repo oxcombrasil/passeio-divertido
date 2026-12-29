@@ -1,0 +1,43 @@
+{
+  "ordem": 48,
+  "nome": "Centro Cultural Coreano",
+  "frase": "K-pop, roupas tradicionais para fotos e óculos de realidade virtual.",
+  "tema": "museu",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/centro-cultural-coreano.jpg",
+      "titulo": "Gyeongbokgung",
+      "autor": "whyyan",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/whyyan/8192773702"
+    }
+  ],
+  "zona": "centro",
+  "bairro": "Avenida Paulista",
+  "endereco": "Av. Paulista, 460",
+  "lugar": "coberto",
+  "idade_min": 4,
+  "idade_max": 14,
+  "horario": "Segunda a sexta, 10h às 17h. Sábado, 10h às 13h",
+  "confirmar_horario": true,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "site": "brazil.korean-culture.org/pt",
+  "telefone": "(11) 2893-1098",
+  "email": "contato@kccbrazil.com.br",
+  "fonte_nome": "Centro Cultural Coreano",
+  "fonte_link": "https://brazil.korean-culture.org/pt",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": true
+}

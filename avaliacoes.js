@@ -1,5 +1,5 @@
 // Avaliações dos passeios: estrelas, opinião, nome, @ do Instagram e e-mail (que nunca volta do banco para o site).
-// Cada avaliação é ligada ao passeio pelo nome (n em passeios.js). Se renomear um passeio, renomeie também no banco.
+// Cada avaliação é ligada ao passeio pelo nome. Se ele mudar de nome no painel, av em passeios.js guarda o nome que está no banco.
 {
 const C=AVALIACOES_CONFIG,demo=!!C.demo,ligado=demo||(location.protocol==='https:'&&!!(C.url&&C.chave&&C.contato));
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -9,17 +9,18 @@ const chama=async(f,corpo)=>{const r=await fetch(`${C.url}/rest/v1/rpc/${f}`,{me
 const EST='<path d="M12 2.800l2.800 5.900 6.400.8-4.700 4.500 1.200 6.400L12 17.300l-5.700 3.100 1.200-6.400L2.800 9.500l6.400-.8z"/>';
 const nota=v=>Number(v).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1});
 const estrelas=n=>`<span class="es" role="img" aria-label="${n} de 5 estrelas">${[1,2,3,4,5].map(k=>`<svg class="i${k<=n?' ch':''}" viewBox="0 0 24 24" aria-hidden="true">${EST}</svg>`).join('')}</span>`;
-const opiniao=(o,onde)=>`<li class="op">${estrelas(o.nota)}<p>${esc(o.opiniao)}</p><small><b>${esc(o.nome)}</b>${o.instagram?` <a href="https://www.instagram.com/${encodeURIComponent(o.instagram)}/" rel="nofollow ugc noopener" target="_blank">@${esc(o.instagram)}</a>`:''}${onde?`<button type="button" data-ver="${esc(o.passeio)}">${esc(o.passeio)}</button>`:''}</small></li>`;
+const opiniao=(o,onde)=>`<li class="op">${estrelas(o.nota)}<p>${esc(o.opiniao)}</p><small><b>${esc(o.nome)}</b>${o.instagram?` <a href="https://www.instagram.com/${encodeURIComponent(o.instagram)}/" rel="nofollow ugc noopener" target="_blank">@${esc(o.instagram)}</a>`:''}${onde?`<button type="button" data-ver="${esc(atual(o.passeio))}">${esc(atual(o.passeio))}</button>`:''}</small></li>`;
 
+const chave=n=>PASSEIOS.find(p=>p.n===n)?.av||n,atual=c=>PASSEIOS.find(p=>(p.av||p.n)===c)?.n;
 window.AV={
-  selo(n){const m=D.medias[n];return ligado&&m?`<span><svg class="i ch" viewBox="0 0 24 24" aria-hidden="true">${EST}</svg>${nota(m.media)} (${m.total})</span>`:''},
-  detalhe(n){if(!ligado)return'';const m=D.medias[n],l=D.opinioes.filter(o=>o.passeio===n).slice(0,20);
+  selo(n){const m=D.medias[chave(n)];return ligado&&m?`<span><svg class="i ch" viewBox="0 0 24 24" aria-hidden="true">${EST}</svg>${nota(m.media)} (${m.total})</span>`:''},
+  detalhe(n){if(!ligado)return'';const c=chave(n),m=D.medias[c],l=D.opinioes.filter(o=>o.passeio===c).slice(0,20);
     return `<section class="avd"><h3>Avaliações</h3><p>${m?`Nota ${nota(m.media)}, com ${m.total} ${m.total===1?'avaliação':'avaliações'}.`:'Ninguém avaliou ainda. Conte como foi a sua visita.'}</p>${l.length?`<ul>${l.map(o=>opiniao(o)).join('')}</ul>`:''}<button class="lk" type="button" data-avaliar="${esc(n)}">Avaliar este passeio</button></section>`}
 };
 
 if(ligado){
   $('avaliar').hidden=false;
-  const lista=()=>{const l=D.opinioes.slice(0,6);$('opinioes').hidden=!l.length;$('oplista').innerHTML=l.map(o=>opiniao(o,true)).join('')};
+  const lista=()=>{const l=D.opinioes.filter(o=>atual(o.passeio)).slice(0,6);$('opinioes').hidden=!l.length;$('oplista').innerHTML=l.map(o=>opiniao(o,true)).join('')};
   document.body.insertAdjacentHTML('beforeend',`<dialog id="dav" aria-labelledby="avt"><button class="ro" id="avx" type="button" aria-label="Fechar"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="dt">
 <form id="avf"><h2 id="avt">Como foi o passeio?</h2>${demo?"<p>Prévia: nada do que você escrever é enviado ou guardado.</p>":""}
 <label class="ca">Lugar ou evento<select name="passeio" required><option value="">Escolha qual</option>${PASSEIOS.map(p=>p.n).sort((a,b)=>a.localeCompare(b,'pt-BR')).map(n=>`<option>${esc(n)}</option>`).join('')}</select></label>
@@ -45,7 +46,7 @@ if(ligado){
     if(ig&&!/^[a-z0-9._]{1,30}$/.test(ig)){f.instagram.setCustomValidity('Escreva só o seu @, por exemplo @seuperfil');f.instagram.reportValidity();return}
     for(const k of['nome','opiniao'])if(v[k].trim().length<(k==='nome'?2:3)){$('ave').textContent=k==='nome'?'Escreva seu nome.':'Escreva sua opinião.';f[k].focus();return}
     const b=f.querySelector('.ok');enviando=true;b.disabled=true;b.textContent='Enviando';$('ave').textContent='';
-    try{if(!demo&&!v.site)await chama('enviar_avaliacao',{p_passeio:v.passeio,p_nota:+v.nota,p_nome:v.nome.trim(),p_email:v.email.trim(),p_opiniao:v.opiniao.trim(),p_instagram:ig||null,p_novidades:!!v.novidades});
+    try{if(!demo&&!v.site)await chama('enviar_avaliacao',{p_passeio:chave(v.passeio),p_nota:+v.nota,p_nome:v.nome.trim(),p_email:v.email.trim(),p_opiniao:v.opiniao.trim(),p_instagram:ig||null,p_novidades:!!v.novidades});
       if(!demo)atualiza();f.hidden=true;$('avo').hidden=false;$('avo').querySelector('h2').focus();d.scrollTop=0}
     catch(x){$('ave').textContent=/limite_de_envios/.test(x.message)?'Recebemos muitas avaliações agora. Tente de novo mais tarde.':'Não deu para enviar. Confira a internet e tente de novo. O que você escreveu continua aqui.'}
     enviando=false;b.disabled=false;b.textContent='Enviar avaliação'});

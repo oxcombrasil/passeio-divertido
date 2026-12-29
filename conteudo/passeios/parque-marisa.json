@@ -1,0 +1,39 @@
+{
+  "ordem": 25,
+  "nome": "Parque Marisa",
+  "frase": "Parque de diversões de bairro, com brinquedos também para os pequenos.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/parque-marisa.jpg",
+      "titulo": "2011-06-12",
+      "autor": "Guillaume Baviere",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/84554176@N00/5949234599/"
+    }
+  ],
+  "zona": "leste",
+  "bairro": "Itaquera",
+  "endereco": "Rua Doutor Areliano Barreiros, 183",
+  "lugar": "ar",
+  "idade_min": 2,
+  "idade_max": 14,
+  "horario": "Sábados, domingos e feriados, 15h às 23h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "preco_adulto": 0,
+  "extras_pagos": true,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Entrada gratuita. Cada brinquedo custa R$ 10, ou R$ 80 por dez.",
+  "site": "www.parquemarisa.com.br",
+  "telefone": "(11) 2079-1302",
+  "fonte_nome": "Parque Marisa",
+  "fonte_link": "https://www.parquemarisa.com.br/horarios.asp",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

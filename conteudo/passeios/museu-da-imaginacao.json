@@ -1,0 +1,55 @@
+{
+  "ordem": 39,
+  "nome": "Museu da Imaginação",
+  "frase": "Instalações para subir, montar e inventar, com parque ao ar livre.",
+  "tema": "museu",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/museu-da-imaginacao.jpg",
+      "titulo": "childrens museum t-rex hunting",
+      "autor": "Paul J Everett",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/paul_everett82/331333342"
+    }
+  ],
+  "zona": "oeste",
+  "bairro": "Água Branca",
+  "endereco": "Rua Virgílio Wey, 100",
+  "lugar": "misto",
+  "idade_min": 1,
+  "idade_max": 10,
+  "horario": "Todos os dias, 9h às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 120,
+  "precos_crianca": [
+    {
+      "ate": 1,
+      "preco": 0
+    },
+    {
+      "ate": 14,
+      "preco": 120
+    }
+  ],
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Preço da promoção do mês. Em grupo sai menos: 3 ingressos a R$ 99,90 cada, 4 a R$ 89,90 ou 5 a R$ 79,90.",
+  "site": "museudaimaginacao.org.br",
+  "instagram": "museudaimaginacao",
+  "whatsapp": "(11) 94539-7638",
+  "fonte_nome": "Museu da Imaginação",
+  "fonte_link": "https://www.museudaimaginacao.org.br/ingressos/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

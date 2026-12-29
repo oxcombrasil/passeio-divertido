@@ -1,0 +1,67 @@
+{
+  "ordem": 46,
+  "nome": "MASP e Parque Trianon",
+  "frase": "Obras famosas em cavaletes de vidro e, em frente, um pedaço de mata para passear.",
+  "tema": "museu",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/masp.jpg",
+      "titulo": "Avenida Paulista vista da Gazeta",
+      "autor": "Leonardo Aguiar",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/sensechange/6875385194"
+    }
+  ],
+  "zona": "centro",
+  "bairro": "Avenida Paulista",
+  "endereco": "Av. Paulista, 1578",
+  "lugar": "misto",
+  "idade_min": 5,
+  "idade_max": 14,
+  "horario": "Terça, 10h às 20h. Quarta, quinta, sábado e domingo, 10h às 18h. Sexta, 10h às 21h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "noite_dias": [
+    "ter",
+    "sex"
+  ],
+  "datas_fechado": [
+    "24/12",
+    "25/12",
+    "31/12",
+    "01/01"
+  ],
+  "preco_adulto": 85,
+  "precos_crianca": [
+    {
+      "ate": 10,
+      "preco": 0
+    },
+    {
+      "ate": 14,
+      "preco": 42
+    }
+  ],
+  "extras_pagos": false,
+  "dias_gratis": [
+    "ter"
+  ],
+  "primeiro_domingo_gratis": false,
+  "observacao": "Sexta a partir das 18h também é grátis. Reserve pela internet, mesmo nos dias gratuitos. O Trianon é um parque gratuito, com horário próprio.",
+  "site": "masp.org.br",
+  "instagram": "masp",
+  "telefone": "(11) 3149-5959",
+  "fonte_nome": "MASP",
+  "fonte_link": "https://www.masp.org.br/visite",
+  "fonte_data": "dez/2026",
+  "fonte_incompleta": false
+}

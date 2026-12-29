@@ -1,0 +1,43 @@
+{
+  "ordem": 75,
+  "nome": "Parque Edmundo Zanoni",
+  "frase": "Lago com patos e pedalinho, viveiro de aves, parquinho e piquenique.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/parque-edmundo-zanoni.jpg",
+      "titulo": "Duck pond at dusk",
+      "autor": "gambier20",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/gambier20/3321016550/"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "Atibaia",
+  "endereco": "Av. Horácio Neto, 1030, Atibaia",
+  "lugar": "ar",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Todos os dias, 8h às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "A entrada é cobrada só na Festa das Flores e do Morango, em setembro.",
+  "site": "www.turismopaulista.tur.br",
+  "fonte_nome": "Prefeitura de Atibaia",
+  "fonte_link": "https://atibaia.sp.gov.br/parque-edmundo-zanoni-recebe-reforma-em-banheiros-e-fraldario",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

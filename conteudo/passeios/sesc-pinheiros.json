@@ -1,0 +1,56 @@
+{
+  "ordem": 40,
+  "nome": "Sesc Pinheiros",
+  "frase": "Brincadeiras, oficinas, teatro e exposições no mesmo prédio.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/sesc-pinheiros.jpg",
+      "titulo": "Puppet Show",
+      "autor": "rafa_luque",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/rafa_luque/14824589195"
+    }
+  ],
+  "zona": "oeste",
+  "bairro": "Pinheiros",
+  "endereco": "Rua Paes Leme, 195",
+  "lugar": "coberto",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Terça a sexta, 10h às 22h. Sábado, 10h às 21h. Domingo e feriado, 10h às 18h30",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "noite_dias": [
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "datas_fechado": [
+    "24/12",
+    "25/12",
+    "31/12",
+    "01/01"
+  ],
+  "preco_adulto": 0,
+  "extras_pagos": true,
+  "primeiro_domingo_gratis": false,
+  "observacao": "A entrada é gratuita. Alguns espetáculos e oficinas são pagos.",
+  "site": "www.sescsp.org.br/unidades/pinheiros/",
+  "instagram": "sescpinheiros",
+  "fonte_nome": "Sesc São Paulo",
+  "fonte_link": "https://www.sescsp.org.br/sesc-pinheiros-servicos/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

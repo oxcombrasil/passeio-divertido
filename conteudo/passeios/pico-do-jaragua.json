@@ -1,0 +1,43 @@
+{
+  "ordem": 19,
+  "nome": "Pico do Jaraguá",
+  "frase": "Trilhas e a vista do ponto mais alto da cidade.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/pico-do-jaragua.jpg",
+      "titulo": "Mount Snowdon",
+      "autor": "Terry Madeley",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/terry/20249485269"
+    }
+  ],
+  "zona": "norte",
+  "bairro": "Jaraguá",
+  "endereco": "Rua Antônio Cardoso Nogueira, 539",
+  "lugar": "ar",
+  "idade_min": 8,
+  "idade_max": 14,
+  "horario": "Terça a domingo, 7h às 17h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "O site oficial pede agendamento antes da visita.",
+  "site": "guiadeareasprotegidas.sp.gov.br/ap/parque-estadual-jaragua/",
+  "telefone": "(11) 3945-4532",
+  "fonte_nome": "Guia de Áreas Protegidas, Governo de São Paulo",
+  "fonte_link": "https://guiadeareasprotegidas.sp.gov.br/ap/parque-estadual-jaragua/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

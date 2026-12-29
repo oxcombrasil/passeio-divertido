@@ -1,0 +1,44 @@
+{
+  "ordem": 26,
+  "nome": "Parque Ibirapuera",
+  "frase": "Parquinhos, ciclovia, lago e muito gramado para as crianças correrem.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/parque-ibirapuera.jpg",
+      "titulo": "IMG_0284",
+      "autor": "Adam",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/adpal80/65780966/"
+    }
+  ],
+  "zona": "sul",
+  "bairro": "Vila Mariana",
+  "endereco": "Av. Pedro Álvares Cabral, s/n",
+  "lugar": "misto",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Todos os dias, 5h à meia-noite",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "O MAC USP, em frente ao parque, tem entrada gratuita, exposições e mirante. Abre de terça a domingo, a partir das 10h.",
+  "site": "urbiaparques.com.br",
+  "instagram": "ibirapueraoficial",
+  "fonte_nome": "Urbia Parques",
+  "fonte_link": "https://www.urbiaparques.com.br/parques/ibirapuera",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

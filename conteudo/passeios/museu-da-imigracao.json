@@ -1,0 +1,57 @@
+{
+  "ordem": 24,
+  "nome": "Museu da Imigração",
+  "frase": "Jardim e exposições na antiga hospedaria. Em algumas datas tem maria-fumaça.",
+  "tema": "museu",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/museu-da-imigracao.jpg",
+      "titulo": "Steam_120wT_MZA 126_-Martorell-_Sharp&Stewart-1853",
+      "autor": "Bonaventura Leris",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/ventura2/4091791779"
+    }
+  ],
+  "zona": "leste",
+  "bairro": "Mooca",
+  "endereco": "Rua Visconde de Parnaíba, 1316",
+  "lugar": "misto",
+  "idade_min": 6,
+  "idade_max": 14,
+  "horario": "Terça a sábado, 9h às 18h. Domingo, 10h às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 16,
+  "precos_crianca": [
+    {
+      "ate": 7,
+      "preco": 0
+    },
+    {
+      "ate": 14,
+      "preco": 8
+    }
+  ],
+  "extras_pagos": false,
+  "dias_gratis": [
+    "sab"
+  ],
+  "primeiro_domingo_gratis": false,
+  "observacao": "A maria-fumaça é cobrada à parte: R$ 40 inteira e R$ 20 meia.",
+  "site": "museudaimigracao.org.br",
+  "instagram": "museudaimigracao",
+  "telefone": "(11) 2692-1866",
+  "fonte_nome": "Museu da Imigração",
+  "fonte_link": "https://museudaimigracao.org.br/visite-o-museu",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

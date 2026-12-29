@@ -1,0 +1,52 @@
+{
+  "ordem": 74,
+  "nome": "Parque Estoril",
+  "frase": "Zoológico, teleférico e natureza na beira da represa Billings.",
+  "tema": "bicho",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/parque-estoril.jpg",
+      "titulo": "Cable Car Convergence",
+      "autor": "James Grimmelmann",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/grimmelm/191689249"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "São Bernardo do Campo",
+  "endereco": "Rua Portugal, 1100, São Bernardo do Campo",
+  "lugar": "ar",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Quarta a domingo e feriados, 9h às 17h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 5,
+  "precos_crianca": [
+    {
+      "ate": 7,
+      "preco": 0
+    },
+    {
+      "ate": 14,
+      "preco": 5
+    }
+  ],
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "O zoológico está incluído. Confirme com o parque o preço do teleférico e das outras atrações.",
+  "site": "turismosaobernardo.com.br",
+  "telefone": "(11) 4354-9087",
+  "fonte_nome": "Turismo de São Bernardo",
+  "fonte_link": "https://turismosaobernardo.com.br/parque-estoril-natureza-lazer-e-preservacao-em-sao-bernardo-do-campo/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

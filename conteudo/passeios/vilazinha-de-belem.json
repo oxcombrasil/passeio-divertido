@@ -1,0 +1,33 @@
+{
+  "ordem": 8,
+  "nome": "Vilazinha de Belém",
+  "frase": "Circuito de Natal com presépios e encenações.",
+  "tema": "ferias",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/vilazinha-de-belem.jpg",
+      "titulo": "Tree lit up with lights",
+      "autor": "Mikey",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/raver_mikey/8269530383"
+    }
+  ],
+  "zona": "oeste",
+  "bairro": "Butantã",
+  "endereco": "Av. Prof. Francisco Morato, 2430",
+  "lugar": "misto",
+  "idade_min": 3,
+  "idade_max": 14,
+  "horario": "Presépios das 10h às 22h, encenações das 18h às 22h",
+  "confirmar_horario": true,
+  "noite": "dia_e_noite",
+  "termina_em": "2027-01-06",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "fonte_nome": "São Paulo Secreto",
+  "fonte_link": "https://saopaulosecreto.com/passeios-gratuitos-para-criancas-em-sp/",
+  "fonte_data": "dez/2026",
+  "fonte_incompleta": false
+}

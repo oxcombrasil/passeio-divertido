@@ -1,0 +1,44 @@
+{
+  "ordem": 78,
+  "nome": "Lagoa do Taquaral",
+  "frase": "Pedalinho, caravela para visitar e muito espaço em volta da lagoa.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/lagoa-do-taquaral.jpg",
+      "titulo": "Lagoa do Taquaral - Campinas",
+      "autor": "Vitor Lima",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/vitorcastillo/15508091668"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "Campinas",
+  "endereco": "Av. Heitor Penteado, 1671, Campinas",
+  "lugar": "ar",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Todos os dias, 6h às 21h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "O pedalinho é pago à parte. Confirme os dias e o preço.",
+  "site": "campinas.sp.gov.br",
+  "telefone": "(19) 3733-7572",
+  "fonte_nome": "Prefeitura de Campinas",
+  "fonte_link": "https://campinas.sp.gov.br/noticias/parques-e-bosques-de-campinas-sao-opcoes-de-lazer-nas-ferias-108500",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

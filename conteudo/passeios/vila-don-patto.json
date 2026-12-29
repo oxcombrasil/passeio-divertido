@@ -1,0 +1,46 @@
+{
+  "ordem": 63,
+  "nome": "Vila Don Patto",
+  "frase": "Playground, sorveteria e restaurantes no meio do roteiro do vinho.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/vila-don-patto.jpg",
+      "titulo": "Thompson Grape Vineyard",
+      "autor": "Great Valley Center",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/greatvalleycenter/38286811"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "São Roque",
+  "endereco": "Estrada do Vinho, km 2,5, São Roque",
+  "lugar": "misto",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Todos os dias, 10h às 18h. Os restaurantes têm horário próprio",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": true,
+  "primeiro_domingo_gratis": false,
+  "observacao": "A entrada é gratuita. Restaurantes e alguns brinquedos, abertos no fim de semana, são pagos.",
+  "site": "viladonpatto.com.br",
+  "instagram": "viladonpatto",
+  "whatsapp": "(11) 98804-6035",
+  "telefone": "(11) 4711-1930",
+  "fonte_nome": "Vila Don Patto",
+  "fonte_link": "https://www.viladonpatto.com.br/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": true
+}

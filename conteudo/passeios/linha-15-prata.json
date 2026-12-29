@@ -1,0 +1,44 @@
+{
+  "ordem": 53,
+  "nome": "Monotrilho da Linha 15-Prata",
+  "frase": "Trem elevado de Vila Prudente até Jardim Colonial, com vista da janela.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/linha-15-prata.jpg",
+      "titulo": "Monotrilho da Linha 15-Prata faz primeira viagem teste",
+      "autor": "Governo do Estado de São Paulo",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/governosp/11950864194"
+    }
+  ],
+  "zona": "leste",
+  "bairro": "Vila Prudente",
+  "endereco": "Estação Vila Prudente, Av. Prof. Luiz Ignácio de Anhaia Mello, 1359",
+  "lugar": "coberto",
+  "idade_min": 2,
+  "idade_max": 14,
+  "horario": "Todos os dias, 4h40 à meia-noite",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "preco_adulto": 5.4,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Valor de uma viagem por pessoa em dezembro de 2026. Confirme a tarifa de 2027 e a gratuidade para crianças pequenas.",
+  "site": "www.metro.sp.gov.br",
+  "telefone": "0800 770 7722",
+  "fonte_nome": "Metrô de São Paulo",
+  "fonte_link": "https://www.metro.sp.gov.br/sua-viagem/horarios/",
+  "fonte_data": "dez/2026",
+  "fonte_incompleta": false
+}

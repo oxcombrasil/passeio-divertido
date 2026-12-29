@@ -1,0 +1,43 @@
+{
+  "ordem": 55,
+  "nome": "Monotrilho da Linha 17-Ouro",
+  "frase": "Trem elevado que passa pelo aeroporto de Congonhas.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/linha-17-ouro.jpg",
+      "titulo": "Monorail MRT",
+      "autor": "Andrew Lawson",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/andylawson/2043113661"
+    }
+  ],
+  "zona": "sul",
+  "bairro": "Morumbi",
+  "endereco": "Estação Morumbi, Av. das Nações Unidas",
+  "lugar": "coberto",
+  "idade_min": 2,
+  "idade_max": 14,
+  "horario": "Segunda a sábado, 6h às 22h. Não abre aos domingos",
+  "confirmar_horario": false,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "As viagens estão gratuitas na operação de transição, sem data anunciada para a cobrança.",
+  "site": "www.metro.sp.gov.br",
+  "telefone": "0800 770 7722",
+  "fonte_nome": "Metrô de São Paulo",
+  "fonte_link": "https://www.metro.sp.gov.br/sua-viagem/horarios/",
+  "fonte_data": "dez/2026",
+  "fonte_incompleta": false
+}

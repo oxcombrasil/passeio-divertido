@@ -1,0 +1,46 @@
+{
+  "ordem": 64,
+  "nome": "Guararema",
+  "frase": "Parques à beira do rio e centro histórico a cerca de uma hora da capital.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/guararema.jpg",
+      "titulo": "Footbridge over Puckett Creek",
+      "autor": "The_Gut",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/frogbelly/2632968240"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "Guararema",
+  "endereco": "Praça 9 de Julho, Centro, Guararema",
+  "lugar": "ar",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Recanto do Américo todos os dias, 9h às 17h30. Ilha Grande de terça a domingo, 7h às 21h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "O Natal Encantado vai até 6 de janeiro. O passeio de trem é pago à parte.",
+  "site": "visite.guararema.sp.gov.br",
+  "instagram": "visiteguararemaoficial",
+  "whatsapp": "(11) 95637-9313",
+  "telefone": "(11) 4695-1793",
+  "fonte_nome": "Prefeitura de Guararema",
+  "fonte_link": "https://www.guararema.sp.gov.br/turismo/rotas-turisticas/guararema-natureza",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

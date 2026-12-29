@@ -1,0 +1,45 @@
+{
+  "ordem": 77,
+  "nome": "Centro Histórico de Santana de Parnaíba",
+  "frase": "Ruas históricas, igreja antiga e boas paradas para comer.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/santana-de-parnaiba.jpg",
+      "titulo": "Ouro Preto - Sep 2012",
+      "autor": "Mark Hillary",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/markhillary/8027788604"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "Santana de Parnaíba",
+  "endereco": "Praça 14 de Novembro, Santana de Parnaíba",
+  "lugar": "misto",
+  "idade_min": 4,
+  "idade_max": 14,
+  "horario": "Museu Anhanguera de terça a sexta, 8h às 17h, e fim de semana e feriado, 11h às 17h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Passear pelo centro é gratuito. Confirme se o museu cobra entrada.",
+  "site": "santanadeparnaiba.sp.gov.br",
+  "instagram": "prefeiturasantanadeparnaiba",
+  "telefone": "(11) 4622-8700",
+  "fonte_nome": "Prefeitura de Santana de Parnaíba",
+  "fonte_link": "https://www.santanadeparnaiba.sp.gov.br/culturaeturismo/PontosTuristicos/index.html",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

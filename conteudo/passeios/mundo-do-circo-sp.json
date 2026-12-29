@@ -1,0 +1,42 @@
+{
+  "ordem": 17,
+  "nome": "Mundo do Circo SP",
+  "frase": "Espetáculos e oficinas de circo, com entrada gratuita.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/mundo-do-circo-sp.jpg",
+      "titulo": "Untitled",
+      "autor": "sunshinecity",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/sunshinecity/4938971257"
+    }
+  ],
+  "zona": "norte",
+  "bairro": "Carandiru",
+  "endereco": "Parque da Juventude, Av. Cruzeiro do Sul, 2630",
+  "lugar": "coberto",
+  "idade_min": 3,
+  "idade_max": 14,
+  "horario": "Terça a domingo, 11h às 18h. Espetáculos aos sábados e domingos, às 17h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "site": "mundodocircosp.com.br",
+  "instagram": "omundodocircosp",
+  "fonte_nome": "Governo de São Paulo",
+  "fonte_link": "https://www.poupatempo.sp.gov.br/carta/83059A65-DB76-469B-B87C-8661D173B9D1",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

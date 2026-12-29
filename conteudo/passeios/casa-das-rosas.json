@@ -1,0 +1,42 @@
+{
+  "ordem": 51,
+  "nome": "Casa das Rosas",
+  "frase": "Casarão com jardim de rosas, exposições e atividades de literatura.",
+  "tema": "museu",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/casa-das-rosas.jpg",
+      "titulo": "Point Defiance Park's rose garden",
+      "autor": "Jason Riedy",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/jason-riedy/3608381700"
+    }
+  ],
+  "zona": "centro",
+  "bairro": "Avenida Paulista",
+  "endereco": "Av. Paulista, 37",
+  "lugar": "misto",
+  "idade_min": 4,
+  "idade_max": 14,
+  "horario": "Terça a domingo, 10h às 17h, com permanência até 18h. O jardim abre todos os dias, 7h às 22h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "site": "casadasrosas.org.br",
+  "instagram": "casadasrosas",
+  "telefone": "(11) 3285-6986",
+  "fonte_nome": "Casa das Rosas",
+  "fonte_link": "https://casadasrosas.org.br",
+  "fonte_incompleta": false
+}

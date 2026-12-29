@@ -1,0 +1,40 @@
+{
+  "ordem": 6,
+  "nome": "Orquidário Ruth Cardoso",
+  "frase": "Uma cúpula cheia de orquídeas, bom complemento para o dia no parque.",
+  "tema": "bicho",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/orquidario-ruth-cardoso.jpg",
+      "titulo": "P6010241",
+      "autor": "sarahr1127",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/sarahrdot/4910629886"
+    }
+  ],
+  "zona": "oeste",
+  "bairro": "Alto de Pinheiros",
+  "endereco": "Parque Villa-Lobos, Av. Prof. Fonseca Rodrigues, 2001",
+  "lugar": "coberto",
+  "idade_min": 4,
+  "idade_max": 14,
+  "horario": "Quarta a domingo, 10h às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "site": "parquevillalobos.com.br/orquidario/",
+  "fonte_nome": "Parque Villa-Lobos",
+  "fonte_link": "https://parquevillalobos.com.br/orquidario/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

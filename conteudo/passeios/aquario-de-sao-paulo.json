@@ -1,0 +1,59 @@
+{
+  "ordem": 34,
+  "nome": "Aquário de São Paulo",
+  "frase": "Tubarões, pinguins e urso-polar em um passeio coberto.",
+  "tema": "bicho",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/aquario-de-sao-paulo.jpg",
+      "titulo": "Chicago: September 2014: Shedd Aquarium",
+      "autor": "adam w",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/asw909/15260830600/"
+    }
+  ],
+  "zona": "sul",
+  "bairro": "Ipiranga",
+  "endereco": "Rua Huet Bacelar, 407",
+  "lugar": "coberto",
+  "idade_min": 2,
+  "idade_max": 14,
+  "horario": "Todos os dias, 9h às 17h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 150,
+  "precos_crianca": [
+    {
+      "ate": 1,
+      "preco": 0
+    },
+    {
+      "ate": 12,
+      "preco": 120
+    },
+    {
+      "ate": 14,
+      "preco": 150
+    }
+  ],
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Valores promocionais da loja oficial. Às segundas-feiras há ingresso a R$ 120.",
+  "site": "aquariodesp.com.br",
+  "instagram": "aquariosp",
+  "telefone": "(11) 2273-5500",
+  "fonte_nome": "Aquário de São Paulo",
+  "fonte_link": "https://lojadoaquariodesp.com.br/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": true
+}

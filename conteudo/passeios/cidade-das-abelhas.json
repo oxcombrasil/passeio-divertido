@@ -1,0 +1,55 @@
+{
+  "ordem": 70,
+  "nome": "Cidade das Abelhas",
+  "frase": "O mundo das abelhas de perto, com brinquedos no meio da natureza.",
+  "tema": "bicho",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/cidade-das-abelhas.jpg",
+      "titulo": "Plecnik's beehives",
+      "autor": "John Lord",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/yellowbookltd/2266094635"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "Cotia",
+  "endereco": "Estrada da Caputera, 20, Cotia",
+  "lugar": "ar",
+  "idade_min": 2,
+  "idade_max": 10,
+  "horario": "Terça a domingo, 10h às 16h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 59,
+  "precos_crianca": [
+    {
+      "ate": 2,
+      "preco": 0
+    },
+    {
+      "ate": 14,
+      "preco": 59
+    }
+  ],
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Valor cheio do ingresso de férias na loja oficial, que estava em promoção a R$ 35,40.",
+  "site": "cidadedasabelhas.com.br",
+  "instagram": "cidade_das_abelhas",
+  "whatsapp": "(11) 94302-6580",
+  "telefone": "(11) 99799-3223",
+  "fonte_nome": "Cidade das Abelhas",
+  "fonte_link": "https://www.cidadedasabelhas.com.br/comprar-ingressos",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": true
+}

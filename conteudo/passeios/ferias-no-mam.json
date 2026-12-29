@@ -1,0 +1,34 @@
+{
+  "ordem": 28,
+  "nome": "Férias no MAM",
+  "frase": "Oficinas, brincadeiras e apresentações para bebês, crianças e acompanhantes.",
+  "tema": "ferias",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/ferias-no-mam.jpg",
+      "titulo": "wall",
+      "autor": "Lauren  Lonergan",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/57890884@N05/20285273788"
+    }
+  ],
+  "zona": "sul",
+  "bairro": "Vila Mariana",
+  "endereco": "Museu de Arte Moderna, Parque Ibirapuera",
+  "lugar": "misto",
+  "idade_min": 0,
+  "idade_max": 12,
+  "horario": "9 a 22 de janeiro, com horários por atividade",
+  "confirmar_horario": true,
+  "noite": "dia",
+  "comeca_em": "2027-01-09",
+  "termina_em": "2027-01-22",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "fonte_nome": "ND Mais",
+  "fonte_link": "https://ndmais.com.br/turismo/passeios-com-criancas-em-sao-paulo-ferias-2027/",
+  "fonte_data": "dez/2026",
+  "fonte_incompleta": false
+}

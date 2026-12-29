@@ -1,0 +1,283 @@
+# Configuração do painel (Sveltia CMS). Documentação: https://sveltiacms.app/docs
+# Campo novo aqui só aparece no site se scripts/gerar.mjs ou a página dele também o usar.
+backend:
+  name: github
+  repo: oxcombrasil/passeio-divertido
+  branch: main
+  auth_methods: [token]
+  commit_messages:
+    create: 'Painel: cria {{slug}}'
+    update: 'Painel: edita {{slug}}'
+    delete: 'Painel: apaga {{slug}}'
+    uploadMedia: 'Painel: envia {{path}}'
+    deleteMedia: 'Painel: apaga {{path}}'
+
+app_title: Painel do Passeio Divertido
+site_url: https://passeiodivertido.com.br
+logo:
+  src: /img/logo.svg
+media_folder: /img
+public_folder: /img
+media_libraries:
+  default:
+    config:
+      slugify_filename: true
+      transformations:
+        raster_image: { format: webp, quality: 82, width: 1600, height: 1600 }
+slug:
+  encoding: ascii
+  clean_accents: true
+output:
+  omit_empty_optional_fields: true
+  json: { indent_style: space, indent_size: 2 }
+
+fieldsets:
+  foto:
+    - { name: arquivo, label: Foto, widget: image, choose_url: false }
+    - { name: legenda, label: Legenda, widget: string, required: false, hint: 'O que aparece na foto.' }
+    - { name: titulo, label: Título original da foto, widget: string, required: false }
+    - { name: autor, label: Autor, widget: string, required: false, hint: 'Aparece nos créditos, no fim do site.' }
+    - { name: licenca, label: Licença, widget: string, required: false, hint: 'Ex.: CC BY 2.0, ou "Cedida pelo lugar".' }
+    - { name: link, label: Link de origem, widget: string, required: false, pattern: ['^https?://', 'Comece com https://'] }
+  precos_crianca:
+    - name: precos_crianca
+      label: Preços para criança
+      label_singular: faixa de idade
+      widget: list
+      required: false
+      collapsed: false
+      summary: 'Até {{ate}} anos: R$ {{preco}}'
+      hint: 'Sem nenhuma faixa, a criança paga o preço do adulto. Em geral a última faixa vai até 14 anos.'
+      fields:
+        - { name: ate, label: Até que idade, widget: number, value_type: int, min: 0, max: 14 }
+        - { name: preco, label: Preço, widget: number, value_type: float, min: 0, step: 0.01, before_input: 'R$', hint: '0 é grátis.' }
+  dicas:
+    - { name: titulo, label: Título, widget: string }
+    - { name: texto, label: Texto, widget: text }
+    - { name: icone, label: Ícone, widget: string, required: false }
+
+collections:
+  - name: passeios
+    label: Passeios
+    label_singular: Passeio
+    icon: attractions
+    folder: conteudo/passeios
+    extension: json
+    format: json
+    identifier_field: nome
+    slug: { template: '{{nome}}', editable: [create] }
+    summary: '{{nome}}'
+    thumbnail: fotos.0.arquivo
+    reorder: { key: ordem }
+    table_columns: [nome, zona, bairro, tema, preco_adulto, termina_em, fonte_nome]
+    search_fields: [nome, bairro, endereco, frase, fonte_nome, fonte_link]
+    sortable_fields: [nome, bairro, preco_adulto, termina_em, commit_date]
+    view_groups:
+      - { name: zona, label: Zona, field: zona }
+      - { name: tema, label: Tema, field: tema }
+    view_filters:
+      - { label: Escondidos do site, field: oculto, eq: true }
+      - { label: Grátis, field: preco_adulto, eq: 0 }
+      - { label: Com data para acabar, field: termina_em, empty: false }
+      - { label: Horário a confirmar, field: confirmar_horario, eq: true }
+      - { label: Fonte incompleta, field: fonte_incompleta, eq: true }
+    field_groups:
+      - name: principal
+        label: Principal
+        fields:
+          - { name: nome, label: Nome, widget: string, unique: true, maxlength: 120 }
+          - { name: frase, label: Frase curta, widget: text, hint: 'Aparece logo abaixo do nome.' }
+          - name: tema
+            label: Tema
+            widget: select
+            options:
+              - { label: Parques e ar livre, value: ar }
+              - { label: Museus, value: museu }
+              - { label: Bichos e plantas, value: bicho }
+              - { label: 'Brinquedos, circo e histórias', value: show }
+              - { label: Só nestas férias, value: ferias }
+          - { name: oculto, label: Esconder do site, widget: boolean, default: false, hint: 'Ligue para guardar como rascunho ou tirar do ar sem apagar.' }
+          - name: fotos
+            label: Fotos
+            label_singular: foto
+            widget: list
+            min: 1
+            collapsed: auto
+            thumbnail: arquivo
+            summary: '{{legenda}}'
+            hint: 'A primeira é a capa.'
+            fields: [{ include: foto }]
+      - name: lugar_e_idade
+        label: Lugar
+        fields:
+          - name: zona
+            label: Zona
+            widget: select
+            options:
+              - { label: Norte, value: norte }
+              - { label: Sul, value: sul }
+              - { label: Leste, value: leste }
+              - { label: Oeste, value: oeste }
+              - { label: Centro, value: centro }
+              - { label: Arredores, value: arredores }
+              - { label: Várias zonas, value: todas }
+          - { name: bairro, label: Bairro ou cidade, widget: string }
+          - { name: endereco, label: Endereço, widget: string }
+          - name: lugar
+            label: Coberto ou ar livre
+            widget: select
+            options:
+              - { label: Coberto, value: coberto }
+              - { label: Ar livre, value: ar }
+              - { label: Os dois, value: misto }
+          - { name: idade_min, label: A partir de que idade, widget: number, value_type: int, min: 0, max: 14, default: 0, hint: '0 é bebê.' }
+          - { name: idade_max, label: Até que idade, widget: number, value_type: int, min: 0, max: 14, default: 14 }
+          - name: como_chegar
+            label: Como chegar
+            widget: object
+            required: false
+            fields:
+              - { name: transporte, label: Metrô ou ônibus, widget: text, required: false }
+              - { name: carro, label: Carro, widget: text, required: false }
+              - { name: estacionamento, label: Estacionamento, widget: text, required: false }
+      - name: datas
+        label: Dias e horários
+        fields:
+          - { name: horario, label: Horário, widget: text, hint: 'Ex.: Terça a domingo, 9h às 18h' }
+          - { name: confirmar_horario, label: Pedir para confirmar o horário, widget: boolean, default: false }
+          - { name: ultima_entrada, label: Última entrada ou bilheteria, widget: string, required: false }
+          - name: dias
+            label: Dias em que abre
+            widget: select
+            multiple: true
+            required: false
+            dropdown_threshold: 7
+            hint: 'É o que o filtro de data do site usa. Sem nenhum dia marcado, o passeio aparece em qualquer data.'
+            options: &dias
+              - { label: Domingo, value: dom }
+              - { label: Segunda, value: seg }
+              - { label: Terça, value: ter }
+              - { label: Quarta, value: qua }
+              - { label: Quinta, value: qui }
+              - { label: Sexta, value: sex }
+              - { label: Sábado, value: sab }
+          - name: noite
+            label: Dia ou noite
+            widget: select
+            default: dia
+            hint: 'Noite é aberto depois das 19h.'
+            options:
+              - { label: Só de dia, value: dia }
+              - { label: Dia e noite, value: dia_e_noite }
+              - { label: Só à noite, value: so_noite }
+          - name: noite_dias
+            label: Noites em que abre
+            widget: select
+            multiple: true
+            required: false
+            dropdown_threshold: 7
+            hint: 'Deixe vazio se abre à noite em todos os dias marcados acima.'
+            condition: { field: noite, value: dia_e_noite }
+            options: *dias
+          - { name: comeca_em, label: Começa em, widget: datetime, type: date, format: YYYY-MM-DD, required: false, hint: 'Só para programação com data.' }
+          - { name: termina_em, label: Termina em, widget: datetime, type: date, format: YYYY-MM-DD, required: false, hint: 'Depois deste dia o passeio some da busca.' }
+          - name: datas_fechado
+            label: Datas em que fecha todo ano
+            label_singular: data
+            widget: list
+            required: false
+            field: { name: data, label: Data, widget: string, hint: 'Ex.: 25/12', pattern: ['^(0[1-9]|[12]\d|3[01])/(0[1-9]|1[0-2])$', 'Use dia/mês, como 25/12'] }
+      - name: precos
+        label: Preços
+        fields:
+          - { name: preco_adulto, label: Preço do adulto, widget: number, value_type: float, min: 0, step: 0.01, before_input: 'R$', default: 0, hint: '0 é grátis.' }
+          - { include: precos_crianca }
+          - { name: preco_grupo, label: Preço fechado do grupo, widget: number, value_type: float, min: 0, step: 0.01, before_input: 'R$', required: false, hint: 'Só quando o valor é um só para a família toda.' }
+          - { name: extras_pagos, label: 'Entrada grátis, com atrações pagas à parte', widget: boolean, default: false }
+          - { name: dias_gratis, label: Dias grátis, widget: select, multiple: true, required: false, dropdown_threshold: 7, options: *dias }
+          - { name: primeiro_domingo_gratis, label: Grátis no primeiro domingo do mês, widget: boolean, default: false }
+          - name: precos_futuros
+            label: Preços que vão mudar
+            label_singular: mudança de preço
+            widget: list
+            required: false
+            summary: 'A partir de {{a_partir}}: R$ {{preco_adulto}}'
+            hint: 'O site troca o preço sozinho na data marcada.'
+            fields:
+              - { name: a_partir, label: A partir de, widget: datetime, type: date, format: YYYY-MM-DD }
+              - { name: preco_adulto, label: Novo preço do adulto, widget: number, value_type: float, min: 0, step: 0.01, before_input: 'R$' }
+              - { include: precos_crianca }
+              - { name: preco_grupo, label: Novo preço do grupo, widget: number, value_type: float, min: 0, step: 0.01, before_input: 'R$', required: false }
+          - { name: observacao, label: Observação sobre a entrada, widget: text, required: false }
+      - name: contato
+        label: Links
+        fields:
+          - { name: site, label: Site oficial, widget: string, required: false }
+          - { name: ingresso_link, label: Link do ingresso, widget: string, required: false, pattern: ['^https?://', 'Comece com https://'] }
+          - { name: instagram, label: Instagram, widget: string, required: false, hint: 'Só o @ do lugar.' }
+          - { name: whatsapp, label: WhatsApp, widget: string, required: false, hint: 'Com DDD. Ex.: (11) 99999-9999' }
+          - { name: whatsapp_link, label: Link do WhatsApp, widget: string, required: false, hint: 'Só quando o lugar divulga um link em vez do número.', pattern: ['^https?://', 'Comece com https://'] }
+          - { name: telefone, label: Telefone, widget: string, required: false, hint: 'Com DDD.' }
+          - { name: email, label: E-mail, widget: string, required: false }
+          - { name: fonte_nome, label: Nome da fonte, widget: string, hint: 'Prefira sempre o site oficial do lugar.' }
+          - { name: fonte_link, label: Link da fonte, widget: string, pattern: ['^https?://', 'Comece com https://'] }
+          - { name: fonte_consultada, label: Mês em que consultamos a fonte, widget: string, required: false, hint: 'Ex.: dez/2026', pattern: ['^[a-z]{3}/20\d\d$', 'Use mês/ano, como dez/2026'] }
+          - { name: fonte_data, label: Mês em que a fonte foi atualizada, widget: string, required: false, hint: 'Só aparece no site se o campo de cima estiver vazio.' }
+          - { name: fonte_incompleta, label: O site oficial não informa tudo, widget: boolean, default: false, hint: 'Mostra um aviso para confirmar horário e preço com o lugar.' }
+      - name: pagina
+        label: Página do passeio
+        fields:
+          - name: atracoes
+            label: O que as crianças vão encontrar
+            label_singular: atração
+            widget: list
+            required: false
+            summary: '{{titulo}}'
+            hint: 'Os campos desta aba serão usados na página própria de cada passeio, que ainda não está no ar.'
+            fields: [{ include: dicas }]
+          - name: dicas
+            label: Bom saber antes de ir
+            label_singular: dica
+            widget: list
+            required: false
+            summary: '{{titulo}}'
+            fields:
+              - { include: dicas }
+              - { name: link, label: Link, widget: string, required: false, pattern: ['^https?://', 'Comece com https://'] }
+          - name: perguntas
+            label: Perguntas frequentes
+            label_singular: pergunta
+            widget: list
+            required: false
+            summary: '{{pergunta}}'
+            fields:
+              - { name: pergunta, label: Pergunta, widget: string }
+              - { name: resposta, label: Resposta, widget: text }
+          - name: proximos
+            label: Dá para juntar no mesmo dia
+            widget: relation
+            multiple: true
+            required: false
+            collection: passeios
+            value_field: '{{slug}}'
+            display_fields: [nome]
+            search_fields: [nome, bairro]
+          - { name: descricao_google, label: Descrição para o Google, widget: text, required: false, maxlength: 160 }
+
+singletons:
+  - name: destaques
+    label: Destaques do topo
+    icon: star
+    file: conteudo/destaques.json
+    fields:
+      - name: destaques
+        label: Destaques
+        label_singular: destaque
+        widget: list
+        min: 1
+        summary: '{{titulo}}'
+        hint: 'As fotos grandes que passam no alto do site.'
+        fields:
+          - { name: passeio, label: Passeio, widget: relation, collection: passeios, value_field: '{{slug}}', display_fields: [nome], search_fields: [nome] }
+          - { name: titulo, label: Frase grande, widget: string }
+          - { name: foto, label: Foto grande, widget: object, fields: [{ include: foto }] }

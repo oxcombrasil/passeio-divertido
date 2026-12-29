@@ -1,0 +1,41 @@
+{
+  "ordem": 14,
+  "nome": "Parque da Aclimação",
+  "frase": "Lago, jardim japonês e parquinhos na região central.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/parque-da-aclimacao.jpg",
+      "titulo": "Poynton Pool Boathouse",
+      "autor": "the yes man",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/the_yes_man/9581684484"
+    }
+  ],
+  "zona": "centro",
+  "bairro": "Aclimação",
+  "endereco": "Rua Muniz de Sousa, 1119",
+  "lugar": "ar",
+  "idade_min": 0,
+  "idade_max": 10,
+  "horario": "Todos os dias, 5h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "fonte_nome": "Prefeitura de São Paulo",
+  "fonte_link": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/parques/regiao_centrooeste/5728",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

@@ -1,0 +1,42 @@
+{
+  "ordem": 65,
+  "nome": "Mundo das Crianças",
+  "frase": "Parque enorme com brinquedos, fontes para se molhar e área verde.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/mundo-das-criancas.jpg",
+      "titulo": "Solo Gibbs Splash Pad",
+      "autor": "Baltimore RecNParks",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/bmorerecnparks/8866314545"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "Jundiaí",
+  "endereco": "Rod. João Cereser, km 64, Jundiaí",
+  "lugar": "ar",
+  "idade_min": 0,
+  "idade_max": 12,
+  "horario": "Terça a domingo, 7h às 17h, entrada até 16h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "site": "mundodascriancasjundiai.com.br",
+  "instagram": "mundodascriancas.jundiai",
+  "telefone": "(11) 4522-0499",
+  "fonte_nome": "Mundo das Crianças",
+  "fonte_link": "https://mundodascriancasjundiai.com.br",
+  "fonte_incompleta": false
+}

@@ -1,0 +1,39 @@
+{
+  "ordem": 62,
+  "nome": "Feira de Artes de Embu das Artes",
+  "frase": "Artesanato, comidinhas e ruas históricas para andar sem pressa.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/feira-de-embu-das-artes.jpg",
+      "titulo": "Artesanato - Olinda - Casario",
+      "autor": "andressavieira",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/35214054@N05/3495223634"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "Embu das Artes",
+  "endereco": "Largo dos Jesuítas, Centro, Embu das Artes",
+  "lugar": "ar",
+  "idade_min": 3,
+  "idade_max": 14,
+  "horario": "Sábados, domingos e feriados, 9h às 18h. O horário varia por expositor",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "site": "cidadeembudasartes.sp.gov.br",
+  "instagram": "prefembudasartes",
+  "telefone": "(11) 4704-6565",
+  "fonte_nome": "Prefeitura de Embu das Artes",
+  "fonte_link": "https://cidadeembudasartes.sp.gov.br/turismo/feira-de-artes/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

@@ -1,0 +1,36 @@
+{
+  "ordem": 37,
+  "nome": "Recreio nas Férias",
+  "frase": "Programação da Prefeitura com alimentação incluída, mesmo para quem não é da rede.",
+  "tema": "ferias",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/recreio-nas-ferias.jpg",
+      "titulo": "IMG_0763",
+      "autor": "Brad.K",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/stopbits/2819560670"
+    }
+  ],
+  "zona": "todas",
+  "bairro": "132 polos na cidade",
+  "endereco": "Procure o polo mais perto na Prefeitura",
+  "lugar": "misto",
+  "idade_min": 4,
+  "idade_max": 14,
+  "horario": "6 a 22 de janeiro. De 4 a 14 anos, 8h30 às 16h30",
+  "confirmar_horario": true,
+  "noite": "dia",
+  "comeca_em": "2027-01-06",
+  "termina_em": "2027-01-22",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "A inscrição é presencial, em qualquer unidade da rede municipal.",
+  "site": "educacao.sme.prefeitura.sp.gov.br/recreio-nas-ferias/",
+  "fonte_nome": "Prefeitura de São Paulo",
+  "fonte_link": "https://educacao.sme.prefeitura.sp.gov.br/noticias/recreio-nas-ferias-esta-com-inscricoes-abertas-para-a-edicao-de-2027/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

@@ -1,0 +1,56 @@
+{
+  "ordem": 72,
+  "nome": "Animália Park",
+  "frase": "Zoológico e parque de diversões no mesmo lugar, para passar o dia.",
+  "tema": "bicho",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/animalia-park.jpg",
+      "titulo": "Capybara (Hydrochoerus hydrochaeris)",
+      "autor": "Roberto Verzo",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/verzo/2985606227"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "Cotia",
+  "endereco": "Estrada Furquim, 1490, Cotia",
+  "lugar": "misto",
+  "idade_min": 2,
+  "idade_max": 14,
+  "horario": "Quinta a domingo e feriados, com entrada das 9h às 15h. Os bichos até 17h e os brinquedos a partir das 12h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "datas_fechado": [
+    "31/12",
+    "01/01"
+  ],
+  "preco_adulto": 150,
+  "precos_crianca": [
+    {
+      "ate": 1,
+      "preco": 0
+    },
+    {
+      "ate": 14,
+      "preco": 150
+    }
+  ],
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Valor promocional da área dos bichos. Os brinquedos somam R$ 40 pela internet ou R$ 50 na bilheteria, e o estacionamento custa R$ 70. A inteira sem promoção é R$ 380.",
+  "site": "animaliapark.com.br",
+  "instagram": "animaliapark",
+  "telefone": "(11) 5197-8000",
+  "fonte_nome": "Animália Park",
+  "fonte_link": "https://animaliapark.com.br/precos-e-horario/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

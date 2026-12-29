@@ -1,0 +1,47 @@
+{
+  "ordem": 57,
+  "nome": "Villa Bowling",
+  "frase": "Boliche em família, com até seis pessoas por pista.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/villa-bowling.jpg",
+      "titulo": "Precision Bowling!!",
+      "autor": "David Murray",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/davemurr/11988965885"
+    }
+  ],
+  "zona": "sul",
+  "bairro": "Vila Olímpia",
+  "endereco": "Shopping Vila Olímpia, Rua Olimpíadas, 360",
+  "lugar": "coberto",
+  "idade_min": 5,
+  "idade_max": 14,
+  "horario": "Segunda a sábado, 11h à 1h. Domingo, 11h à meia-noite",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "preco_adulto": 0,
+  "preco_grupo": 278,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Valor de uma hora de pista, de segunda a sexta antes das 18h. Segunda a quinta à noite custa R$ 338. Sexta à noite, fim de semana e feriado, R$ 398. O sapato custa R$ 12 por pessoa.",
+  "site": "villabowling.com.br",
+  "instagram": "villabowling",
+  "whatsapp": "(11) 92536-5639",
+  "telefone": "(11) 3047-6387",
+  "fonte_nome": "Villa Bowling",
+  "fonte_link": "https://villabowling.com.br/unidades-e-valores/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

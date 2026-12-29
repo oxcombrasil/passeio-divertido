@@ -1,0 +1,43 @@
+{
+  "ordem": 11,
+  "nome": "Estação Férias",
+  "frase": "Oficinas, brincadeiras e espetáculos de férias no pátio do museu.",
+  "tema": "ferias",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/estacao-ferias.jpg",
+      "titulo": "crayola-crayons-bucket",
+      "autor": "Meaghan  O'Neill",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/princesswhycome/4512890809"
+    }
+  ],
+  "zona": "centro",
+  "bairro": "Luz",
+  "endereco": "Museu da Língua Portuguesa, Pátio B, Praça da Luz, s/n",
+  "lugar": "misto",
+  "idade_min": 4,
+  "idade_max": 12,
+  "horario": "9 a 24 de janeiro, terça a domingo, 10h às 17h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "comeca_em": "2027-01-09",
+  "termina_em": "2027-01-24",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "site": "museudalinguaportuguesa.org.br",
+  "fonte_nome": "Museu da Língua Portuguesa",
+  "fonte_link": "https://www.museudalinguaportuguesa.org.br/vem-ai-estacao-ferias-do-museu-da-lingua-portuguesa-entre-9-e-24-de-janeiro/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

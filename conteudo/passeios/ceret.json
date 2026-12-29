@@ -1,0 +1,42 @@
+{
+  "ordem": 23,
+  "nome": "CERET",
+  "frase": "Parque com quadras e piscinas públicas, abertas de terça a domingo.",
+  "tema": "ar",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/ceret.jpg",
+      "titulo": "100_0032",
+      "autor": "Joe King",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/jking89/5774032629"
+    }
+  ],
+  "zona": "leste",
+  "bairro": "Tatuapé",
+  "endereco": "Rua Canuto de Abreu, s/n",
+  "lugar": "ar",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Segunda a sexta, 6h às 22h. Fim de semana e feriado, 6h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Para usar a piscina é preciso se cadastrar antes no site.",
+  "fonte_nome": "Prefeitura de São Paulo",
+  "fonte_link": "https://prefeitura.sp.gov.br/web/esportes/ceret",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false
+}

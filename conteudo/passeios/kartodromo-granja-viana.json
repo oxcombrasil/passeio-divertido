@@ -1,0 +1,51 @@
+{
+  "ordem": 71,
+  "nome": "Kartódromo Granja Viana",
+  "frase": "Pista infantil de kart, elétrico para 3 a 6 anos e a combustão para 7 a 12.",
+  "tema": "show",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/kartodromo-granja-viana.jpg",
+      "titulo": "Karting Practise",
+      "autor": "Chris_Parfitt",
+      "licenca": "CC BY 2.0",
+      "link": "https://www.flickr.com/photos/chr1sp/8899971710"
+    }
+  ],
+  "zona": "arredores",
+  "bairro": "Cotia",
+  "endereco": "Rua Tomás Sepé, 443, Cotia",
+  "lugar": "ar",
+  "idade_min": 3,
+  "idade_max": 12,
+  "horario": "Segunda a sexta, 8h às 23h30. Sábado, 7h20 às 22h30. Domingo, 7h30 às 21h30. A pista infantil tem agenda própria",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "preco_adulto": 0,
+  "precos_crianca": [
+    {
+      "ate": 14,
+      "preco": 50
+    }
+  ],
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Valor de uma bateria na pista infantil. A pista principal exige 13 anos e 1,55 m, a partir de R$ 145.",
+  "site": "kgvracetracks.com",
+  "instagram": "kartgranjaviana",
+  "telefone": "(11) 4702-5055",
+  "fonte_nome": "KGV Granja Viana",
+  "fonte_link": "https://kgvracetracks.com/granja-viana",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": true
+}
