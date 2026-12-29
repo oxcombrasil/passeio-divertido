@@ -1,0 +1,105 @@
+{
+  "ordem": 79,
+  "nome": "Casa de Cultura do Parque",
+  "frase": "Oficinas de arte, exposições e jardins, de graça, em frente ao Parque Villa-Lobos.",
+  "tema": "museu",
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/casa-de-cultura-do-parque.jpg",
+      "titulo": "A hand holds a cup with paintbrushes as a child focuses on creating art on an easel nearby",
+      "autor": "Shixart1985",
+      "licenca": "CC BY 2.0",
+      "link": "https://commons.wikimedia.org/wiki/File:A_hand_holds_a_cup_with_paintbrushes_as_a_child_focuses_on_creating_art_on_an_easel_nearby.jpg"
+    }
+  ],
+  "zona": "oeste",
+  "bairro": "Alto de Pinheiros",
+  "endereco": "Av. Prof. Fonseca Rodrigues, 1300",
+  "lugar": "misto",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Quarta a domingo, 11h às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "datas_fechado": [
+    "30/12",
+    "31/12",
+    "01/01",
+    "02/01",
+    "03/01"
+  ],
+  "preco_adulto": 0,
+  "extras_pagos": false,
+  "primeiro_domingo_gratis": false,
+  "observacao": "Em recesso de fim de ano. Reabre na quarta-feira, 6 de janeiro de 2027.",
+  "site": "ccparque.com.br",
+  "instagram": "casadeculturadoparque",
+  "telefone": "(11) 3811-9264",
+  "email": "contato@ccparque.com.br",
+  "fonte_nome": "Casa de Cultura do Parque",
+  "fonte_link": "https://ccparque.com.br/ferias-na-casa-2/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false,
+  "como_chegar": {
+    "transporte": "Desça na estação Faria Lima, da Linha 4-Amarela, e pegue o ônibus 875C-1 (Terminal Lapa). Da estação Villa-Lobos-Jaguaré, da Linha 9-Esmeralda, são cerca de 30 minutos a pé por dentro do parque.",
+    "estacionamento": "A Casa não tem estacionamento."
+  },
+  "atracoes": [
+    {
+      "titulo": "Oficinas para todas as idades",
+      "texto": "Pintura, colagem, brinquedos e até receitas, com os educadores da Casa.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Exposições de arte",
+      "texto": "As mostras em cartaz ocupam a galeria, o gabinete e o deck.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Biblioteca aberta",
+      "texto": "São mais de 1.200 títulos para consultar de graça, com livros infantojuvenis.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Jardins",
+      "texto": "Áreas verdes ligadas à casa, para uma pausa entre uma atividade e outra.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Férias na Casa, de 14 a 31 de janeiro",
+      "texto": "Oficinas grátis de quinta a domingo, das 14h30 às 16h30. Tem desenho na focaccia, brinquedos do quintal, pintura com gelo, fantoches e peteca.",
+      "icone": "calendario",
+      "link": "https://ccparque.com.br/ferias-na-casa-2/"
+    },
+    {
+      "titulo": "Chegue cedo para pegar senha",
+      "texto": "Cada oficina de férias tem 15 vagas, por ordem de chegada. A senha sai na portaria 15 minutos antes.",
+      "icone": "ingresso"
+    },
+    {
+      "titulo": "Fique com a criança",
+      "texto": "A idade é livre, mas as crianças participam das oficinas de férias com um adulto.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Rampa e Wi-Fi",
+      "texto": "O acesso tem rampa e o Wi-Fi é gratuito.",
+      "icone": "estrela"
+    }
+  ],
+  "proximos": [
+    "parque-villa-lobos",
+    "biblioteca-parque-villa-lobos",
+    "orquidario-ruth-cardoso"
+  ]
+}

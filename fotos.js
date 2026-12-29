@@ -86,6 +86,7 @@ const FOTOS={
 "holambra":{"titulo":"windmill @ zaanse schans #4","autor":"ilaria","url":"https://www.flickr.com/photos/1la/3559246997","lic":"CC BY 2.0"},
 "santana-de-parnaiba":{"titulo":"Ouro Preto - Sep 2012","autor":"Mark Hillary","url":"https://www.flickr.com/photos/markhillary/8027788604","lic":"CC BY 2.0"},
 "lagoa-do-taquaral":{"titulo":"Lagoa do Taquaral - Campinas","autor":"Vitor Lima","url":"https://www.flickr.com/photos/vitorcastillo/15508091668","lic":"CC BY 2.0"},
+"casa-de-cultura-do-parque":{"titulo":"A hand holds a cup with paintbrushes as a child focuses on creating art on an easel nearby","autor":"Shixart1985","url":"https://commons.wikimedia.org/wiki/File:A_hand_holds_a_cup_with_paintbrushes_as_a_child_focuses_on_creating_art_on_an_easel_nearby.jpg","lic":"CC BY 2.0"},
 "hero-parque-ibirapuera":{"titulo":"IMG_0284","autor":"Adam","url":"https://www.flickr.com/photos/adpal80/65780966/","lic":"CC BY 2.0"},
 "hero-museu-catavento":{"titulo":"Canadian Museum of Nature, McLeod St, Ottawa (492037)","autor":"Robert Linsdell","url":"https://www.flickr.com/photos/boblinsdell/9447770293","lic":"CC BY 2.0"},
 "hero-museu-do-ipiranga":{"titulo":"Villa Vizcaya, Miami FL 2013","autor":"Jorge Elías","url":"https://www.flickr.com/photos/italintheheart/11658289473","lic":"CC BY 2.0"},
