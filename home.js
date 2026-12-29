@@ -135,7 +135,6 @@ function complete(){
   $('cmpt').textContent=t;$('loja').innerHTML=l.map(capa).join('')}
 
 const VAL=[[null,'Qualquer valor'],[0,'Grátis'],[50,'Até R$\u00a050'],[100,'Até R$\u00a0100'],[200,'Até R$\u00a0200'],['mais','R$\u00a0200 ou mais']];
-const extras=s=>s.cat?s.g.length+!!s.t:[s.t,s.l].filter(Boolean).length;
 const zero=()=>({...PADRAO(),cat:S.cat});
 
 function desenha(){
@@ -144,7 +143,8 @@ function desenha(){
   $('vt').textContent=CATS[S.cat]||TIPOS[S.tm]||'Passeios';
   $('vi').textContent=!S.i.length?'Todas':S.i.length===1?Mai(anos(S.i[0])):S.i.length===2?S.i.map(i=>i||'bebê').join(' e ')+' anos':S.i.length+' crianças';
   $('vv').textContent=S.r===null?'Qualquer':S.r==='mais'?'R$\u00a0200 ou +':VAL.find(v=>v[0]===S.r)[1];
-  const x=extras(S);$('mf').setAttribute('aria-label','Mais filtros'+(x?`, ${x} em uso`:''));$('mfn').textContent=x||'';$('mfn').hidden=!x;
+  const lj=!!S.cat&&!soSal;$('vn').textContent={dia:'Dia',noite:'Noite'}[S.t]||'Dia e noite';$('rl').textContent=lj?'O que tem':'Ambiente';
+  $('vl').textContent=lj?(!S.g.length?'Tudo':S.g.length===1?LUG[S.cat].tg[S.g[0]]:S.g.length+' escolhidos'):{coberto:'Coberto',ar:'Ar livre'}[S.l]||'Todos';
   $('salvos').innerHTML=CORA+sal.length;$('salvos').setAttribute('aria-pressed',soSal);$('salvos').setAttribute('aria-label',`Passeios salvos: ${sal.length}`);
   const tipoEv=!!EVT[S.tm]&&!soSal,so=!soSal&&(S.tm==='ferias'||(tipoEv&&!acha(S).length)),l=soSal?PASSEIOS.filter(p=>sal.includes(p.n)):so?[]:acha(S),n=l.length,id=soSal?l:ideias(l),resto=soSal?[]:ordena(l.filter(p=>!id.includes(p))),ev=soSal?[]:eventos(S);
   const onde=S.de?', perto de você':S.z==='todas'?'':S.z==='centro'?', no Centro':S.z==='arredores'?', nos arredores':', na '+ZN[S.z];
@@ -188,21 +188,22 @@ quando:()=>`<h2>Quando vocês vão?</h2><div class="opc">${[[mais(0),'Hoje'],[ma
 onde:()=>`<h2>Onde procurar?</h2><div class="opc"><button type="button" class="lk" data-perto data-f="perto" aria-pressed="${!!S.de}">${PINO}Perto de mim</button>${bt({z:'todas',de:''},'Todo lugar',S.z==='todas'&&!S.de,'zt')}${Object.entries(ZN).map(([z,t])=>bt({z,de:''},t,S.z===z,'z'+z)).join('')}</div><p class="geo" role="status">${avisoGeo}</p>`,
 idade:()=>`<h2>Quantos anos eles têm?</h2><p>Toque na idade de cada criança.</p><div class="id">${Array.from({length:15},(_,i)=>`<button type="button" class="lk" data-f="i${i}" data-i="${i}" aria-label="${anos(i)}" aria-pressed="${S.i.includes(i)}">${i||'Bebê'}</button>`).join('')}</div><h3>Adultos</h3><div class="opc">${[1,2,3,4].map(a=>`<button type="button" class="lk" data-f="d${a}" data-ad="${a}" aria-pressed="${S.ad===a}">${a}</button>`).join('')}</div><div class="cr"><button type="button" class="lk" data-i="x">Todas as idades</button><button type="button" class="ok" data-fecha></button></div>`,
 valor:()=>`<h2>Quanto querem gastar?</h2><p>${filhos(S)?`Valor total para ${S.ad} adulto${S.ad>1?'s':''} e ${S.i.length} criança${S.i.length>1?'s':''}.`:`Valor para ${S.ad} adulto${S.ad>1?'s':''} e 1 criança. Escolha a idade para calcular o da sua família.`}</p><div class="opc">${VAL.map(([v,t])=>bt({r:v,cat:''},t,S.r===v,'r'+v)).join('')}</div>`,
-filtros:()=>S.cat?`<h2>Mais filtros</h2><h3>O que tem lá</h3><div class="opc">${Object.entries(LUG[S.cat].tg).filter(([g])=>LUG[S.cat].l.some(v=>v.tg.includes(g))).map(([g,t])=>`<button type="button" class="lk" data-f="g${g}" data-g="${g}" aria-pressed="${S.g.includes(g)}">${t}</button>`).join('')}</div><h3>Dia ou noite</h3><div class="opc">${[['','Tanto faz'],['dia','Dia'],['noite','Noite, depois das 19h']].map(([v,t])=>bt({t:v},t,S.t===v,'t'+v)).join('')}</div><div class="cr"><button type="button" class="lk" data-p='{"t":"","g":[]}'>Limpar</button><button type="button" class="ok" data-fecha></button></div>`:`<h2>Mais filtros</h2>${[['Dia ou noite','t',[['','Tanto faz'],['dia','Dia'],['noite','Noite, depois das 19h']]],['Lugar','l',[['','Tanto faz'],['coberto','Coberto'],['ar','Ar livre']]]].map(([h,k,o])=>`<h3>${h}</h3><div class="opc">${o.map(([v,t])=>bt({[k]:v,cat:''},t,S[k]===v,k+v)).join('')}</div>`).join('')}<div class="cr"><button type="button" class="lk" data-p='{"t":"","l":""}'>Limpar</button><button type="button" class="ok" data-fecha></button></div>`};
-const CAMPO={tipo:'ct0',quando:'cq',onde:'co',idade:'ci',valor:'cv',filtros:'mf'};
+periodo:()=>`<h2>De dia ou à noite?</h2><div class="opc">${[['','Dia e noite'],['dia','Dia'],['noite','Noite, depois das 19h']].map(([v,t])=>bt({t:v},t,S.t===v,'t'+v)).join('')}</div>`,
+ambiente:()=>S.cat?`<h2>O que não pode faltar?</h2><div class="opc">${Object.entries(LUG[S.cat].tg).filter(([g])=>LUG[S.cat].l.some(v=>v.tg.includes(g))).map(([g,t])=>`<button type="button" class="lk" data-f="g${g}" data-g="${g}" aria-pressed="${S.g.includes(g)}">${t}</button>`).join('')}</div><div class="cr"><button type="button" class="lk" data-p='{"g":[]}'>Limpar</button><button type="button" class="ok" data-fecha></button></div>`:`<h2>Coberto ou ao ar livre?</h2><div class="opc">${[['','Todos'],['coberto','Coberto'],['ar','Ar livre']].map(([v,t])=>bt({l:v},t,S.l===v,'l'+v)).join('')}</div>`};
+const CAMPO={tipo:'ct0',quando:'cq',onde:'co',idade:'ci',valor:'cv',periodo:'cn',ambiente:'cl'};
 function pinta(){const f=document.activeElement?.dataset?.f;$('pan').innerHTML=PAN[aberta]();$('pan').setAttribute('aria-label',$('pan').querySelector('h2').textContent);const o=$('pan').querySelector('.ok'),n=(S.tm==='ferias'?0:acha(S).length)+(S.tm==='ferias'||EVT[S.tm]?eventos(S).length:0);if(o)o.textContent=S.cat?'Ver '+conta(S.cat,lojas(S.cat,S).length):n===1?'Ver 1 passeio':`Ver ${n} passeios`;if(f)$('pan').querySelector(`[data-f="${f}"]`)?.focus()}
 const posiciona=(c,b)=>{const falta=innerWidth>600?b.getBoundingClientRect().bottom+24+c.offsetHeight-innerHeight:0;if(falta>0)scrollBy({top:Math.min(falta,$('bar').getBoundingClientRect().top-8),behavior:'instant'});const r=b.getBoundingClientRect(),L=document.documentElement.clientWidth;c.style.top=Math.max(12,Math.min(r.bottom+12,innerHeight-c.offsetHeight-12))+'px';c.style.left=Math.max(12,Math.min(r.left,L-c.offsetWidth-12))+'px'};
-function painel(k){aberta=k;avisoGeo='';pinta();$('pan').classList.toggle('lg2',k==='filtros'||k==='tipo');if(!$('pan').open)$('pan').showModal();for(const c of['ct0','cq','co','ci','cv','mf'])$(c).setAttribute('aria-expanded',CAMPO[k]===c);posiciona($('pan'),$(CAMPO[k]));($('pan').querySelector('[aria-pressed=true]')||$('pan').querySelector('button')).focus()}
-$('pan').addEventListener('close',()=>{for(const c of['ct0','cq','co','ci','cv','mf'])$(c).setAttribute('aria-expanded',false)});
+function painel(k){aberta=k;avisoGeo='';pinta();$('pan').classList.toggle('lg2',k==='ambiente'&&!!S.cat||k==='tipo');if(!$('pan').open)$('pan').showModal();for(const c of Object.values(CAMPO))$(c).setAttribute('aria-expanded',CAMPO[k]===c);posiciona($('pan'),$(CAMPO[k]));($('pan').querySelector('[aria-pressed=true]')||$('pan').querySelector('button')).focus()}
+$('pan').addEventListener('close',()=>{for(const c of Object.values(CAMPO))$(c).setAttribute('aria-expanded',false)});
 const volta=()=>{const r=$('ideias').hidden||EVT[S.tm]?$('evs'):$('ideias');if(r.getBoundingClientRect().top<60)r.scrollIntoView()};
-for(const k of['tipo','quando','onde','idade','valor','filtros'])$(CAMPO[k]).onclick=()=>painel(k);
+for(const k of Object.keys(CAMPO))$(CAMPO[k]).onclick=()=>painel(k);
 $('pan').onclick=e=>{const b=e.target.closest('button');if(!b){if(e.target===$('pan')){const r=$('pan').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('pan').close()}return}
   const d=b.dataset;
   if('cal'in d){$('pan').close();abreCal()}else if('perto'in d)perto();else if('fecha'in d){$('pan').close();volta()}
   else if(d.i){muda({i:d.i==='x'?[]:S.i.includes(+d.i)?S.i.filter(i=>i!==+d.i):[...S.i,+d.i].sort((a,b)=>a-b)});pinta()}
   else if(d.g){muda({g:S.g.includes(d.g)?S.g.filter(g=>g!==d.g):[...S.g,d.g]});pinta()}
   else if(d.ad){muda({ad:+d.ad});pinta()}
-  else if(d.p){muda(JSON.parse(d.p));if(aberta==='filtros')pinta();else{$('pan').close();volta()}}};
+  else if(d.p){muda(JSON.parse(d.p));if('g'in JSON.parse(d.p)&&aberta==='ambiente')pinta();else{$('pan').close();volta()}}};
 
 document.addEventListener('click',e=>{const a=e.target.closest('[data-sal],[data-m],[data-limpa],[data-mais],[data-cat]');if(!a)return;const d=a.dataset;
   if(d.m)muda(JSON.parse(d.m));else if('limpa'in d)muda(zero());
@@ -229,7 +230,8 @@ const vai=k=>{cur=(k+DEST.length)%DEST.length;$('slides').scrollTo({left:cur*$('
 $('ant').onclick=()=>vai(cur-1);$('seg').onclick=()=>vai(cur+1);marca();
 $('slides').addEventListener('scrollend',()=>{cur=Math.round($('slides').scrollLeft/$('slides').clientWidth);marca()});
 $('slides').addEventListener('keydown',e=>{if(e.target===$('slides')&&/Arrow(Left|Right)/.test(e.key)){e.preventDefault();vai(cur+(e.key==='ArrowRight'?1:-1))}});
-const grud=()=>$('bar').classList.toggle('fixo',$('bar').getBoundingClientRect().top<=9);addEventListener('scroll',grud,{passive:true});grud();
+/* No celular a faixa presa vira uma linha só, que anda para o lado. A margem guarda a altura que sobrou, para a página não pular */
+const grud=()=>{const b=$('bar'),f=b.getBoundingClientRect().top<=9;if(f===b.classList.contains('fixo'))return;const a=b.offsetHeight;if(f){b.classList.add('fixo');b.style.marginBottom=a-b.offsetHeight+'px'}else{b.classList.remove('fixo');b.style.marginBottom='';b.scrollLeft=0}};addEventListener('scroll',grud,{passive:true});addEventListener('resize',()=>{$('bar').classList.remove('fixo');$('bar').style.marginBottom='';grud()});grud();
 let foco='';
 function calendario(){const h=mais(0),fim=mais(365),d=dt(foco),a=d.getFullYear(),m=d.getMonth(),n=new Date(a,m+1,0).getDate();
   $('cm').textContent=d.toLocaleDateString('pt-BR',{month:'long'})+' '+a;$('ca').disabled=iso(new Date(a,m,1))<=h;$('cp').disabled=iso(new Date(a,m,n))>=fim;
