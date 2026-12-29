@@ -69,6 +69,20 @@ dialog{border:0;padding:0;border-radius:24px;max-width:620px;width:calc(100% - 2
 dialog img{width:100%;height:260px;object-fit:cover;display:block}.dt{padding:22px 24px 26px}.dt h2{font-size:30px}.dt dl{margin:18px 0 0}dt{font-weight:600}dd{margin:2px 0 12px;color:var(--soft);overflow-wrap:anywhere}
 #fecha{position:absolute;right:12px;top:12px;width:46px;height:46px}
 footer{background:var(--faixa);padding-block:34px;font-size:15px;color:var(--soft)}footer h3{color:var(--ink);font-size:19px;margin-bottom:8px}footer p{max-width:90ch;margin-bottom:10px}summary{cursor:pointer;font-weight:600;color:var(--ink);padding:10px 0}footer li{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+.ch{fill:#ffb400!important;stroke:#ffb400!important}.es{display:flex;gap:2px}.es .i{width:17px;height:17px;color:var(--soft)}
+.ops{padding-block:clamp(36px,5vw,60px);border-top:1px solid var(--line)}.ops h2{font-size:clamp(28px,2.9vw,40px);margin-bottom:22px}
+#oplista,.avd ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}#oplista{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.op{background:var(--faixa);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:10px}.op p{flex:1}.op small{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px}.op b{color:var(--ink)}
+.op button{border:0;background:none;padding:0;min-height:44px;flex:1 0 100%;text-align:left;text-decoration:underline;font-weight:600}
+.avd{border-top:1px solid var(--line);margin-top:10px;padding-top:20px}.avd h3{font-size:21px;margin-bottom:6px}.avd>p{color:var(--soft);margin-bottom:14px}.avd ul{margin-bottom:16px}
+#avx{position:absolute;right:12px;top:12px;width:46px;height:46px}#avf{display:grid;gap:16px}#avf h2{padding-right:52px}
+.ca{display:block;border:0;padding:0;margin:0;font-weight:600;font-size:15px}.ca legend{padding:0}.ca small{font-weight:400;font-size:14px;color:var(--soft)}
+.ca select,.ca textarea,.ca>input{display:block;width:100%;margin-top:6px;min-height:48px;padding:10px 14px;border:1px solid var(--soft);border-radius:14px;background:var(--bg);font-family:inherit;font-size:16px;font-weight:400;resize:vertical}.ca ::placeholder{color:var(--soft);opacity:1}
+.nt{display:flex;margin-left:-6px}.nt label{position:relative;padding:6px;cursor:pointer;border-radius:12px}.nt .i{width:36px;height:36px;display:block;color:var(--soft)}.nt input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.nt label:has(input:checked) .i,.nt label:has(~label input:checked) .i{fill:#ffb400;stroke:#ffb400}.nt label:has(:focus-visible){outline:3px solid #2f7bf0}
+.ck{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}.ck input{width:22px;height:22px;flex:none;margin:0}.mel{position:absolute;left:-9999px}
+#avf details{font-size:14px;color:var(--soft)}#avf summary{padding:4px 0 8px}#ave{color:#c02a1c;font-weight:600}.noite #ave{color:#ff9d90}#ave:empty{display:none}#avo{display:grid;gap:16px}#avo h2{padding-right:52px;outline:0}.ok:disabled{opacity:.6}
 @media(min-width:1181px) and (max-width:1330px){.logo{display:block}.logo .lg{height:44px}.logo small{border:0;padding:0;margin-top:4px}.gr button,.gr label{padding:0 11px}}
 @media(max-width:1180px){header{flex-wrap:wrap}.logo{flex:1 0 100%}.bar{grid-template-columns:repeat(2,minmax(0,1fr))}.cp{border:0}.ok{grid-column:1/-1}.sl{padding:150px clamp(20px,4.6vw,64px) 280px;height:auto;min-height:780px}.nav{bottom:236px}}
 @media(max-width:900px){.bl{grid-template-columns:minmax(0,1fr)}.tx{position:static}.tx p{margin:8px 0 0;max-width:60ch}.tx .lk{margin-top:12px}}
@@ -89,11 +103,11 @@ footer{background:var(--faixa);padding-block:34px;font-size:15px;color:var(--sof
 <div class="cp"><svg class="i" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 0 0 0v3a2 2 0 0 1 0 4v3h18v-3a2 2 0 0 1 0-4V8zM14 8v10"/></svg><div><label for="gasto">Gasto total</label><select id="gasto"></select></div></div>
 <div class="cp"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v2M3 13a9 9 0 0 1 18 0zM12 13v6a2 2 0 0 0 4 0"/></svg><div><label for="lugar">Lugar</label><select id="lugar"><option value="">Tanto faz</option><option value="coberto">Coberto</option><option value="ar">Ar livre</option></select></div></div>
 <button class="ok">Mostrar passeios</button></form></div>
-<div class="fx" id="resultados"><div class="w"><div><h1 id="conta" aria-live="polite"></h1><p id="resumo"></p></div><button class="lk" id="limpar" type="button">Limpar filtros</button><button class="lk" id="salvos" type="button"></button></div></div>
-<main class="w"><p id="aviso"></p><div id="blocos"></div></main>
+<div class="fx" id="resultados"><div class="w"><div><h1 id="conta" aria-live="polite"></h1><p id="resumo"></p></div><button class="lk" id="limpar" type="button">Limpar filtros</button><button class="lk" id="salvos" type="button"></button><button class="lk" id="avaliar" type="button" data-avaliar="" hidden>Avaliar um lugar</button></div></div>
+<main class="w"><p id="aviso"></p><div id="blocos"></div><section class="ops" id="opinioes" hidden><h2>O que as famílias acharam</h2><ul id="oplista"></ul></section></main>
 <footer><div class="w"><svg class="lg" viewBox="0 0 1419 537.5" role="img" aria-label="Passeio Divertido"><use href="#marca"/></svg><h3>Sobre este website</h3><p>Os <span id="total"></span> passeios são reais e foram pesquisados em 27 e 28 de dezembro de 2026. Preços e horários vêm da fonte indicada em cada um e podem mudar, então confirme antes de sair. Quando a fonte não informa a idade, a faixa é uma sugestão nossa.</p><p id="notafoto"></p><details><summary>Créditos das fotos</summary><ul id="cred"></ul></details></div></footer>
 <dialog id="dlg" aria-labelledby="dn"><button class="ro" id="fecha" type="button" aria-label="Fechar"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="det"></div></dialog>
-<script src="passeios.js"></script><script src="fotos.js"></script>
+<script src="passeios.js"></script><script src="fotos.js"></script><script src="config.js"></script><script src="avaliacoes.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -130,7 +144,7 @@ const quando=q=>q===mais(0)?'hoje':q===mais(1)?'amanhã':DIA[dt(q).getDay()]+', 
 const idade=p=>(p.id[0]===0?'Até '+p.id[1]:p.id[0]+' a '+p.id[1])+' anos';
 const selo=p=>{const v=custo(p,S);return v===0?(p.extra?'Entrada grátis':'Grátis'):rs(v)+' a família'};
 const heart=p=>`<button class="ro sv" type="button" data-sal="${esc(p.n)}" aria-pressed="${sal.includes(p.n)}" aria-label="Salvar ${esc(p.n)}">${CORA}</button>`;
-const cartao=p=>`<article class="cd"><img src="${foto(p)}" alt="" loading="lazy"><button class="ab" type="button" data-ver="${esc(p.n)}"><h3>${esc(p.n)}</h3><span>${PINO}${esc(p.b)}</span><span>${RIR}${idade(p)}</span>${!S.q&&p.g&&cheio(p,S)?`<span>${TIQ}Grátis ${p.g.map(x=>DIAS[x]).join(' e ')}</span>`:''}</button><span class="tg">${selo(p)}</span><span class="ro" aria-hidden="true">${SETA}</span>${heart(p)}</article>`;
+const cartao=p=>`<article class="cd"><img src="${foto(p)}" alt="" loading="lazy"><button class="ab" type="button" data-ver="${esc(p.n)}"><h3>${esc(p.n)}</h3><span>${PINO}${esc(p.b)}</span><span>${RIR}${idade(p)}</span>${AV.selo(p.n)}${!S.q&&p.g&&cheio(p,S)?`<span>${TIQ}Grátis ${p.g.map(x=>DIAS[x]).join(' e ')}</span>`:''}</button><span class="tg">${selo(p)}</span><span class="ro" aria-hidden="true">${SETA}</span>${heart(p)}</article>`;
 
 const contato=p=>{const num=t=>t.replace(/\D/g,''),l=[];
   if(p.ig)l.push(`Instagram: <a href="https://www.instagram.com/${esc(p.ig)}/">@${esc(p.ig)}</a>`);
@@ -140,7 +154,7 @@ const contato=p=>{const num=t=>t.replace(/\D/g,''),l=[];
   if(p.em)l.push(`E-mail: <a href="mailto:${esc(p.em)}">${esc(p.em)}</a>`);
   return l.length?`<dt>Redes e contato</dt><dd>${l.join('<br>')}</dd>`:''};
 function abre(n){const p=PASSEIOS.find(x=>x.n===n),g=(p.g||[]).map(x=>DIAS[x]).join(' e ');
-  $('det').innerHTML=`<img src="${foto(p)}" alt=""><div class="dt"><h2 id="dn">${esc(p.n)}</h2><p style="margin-top:10px">${esc(p.x)}</p><dl><dt>Horário</dt><dd>${esc(p.h)}${p.conf?'. Confirme antes de ir.':''}</dd><dt>Endereço</dt><dd>${esc(p.e)}. <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.n+(p.z==='arredores'?', '+p.e+', SP':' São Paulo'))}">Ver no Google Maps</a></dd><dt>Entradas</dt><dd>${p.gp?`${rs(p.gp)} no total.`:p.a===0&&!p.c?'Gratuitas.':`${rs(cheio(p,S))} no total. Adulto: ${rs(p.a)}. ${S.i.map(i=>`Criança, ${anos(i)}: ${rs(crianca(p,i))}`).join('. ')}.`}${g?` Grátis ${g}.`:''} ${esc(p.k||'')}</dd><dt>Idade</dt><dd>${idade(p)}</dd>${contato(p)}<dt>Fonte</dt><dd><a href="${esc(p.l)}">${esc(p.f)}</a>, ${p.u==='sem data'?'página sem data':'atualizada em '+p.u}</dd></dl></div>`;$('dlg').showModal();$('dlg').scrollTop=0}
+  $('det').innerHTML=`<img src="${foto(p)}" alt=""><div class="dt"><h2 id="dn">${esc(p.n)}</h2><p style="margin-top:10px">${esc(p.x)}</p><dl><dt>Horário</dt><dd>${esc(p.h)}${p.conf?'. Confirme antes de ir.':''}</dd><dt>Endereço</dt><dd>${esc(p.e)}. <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.n+(p.z==='arredores'?', '+p.e+', SP':' São Paulo'))}">Ver no Google Maps</a></dd><dt>Entradas</dt><dd>${p.gp?`${rs(p.gp)} no total.`:p.a===0&&!p.c?'Gratuitas.':`${rs(cheio(p,S))} no total. Adulto: ${rs(p.a)}. ${S.i.map(i=>`Criança, ${anos(i)}: ${rs(crianca(p,i))}`).join('. ')}.`}${g?` Grátis ${g}.`:''} ${esc(p.k||'')}</dd><dt>Idade</dt><dd>${idade(p)}</dd>${contato(p)}<dt>Fonte</dt><dd><a href="${esc(p.l)}">${esc(p.f)}</a>, ${p.u==='sem data'?'página sem data':'atualizada em '+p.u}</dd></dl>${AV.detalhe(p.n)}</div>`;$('dlg').showModal();$('dlg').scrollTop=0}
 
 function pop(){$('pop').innerHTML=`<div class="li"><span>Adultos</span><button type="button" data-ad="-1" aria-label="Menos adultos">−</button><b>${S.ad}</b><button type="button" data-ad="1" aria-label="Mais adultos">+</button></div>`+S.i.map((i,k)=>`<div class="li"><span>${S.i.length>1?`Criança ${k+1}`:'Criança'}</span><button type="button" data-k="${k}" data-v="-1" aria-label="Diminuir idade">−</button><b>${anos(i)}</b><button type="button" data-k="${k}" data-v="1" aria-label="Aumentar idade">+</button></div>`).join('')+`<div class="li">${S.i.length<4?'<button type="button" class="lk" style="width:auto;border-radius:99px;font-size:15px" data-nova>Mais uma</button>':''}${S.i.length>1?'<button type="button" class="lk" style="width:auto;border-radius:99px;font-size:15px" data-tira>Tirar última</button>':''}</div>`}
 
@@ -214,7 +228,7 @@ $('fecha').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dl
 $('total').textContent=PASSEIOS.length;$('notafoto').textContent=NOTA_FOTOS;
 $('cred').innerHTML=[...new Map(Object.values(FOTOS).map(f=>[f.url,f])).values()].map(f=>`<li><a href="${esc(f.url)}">${esc(f.titulo)}</a>, ${esc(f.autor)}, ${esc(f.lic)}</li>`).join('');
 function rota(){const m=location.hash.match(/^#(todas|norte|sul|leste|oeste|centro|arredores)-(\d+)-(\d+|livre)$/);if(!m)return false;S={...PADRAO,z:m[1],i:[Math.min(14,+m[2])],r:m[3]==='livre'?null:+m[3]};soSal=false;desenha();$('resultados').scrollIntoView();return true}
-addEventListener('hashchange',rota);
+addEventListener('hashchange',rota);document.addEventListener('avaliacoes',desenha);
 function comeca(v){sal=pega('cp-salvos')||[];const f=v?.S||pega('pd-filtros');if(f&&Array.isArray(f.i)&&f.i.length)S={...PADRAO,...f};if(S.q&&S.q<mais(0))S.q='';if(v?.frase)$('frase').value=v.frase;if(v||!rota())desenha()}
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,frase:$('frase').value}));hot?.ready?hot.ready(comeca):comeca(hot?.data);
 }
