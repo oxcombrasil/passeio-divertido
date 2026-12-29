@@ -1,8 +1,8 @@
 /* Página de cada passeio (passeios/<slug>/). O HTML sai de scripts/pagina.mjs. */
 :root{color-scheme:light;--bg:#fff;--ink:#141d2e;--soft:#565e6c;--faixa:#f4f3ee;--line:#d9d9d3;--bt:#1d2f22;--azul:#003acc;--lar:#fa642d}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Onest,system-ui,sans-serif;overflow-x:clip;overflow-wrap:break-word}
-h1,h2,h3{font-weight:700;line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}p{margin:0}a{color:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip;overflow-wrap:break-word}
+h1,h2,h3{font-weight:700;line-height:1.1;letter-spacing:-.035em;margin:0;text-wrap:balance}p{margin:0}a{color:inherit}
 button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid #2f7bf0;outline-offset:2px}
 svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .w{max-width:1280px;margin:auto;padding-inline:clamp(16px,3.4vw,46px)}
@@ -29,7 +29,7 @@ section{padding-block:clamp(30px,4vw,46px);border-bottom:1px solid var(--line)}s
 .sem{list-style:none;padding:0;margin:16px 0 6px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;font-size:14px;font-weight:600}.sem li{border-radius:10px;padding:9px 0;background:var(--faixa)}.sem .f{color:var(--soft);font-weight:400;text-decoration:line-through;background:none}.sem .g{background:#2fd6cb}
 .leg{font-size:14px;color:var(--soft)}.calc{border-top:1px solid var(--line);margin-top:16px;padding-top:8px}
 .li{display:flex;align-items:center;gap:8px;min-height:58px}.li>span{flex:1;font-weight:500;line-height:1.3}.li small{display:block;font-size:14px;font-weight:400;color:var(--soft)}.li button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;font-size:20px;line-height:1}.li button:disabled{opacity:.35;cursor:default}.li output{min-width:22px;text-align:center;font-weight:600}
-.tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);margin-top:8px;padding-top:14px;font-weight:600}.tot output{font-size:30px;letter-spacing:-.02em;font-weight:700}
+.tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);margin-top:8px;padding-top:14px;font-weight:600}.tot output{font-size:30px;letter-spacing:-.035em;font-weight:700}
 .lado .bt{width:100%;margin-top:12px}.lado .leg{margin-top:12px}
 .bts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.end{font-size:20px;font-weight:600;line-height:1.4;margin-bottom:20px}
 details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600;padding:15px 0}details p{color:var(--soft);padding-bottom:16px;max-width:68ch}
@@ -48,7 +48,7 @@ dialog{border:0;padding:0;max-width:none;max-height:none;width:100vw;height:100d
 /* Galeria com menos de cinco fotos */
 #fotos.f1{grid-template:minmax(0,1fr)/1fr}#fotos.f2{grid-template:minmax(0,1fr)/1fr 1fr}#fotos.f2 button:first-child,#fotos.f1 button:first-child{grid-row:auto}#fotos.f3{grid-template:repeat(2,minmax(0,1fr))/2fr 1fr}#fotos.f4{grid-template:repeat(3,minmax(0,1fr))/2fr 1fr}#fotos.f4 button:first-child{grid-row:1/4}
 .ilu{position:absolute;left:16px;bottom:16px;background:#0c1018c9;color:#fff;border-radius:99px;padding:5px 13px;font-size:14px;font-weight:600;pointer-events:none}
-.fim{background:#fff0e9;border-radius:14px;padding:14px 18px;margin-top:22px;font-weight:600}.gratis{font-size:30px;font-weight:700;letter-spacing:-.02em;margin-top:14px}.obs{margin-top:10px;font-size:15px}
+.fim{background:#fff0e9;border-radius:14px;padding:14px 18px;margin-top:22px;font-weight:600}.gratis{font-size:30px;font-weight:700;letter-spacing:-.035em;margin-top:14px}.obs{margin-top:10px;font-size:15px}
 [hidden]{display:none!important}.dic a,details a{color:var(--ink)}
 /* Avaliações: as mesmas peças da página inicial */
 .ro{width:46px;height:46px;border-radius:50%;border:1px solid #ffffff80;background:#1019247a;color:#fff;display:grid;place-items:center;padding:0}
