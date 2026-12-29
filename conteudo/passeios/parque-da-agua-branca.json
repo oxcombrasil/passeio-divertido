@@ -40,5 +40,56 @@
   "fonte_nome": "Parque da Água Branca",
   "fonte_link": "https://parqueaguabranca.com.br",
   "fonte_data": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Parque da Água Branca abriu em 1929 e ainda tem cara de fazenda no meio da cidade. São 137 mil metros quadrados, com construções antigas protegidas pelo patrimônio histórico.\nA graça para as crianças são os bichos. Tem viveiro de aves, tanque de carpas e um aquário, com o playground logo ao lado. O tamanho ajuda: dá para ver tudo sem cansar os pequenos.\nO parque também tem espaço de leitura e recebe feiras e atividades culturais ao longo do ano.",
+  "atracoes": [
+    {
+      "titulo": "Tanque das Carpas",
+      "texto": "Peixes grandes e coloridos, bem perto da borda.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Viveiro de aves",
+      "texto": "Uma parada para ver e ouvir os pássaros.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Playground e aquário",
+      "texto": "Ficam um ao lado do outro.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Espaço de Leitura",
+      "texto": "Livros para ler em família no meio do parque.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Caminho Paulinho Nogueira",
+      "texto": "Um passeio curto entre as árvores.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Cachorro não entra",
+      "texto": "A regra protege os animais que vivem no parque.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Piquenique pode",
+      "texto": "Há uma área própria perto da entrada principal.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Com bebê",
+      "texto": "O fraldário fica no sanitário infantil, e o parque é acessível para carrinho.",
+      "icone": "crianca"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Os ônibus 177Y-10, 877T-10, 938C-10, 978J-10 e 8000-1 passam perto. O 177Y-10 vai até o metrô Barra Funda.",
+    "carro": "As entradas são na Av. Francisco Matarazzo, 455, e na Rua Dona Ana Pimentel.",
+    "estacionamento": "Em dia de semana, R$ 12 por até 2 horas e R$ 40 por 12 horas."
+  },
+  "fonte_consultada": "dez/2026"
 }

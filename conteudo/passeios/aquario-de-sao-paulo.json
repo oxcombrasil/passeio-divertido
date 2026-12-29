@@ -55,5 +55,65 @@
   "fonte_nome": "Aquário de São Paulo",
   "fonte_link": "https://lojadoaquariodesp.com.br/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": true
+  "fonte_incompleta": true,
+  "sobre": "O Aquário de São Paulo abriu em 2006 com 25 tanques e cresceu até reunir cerca de 3.500 animais de 250 espécies. Não são só peixes: tem mamíferos, aves, répteis e anfíbios de vários lugares do mundo.\nO percurso é todo coberto e funciona como uma viagem. A família passa por um submarino, por um igarapé da Amazônia, pela lagoa dos jacarés do Pantanal, pela Austrália, pela Indonésia e pela Patagônia, cada parte com o seu cenário.\nNão existe tempo máximo de visita, então dá para ir no ritmo da criança e voltar ao tanque de que ela mais gostou. É uma boa escolha para dia de chuva.",
+  "atracoes": [
+    {
+      "titulo": "Tanque dos Tubarões",
+      "texto": "Um milhão de litros de água salgada, com tubarões passando bem perto.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Urso-polar",
+      "texto": "Está incluído no ingresso comum e costuma ser o momento mais esperado.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Pinguins da Patagônia",
+      "texto": "Um setor inteiro inspirado no sul da Argentina.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Amazônia e Pantanal",
+      "texto": "O igarapé e a Lagoa dos Jacarés mostram os bichos das águas brasileiras.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Submarino e Caravela dos Piratas",
+      "texto": "Cenários para entrar, explorar e tirar foto no caminho.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Austrália e Indonésia",
+      "texto": "Setores que mostram também animais que vivem em terra.",
+      "icone": "planeta"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "O que é pago à parte",
+      "texto": "As sereias e o Jurassic Aquarium não entram no ingresso. As sereias aparecem só em alguns dias, então confirme antes de prometer.",
+      "icone": "ingresso",
+      "link": "https://lojadoaquariodesp.com.br/"
+    },
+    {
+      "titulo": "Leve documento da criança",
+      "texto": "O ingresso infantil vale de 2 a 12 anos, com RG ou certidão. O ingresso de segunda-feira só serve para segunda-feira.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Bebês e cadeira de rodas",
+      "texto": "Tem fraldário, e o trajeto é acessível para cadeira de rodas.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Para comer",
+      "texto": "São duas lanchonetes e um restaurante por quilo no local.",
+      "icone": "comida"
+    }
+  ],
+  "como_chegar": {
+    "carro": "A entrada é pela Rua Huet Bacelar, 407, no Ipiranga.",
+    "estacionamento": "O estacionamento oficial custa R$ 60 e vale enquanto durar a visita. Só é vendido no local."
+  }
 }

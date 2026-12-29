@@ -59,5 +59,61 @@
   "fonte_nome": "Museu do Futebol",
   "fonte_link": "https://museudofutebol.org.br/horarios-e-ingressos/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O museu fica embaixo das arquibancadas do estádio do Pacaembu e conta a história do Brasil pelo futebol. A exposição principal foi toda renovada em 2024.\nNão precisa ser torcedor para gostar. A visita tem lances históricos, sons de torcida, fotos e áreas para jogar, e a criança descobre como o futebol se mistura com a vida do país.\nAlém da exposição principal, sempre há mostras temporárias. A programação de fim de ano tem fotos premiadas nos concursos do museu e a história da camisa amarela da Seleção.",
+  "atracoes": [
+    {
+      "titulo": "Chute a gol",
+      "texto": "A parte que as crianças mais lembram depois.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Lances e narrações históricas",
+      "texto": "Gols e craques de várias épocas em telas e áudios.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "A história da camisa amarela",
+      "texto": "A mostra Amarelinha conta de onde veio a camisa canarinho.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "O estádio por dentro",
+      "texto": "O museu ocupa o próprio Pacaembu, um dos mais famosos do país.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Maquetes para tocar",
+      "texto": "Ajudam quem não enxerga e fazem sucesso com as crianças pequenas.",
+      "icone": "ciencia"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Terça é grátis",
+      "texto": "Crianças de até 7 anos não pagam em nenhum dia.",
+      "icone": "ingresso",
+      "link": "https://museudofutebol.org.br/horarios-e-ingressos/"
+    },
+    {
+      "titulo": "Uma terça à noite por mês",
+      "texto": "Na primeira terça-feira do mês, abre até as 21h, com entrada até as 20h.",
+      "icone": "lua"
+    },
+    {
+      "titulo": "Dias em que fecha",
+      "texto": "Segundas-feiras, 24, 25 e 31 de dezembro e 1º de janeiro.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Bebês e acessibilidade",
+      "texto": "Fraldário nos banheiros unissex, elevador, escada rolante e audioguia.",
+      "icone": "crianca"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Da estação Paulista, da Linha 4-Amarela, são 900 metros de descida, uns 12 minutos a pé. Da Clínicas, da Linha 2-Verde, 1 km. Os ônibus 208M-10, 408A-10 e 6232-10 param na praça.",
+    "carro": "O museu fica na Praça Charles Miller, em frente ao estádio.",
+    "estacionamento": "A praça tem centenas de vagas de Zona Azul. O cartão de R$ 6,95 vale por três horas."
+  }
 }

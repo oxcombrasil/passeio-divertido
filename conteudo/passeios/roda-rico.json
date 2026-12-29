@@ -52,5 +52,56 @@
   "fonte_nome": "Roda Rico",
   "fonte_link": "https://www.rodarico.com.br",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": true
+  "fonte_incompleta": true,
+  "sobre": "A Roda Rico tem 91 metros de altura e 42 cabines fechadas, com até oito pessoas em cada uma. Fica no Parque Cândido Portinari, colado ao Villa-Lobos.\nLá de cima dá para ver os parques, o Rio Pinheiros e os prédios da cidade. À noite, 27 mil luzes de LED acendem a estrutura, e ver a roda por fora também vale.\nCombine com uma tarde nos parques: a criança brinca primeiro e o giro fica para o fim da tarde, com o pôr do sol.",
+  "atracoes": [
+    {
+      "titulo": "Cabine só da família",
+      "texto": "Cabem até oito pessoas, em um espaço fechado e protegido do vento.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "A cidade vista do alto",
+      "texto": "Peça para a criança achar o parque, o rio e os trens.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Pôr do sol e luzes",
+      "texto": "O fim da tarde é o horário mais bonito para subir.",
+      "icone": "lua"
+    },
+    {
+      "titulo": "Playground ao lado",
+      "texto": "O Cândido Portinari tem parquinho e entrada gratuita.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Compre antes",
+      "texto": "Pela internet, com antecedência, sai mais barato.",
+      "icone": "ingresso",
+      "link": "https://www.rodarico.com.br"
+    },
+    {
+      "titulo": "Se chover",
+      "texto": "O ingresso pode ser usado em outro dia, em até 90 dias, conforme data e horário.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Lanche e pet podem ir",
+      "texto": "Comida e bebida são permitidas na cabine, e o cachorro também entra.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "31 de dezembro",
+      "texto": "Não abre.",
+      "icone": "calendario"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Desça na estação Villa-Lobos-Jaguaré, da Linha 9-Esmeralda. São cerca de 5 minutos a pé.",
+    "carro": "O endereço é Av. Queiroz Filho, 1365, no Parque Cândido Portinari.",
+    "estacionamento": "Use o final do Bolsão 2. Ele é pago."
+  }
 }

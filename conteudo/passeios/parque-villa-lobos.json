@@ -39,5 +39,66 @@
   "fonte_nome": "Parque Villa-Lobos",
   "fonte_link": "https://parquevillalobos.com.br/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Villa-Lobos tem 732 mil metros quadrados e mais de 28 mil árvores. O terreno é quase todo plano, o que faz dele um dos melhores parques da cidade para aprender a andar de bicicleta.\nSão 3,5 km de ciclovia e 2,4 km de pista para caminhar, além de quadras, campos e muito gramado. A biblioteca tem programação infantil, com um playground bem ao lado.\nO Parque Cândido Portinari é vizinho e também tem parquinho. É lá que fica a roda-gigante.",
+  "atracoes": [
+    {
+      "titulo": "Ciclovia de 3,5 km",
+      "texto": "Dá para levar a bicicleta ou alugar uma. Tem também quadriciclo para a família.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Playground ao lado da biblioteca",
+      "texto": "Brincadeira e livro no mesmo lugar.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Biblioteca Villa-Lobos",
+      "texto": "Contação de histórias e oficinas, de graça.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Orla",
+      "texto": "Quadras de areia, quiosques e restaurantes, das 8h às 22h.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Orquidário Ruth Cardoso",
+      "texto": "Uma cúpula cheia de orquídeas, aberta de quarta a domingo.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Quadras e campos",
+      "texto": "Futebol, basquete, tênis e vôlei.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Piquenique liberado",
+      "texto": "Leve o lanche e escolha uma área verde.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Leve boné e água",
+      "texto": "Há trechos com pouca sombra, principalmente na ciclovia.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Sem guarda-volumes",
+      "texto": "Nenhum dos dois parques tem armário.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Árvore de Natal com patinação",
+      "texto": "Vai até 6 de janeiro de 2027, de graça, perto dos portões 1 e 2.",
+      "icone": "calendario",
+      "link": "https://parquevillalobos.com.br/eventos/"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Desça na estação Villa-Lobos-Jaguaré, da Linha 9-Esmeralda, e siga pela passarela. Chegam também os ônibus 957T-10, 138 e 378.",
+    "carro": "A entrada principal é na Av. Professor Fonseca Rodrigues, 2001.",
+    "estacionamento": "É pago. Os bolsões ficam na Av. Queiroz Filho, 1315 e 1365, e na Av. Professor Fonseca Rodrigues, 1025 e 2281."
+  }
 }

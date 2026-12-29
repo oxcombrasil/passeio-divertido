@@ -30,6 +30,8 @@ const D = {
 };
 export const ic = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${D[n] || D.estrela}</svg>`;
 export const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+// Texto de apresentação: cada linha escrita no painel vira um parágrafo
+export const sobre = (t, titulo) => t && t.trim() ? `<section class="sob"><h2>${titulo}</h2>${t.trim().split(/\n+/).map(x => `<p>${esc(x)}</p>`).join('')}</section>\n` : '';
 export const linhas = s => esc(s).replace(/\n+/g, '<br>');
 export const fora = 'target="_blank" rel="noopener"';
 export const num = t => t.replace(/\D/g, '');
@@ -125,7 +127,7 @@ export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(p.n)} com crianças"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=3">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=4">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body data-passeio="${esc(p.im)}">
 <header class="w topo"><a href="${R}"><img src="${R}img/logo.svg" alt="Passeio Divertido, página inicial"></a>
@@ -139,7 +141,7 @@ export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
 <p class="sub">${esc(p.x)}</p>
 <ul class="fat">${p.ev ? `<li>${ic('calendario')}${periodo(p)}</li>` : ''}<li>${ic('crianca')}${idade(p)}</li>${c.ultima_entrada ? `<li>${ic('relogio')}${esc(c.ultima_entrada)}</li>` : ''}<li>${ic(LUGAR[p.t][0])}${LUGAR[p.t][1]}</li>${p.sn ? `<li>${ic('lua')}Só à noite</li>` : p.nt ? `<li>${ic('lua')}Abre também à noite</li>` : ''}<li>${ic('pin')}${esc(p.ev ? `${p.lo}, ${p.b}` : p.b)}</li></ul>
 <nav class="lks" aria-label="Endereço, redes e contato">${links.map(([h, i, t]) => `<a class="${i}" href="${h}"${/^http/.test(h) ? ' ' + fora : ''}><span>${ic(i)}</span>${esc(t)}</a>`).join('\n')}</nav></div>
-<div class="c2">${atracoes.length ? `<section><h2>O que as crianças vão encontrar</h2><div class="alas">${atracoes.map(a => `<div>${ic(a.icone || 'estrela')}<h3>${esc(a.titulo)}</h3><p>${linhas(a.texto)}</p></div>`).join('')}</div></section>` : ''}
+<div class="c2">${sobre(c.sobre, p.ev ? 'Sobre o evento' : 'Sobre o passeio')}${atracoes.length ? `<section><h2>O que as crianças vão encontrar</h2><div class="alas">${atracoes.map(a => `<div>${ic(a.icone || 'estrela')}<h3>${esc(a.titulo)}</h3><p>${linhas(a.texto)}</p></div>`).join('')}</div></section>` : ''}
 ${dicas.length ? `<section><h2>Bom saber antes de ir</h2><ul class="dic">${lista(dicas, 'estrela')}</ul></section>` : ''}
 <section id="chegar"><h2>Como chegar</h2><p class="end">${p.ev && !semAcento(p.e).includes(semAcento(p.lo)) ? esc(p.lo) + '<br>' : ''}${esc(p.e)}${semAcento(p.e).includes(semAcento(p.b)) ? '' : '<br>' + esc(p.b)}${p.z === 'arredores' ? '' : ', São Paulo'}</p>${trans.length ? `<ul class="dic">${lista(trans, 'pin')}</ul>` : ''}
 <div class="bts"><a class="bt p" href="${rota}" ${fora}>${ic('pin')}Traçar rota no Google Maps</a><a class="bt" href="${waze}" ${fora}>${ic('rota')}Abrir no Waze</a></div></section>

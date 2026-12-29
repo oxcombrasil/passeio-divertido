@@ -40,5 +40,60 @@
   "fonte_nome": "Urbia Parques",
   "fonte_link": "https://www.urbiaparques.com.br/parques/ibirapuera",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Ibirapuera abriu em 21 de agosto de 1954, como presente pelos 400 anos de São Paulo. Os prédios são de Oscar Niemeyer e equipe, e o parque tem mais de 1,2 milhão de metros quadrados. O nome vem do tupi e quer dizer pau podre, porque ali era um terreno alagado, com uma aldeia indígena.\nPara a família, ele funciona como vários passeios em um só. Dá para alugar bicicleta, fazer piquenique perto do lago, ver uma sessão do Planetário e ainda entrar em um museu, tudo no mesmo dia.\nComo é muito grande, escolha antes o que fazer e entre pelo portão mais perto. O Planetário, por exemplo, fica no portão 10.",
+  "atracoes": [
+    {
+      "titulo": "Bicicleta de todo tamanho",
+      "texto": "Tem bike infantil aro 12, 16 e 20, modelo com rodinhas, triciclo, cadeirinha para bebê e a bike família. A primeira hora custa de R$ 15 a R$ 50.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Planetário",
+      "texto": "Sessões sobre estrelas e planetas em uma cúpula. O Show da Luna é a feita para crianças. O ingresso é à parte.",
+      "icone": "planeta"
+    },
+    {
+      "titulo": "Museus dentro do parque",
+      "texto": "MAM, Museu Afro Brasil e Oca ficam a uma caminhada um do outro.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Lago e gramados",
+      "texto": "Decks à beira da água, a Ponte de Ferro e espaço de sobra para correr e estender a toalha.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Bosque da Leitura",
+      "texto": "Um cantinho para pegar um livro e ler embaixo das árvores.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Cachorródromo",
+      "texto": "Área cercada para quem leva o cachorro junto.",
+      "icone": "bicho"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Onde alugar a bicicleta",
+      "texto": "Nos portões 4, 6 e 10 ou pelo aplicativo IbiraBike, todos os dias das 8h às 18h. Cada meia hora a mais custa metade do valor da primeira hora.",
+      "icone": "relogio",
+      "link": "https://www.urbiaparques.com.br/parques/bike/ibirapuera"
+    },
+    {
+      "titulo": "Fome no meio do passeio",
+      "texto": "O parque tem quiosques, carrinhos de comida e restaurantes.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Guarda-volumes e chuveiros",
+      "texto": "Úteis para quem vai passar o dia ou fazer esporte.",
+      "icone": "casa"
+    }
+  ],
+  "como_chegar": {
+    "carro": "Os estacionamentos ficam no portão 3, na Av. Pedro Álvares Cabral, e no portão 7, na Av. República do Líbano.",
+    "estacionamento": "No portão 3, de segunda a quinta, custa R$ 25 por até 3 horas. De sexta a domingo e em feriado, R$ 30 até as 19h30. No portão 7, R$ 33 por até 3 horas e R$ 50 de sexta a domingo."
+  }
 }

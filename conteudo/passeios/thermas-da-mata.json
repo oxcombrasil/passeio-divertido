@@ -42,5 +42,65 @@
   "fonte_nome": "Thermas da Mata",
   "fonte_link": "https://thermasdamata.com.br",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": true
+  "fonte_incompleta": true,
+  "sobre": "O Thermas da Mata é um parque aquático em Cotia, no meio da mata e a cerca de meia hora da capital. O diferencial é a água aquecida, com piscinas de até 36 graus, então dá para ir também em dia mais fresco.\nAs áreas são separadas por idade. Bebês e crianças pequenas têm playground dentro da água, escorregadores baixos e a praia artificial. Adolescentes vão direto para os toboáguas mais altos.\nTem uma parte coberta, o Aqualume, com brinquedos, toboáguas e restaurante. Ela salva o dia se o tempo virar.",
+  "atracoes": [
+    {
+      "titulo": "Jardim da Thaluna",
+      "texto": "Playground de dois andares na água, com escorregadores e um balde gigante.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Vila da Mata",
+      "texto": "Área infantil com 4 toboáguas e 5 escorregadores.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Beach Kids",
+      "texto": "Uma parte para bebês, outra para crianças e o AcquaBOOM, com mais de 8 metros de altura.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Praia da Mata",
+      "texto": "Praia artificial com areia.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Aqualume",
+      "texto": "Área coberta com água aquecida, rio lento e toboáguas.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Brabus e Cyclone",
+      "texto": "Para os maiores: torre de 20 metros e descida de mais de 40 km/h.",
+      "icone": "raio"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Comida de fora não entra",
+      "texto": "Nem cooler ou bolsa térmica. Os quiosques aceitam cartão e Pix, mas não vale-refeição.",
+      "icone": "comida",
+      "link": "https://thermasdamata.com.br/duvidas/"
+    },
+    {
+      "titulo": "Não precisa de exame médico",
+      "texto": "Use roupa de banho de tecido sintético, sem peças de metal ou plástico.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Se chover, não há reembolso",
+      "texto": "Olhe a previsão antes de comprar para uma data fechada.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Guarda-volumes",
+      "texto": "É alugado nos quiosques do parque.",
+      "icone": "casa"
+    }
+  ],
+  "como_chegar": {
+    "carro": "Saia no km 36 da Rodovia Raposo Tavares e siga até a Estrada Morro Grande, 3000.",
+    "estacionamento": "É pago. Pode ser comprado junto com o ingresso ou na portaria."
+  }
 }

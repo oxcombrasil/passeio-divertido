@@ -63,5 +63,61 @@
   "fonte_nome": "MASP",
   "fonte_link": "https://www.masp.org.br/visite",
   "fonte_data": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O MASP é aquele prédio vermelho suspenso na Avenida Paulista. O vão livre embaixo dele é ponto de encontro da cidade e já rende assunto com a criança antes mesmo de entrar.\nLá dentro, os quadros ficam em cavaletes de vidro, soltos no meio da sala. Dá para andar entre as obras e espiar a parte de trás, o que muda completamente a visita para os pequenos.\nEm frente ao museu fica o Parque Trianon, um pedaço de mata em plena Paulista, ótimo para gastar energia depois.",
+  "atracoes": [
+    {
+      "titulo": "Quadros que parecem flutuar",
+      "texto": "Os cavaletes de vidro deixam ver as obras de frente e de costas.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Caça aos detalhes",
+      "texto": "Combine com a criança de achar animais, chapéus ou cores nas pinturas. É um jeito simples de prender a atenção.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Vão livre",
+      "texto": "O espaço aberto embaixo do museu, com vista da cidade.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Parque Trianon",
+      "texto": "Árvores grandes e sombra do outro lado da rua, de graça.",
+      "icone": "bicho"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Reserve pela internet",
+      "texto": "É obrigatório em todos os dias, até nos gratuitos. Crianças de até 10 anos não pagam, e a cortesia sai na bilheteria com documento.",
+      "icone": "ingresso",
+      "link": "https://www.masp.org.br/visite"
+    },
+    {
+      "titulo": "Quando é grátis",
+      "texto": "Terça o dia inteiro e sexta das 18h às 21h.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Não dá para trocar a data",
+      "texto": "Para mudar o dia, é preciso cancelar e comprar de novo.",
+      "icone": "relogio"
+    },
+    {
+      "titulo": "Para comer",
+      "texto": "O restaurante A Baianeira serve almoço de terça a domingo, e o café abre nos mesmos dias do museu.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Visitas adaptadas",
+      "texto": "Em Libras, com audiodescrição ou para pessoas autistas, são gratuitas e precisam de agendamento pelo e-mail acessibilidade@masp.org.br.",
+      "icone": "crianca"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Desça na estação Trianon-Masp, da Linha 2-Verde, quase em frente.",
+    "estacionamento": "O conveniado fica na Alameda Casa Branca, 41: R$ 25 por até 12 horas, com o carimbo do MASP."
+  },
+  "fonte_consultada": "dez/2026"
 }

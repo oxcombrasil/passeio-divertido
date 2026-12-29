@@ -273,6 +273,7 @@ collections:
       - name: pagina
         label: Página do passeio
         fields:
+          - { name: sobre, label: Sobre o lugar, widget: text, required: false, hint: 'Dois ou três parágrafos curtos, um por linha. O que o lugar é, a história e o que se faz lá, com informação do site oficial.' }
           - name: atracoes
             label: O que as crianças vão encontrar
             label_singular: atração
@@ -589,6 +590,7 @@ collections:
         label: Links
         fields:
           - { name: observacao, label: Observação, widget: text, required: false, hint: 'Ex.: O espaço kids não abre às segundas.' }
+          - { name: sobre, label: Sobre o lugar, widget: text, required: false, hint: 'Dois ou três parágrafos curtos, um por linha. O que o lugar é, a história e o que se faz lá, com informação do site oficial.' }
           - name: atracoes
             label: O que as crianças vão encontrar
             label_singular: atração
@@ -596,6 +598,13 @@ collections:
             required: false
             summary: '{{titulo}}'
             hint: 'Aparece na página do lugar. Sem nada aqui, essa parte não é mostrada.'
+            fields: [{ include: dicas }]
+          - name: dicas
+            label: Bom saber antes de ir
+            label_singular: dica
+            widget: list
+            required: false
+            summary: '{{titulo}}'
             fields: [{ include: dicas }]
           - { name: reserva_link, label: Link para reservar mesa, widget: string, required: false, pattern: ['^https?://', 'Comece com https://'] }
           - { name: site, label: Site oficial, widget: string, required: false }

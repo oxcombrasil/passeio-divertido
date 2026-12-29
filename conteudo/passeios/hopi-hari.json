@@ -43,5 +43,67 @@
   "fonte_nome": "Hopi Hari",
   "fonte_link": "https://hopihari.com.br",
   "fonte_data": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Hopi Hari é um país de mentirinha, com língua própria, na beira da Rodovia dos Bandeirantes. São mais de 40 atrações divididas em cinco regiões: Kaminda Mundi, Infantasia, Mistieri, Aribabiba e Wild West.\nA fama é das montanhas-russas, mas os pequenos têm brinquedos de sobra, com regras de altura que começam em 80 cm. Vários não pedem altura mínima, desde que um adulto vá junto.\nMeça a criança em casa antes de ir. Saber o que ela pode ou não pode fazer evita decepção na fila.",
+  "atracoes": [
+    {
+      "titulo": "Giranda Pokotó",
+      "texto": "O carrossel do parque. Até 1,10 m, vai com um adulto.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Kastel di Lendas",
+      "texto": "Passeio pelas lendas brasileiras, sem altura mínima.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Komboio e Giralata",
+      "texto": "Caminhõezinhos e latas que giram. Menores de 1,10 m vão acompanhados.",
+      "icone": "carro"
+    },
+    {
+      "titulo": "Astronavi e Dispenkito",
+      "texto": "Uma nave e uma minitorre que dá frio na barriga, para quem tem de 90 cm a 1,40 m.",
+      "icone": "planeta"
+    },
+    {
+      "titulo": "Toka do Uga",
+      "texto": "Espaço de arqueologia para crianças de 80 cm a 1,40 m.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Giranda Mundi e as radicais",
+      "texto": "A roda-gigante agrada a todos. As montanhas-russas ficam para os maiores.",
+      "icone": "raio"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Criança de até 1 metro não paga",
+      "texto": "A medida é feita com a criança calçada. Acima disso, o preço muda conforme a temporada, e em datas marcadas quem tem até 12 anos entra de graça.",
+      "icone": "ingresso",
+      "link": "https://hopihari.com.br/calendario"
+    },
+    {
+      "titulo": "Pode levar lanche fechado",
+      "texto": "Industrializado e lacrado, fruta fresca, bebida sem álcool e papinha. Comida feita em casa e cooler não entram.",
+      "icone": "comida",
+      "link": "https://hopihari.com.br/duvidas"
+    },
+    {
+      "titulo": "Se chover",
+      "texto": "Não há reembolso. Se a chuva durar três horas seguidas e parar brinquedos, o visitante ganha ingresso para voltar.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Aluguel de carrinho",
+      "texto": "Na Casa do Viajante. Cadeira de rodas é emprestada de graça, conforme a disponibilidade.",
+      "icone": "crianca"
+    }
+  ],
+  "como_chegar": {
+    "carro": "Fica no km 72 da Rodovia dos Bandeirantes, em Vinhedo, a uns 15 minutos de Campinas.",
+    "estacionamento": "É pago e operado pela Estapar. Dá para comprar antes, no site da Estapar."
+  },
+  "fonte_consultada": "dez/2026"
 }

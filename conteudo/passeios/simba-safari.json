@@ -55,5 +55,50 @@
   "fonte_nome": "Simba Safari",
   "fonte_link": "https://simbasafari.com.br/tickets",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Simba Safári abriu em 1972 e foi o primeiro do Brasil a deixar as pessoas passarem no meio dos animais soltos, como nos safáris da África. Muito pai e avô de hoje fez esse passeio de carro quando era criança.\nA atração voltou com outro formato. Agora ninguém entra com o próprio carro: a família sobe em um caminhão adaptado, com guia, e segue por uma trilha na Mata Atlântica para ver leões, girafas, zebras, antas e hipopótamos.\nO passeio sai em sessões ao longo do dia e fica ao lado do Zoológico, com ingresso separado.",
+  "atracoes": [
+    {
+      "titulo": "Caminhão de safári",
+      "texto": "A aventura começa ao subir no caminhão, adaptado e seguro para andar entre os animais.",
+      "icone": "carro"
+    },
+    {
+      "titulo": "Leões e girafas",
+      "texto": "São os mais procurados pelas crianças.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Zebras, antas e hipopótamos",
+      "texto": "Um encontro entre bichos da África e do Brasil.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Guia durante o trajeto",
+      "texto": "O passeio é acompanhado do começo ao fim.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Horário das saídas",
+      "texto": "De segunda a sexta, a primeira sessão é às 9h30. Sábado, domingo e feriado, às 9h. A última é sempre às 17h.",
+      "icone": "relogio",
+      "link": "https://simbasafari.com.br/tickets"
+    },
+    {
+      "titulo": "Quem paga menos",
+      "texto": "Até 3 anos não paga. De 4 a 13 anos, meia. Leve RG ou certidão. Aniversariante entra de graça com um pagante.",
+      "icone": "ingresso"
+    },
+    {
+      "titulo": "Combo de férias",
+      "texto": "A venda oficial tem um combo de férias a partir de R$ 149,40.",
+      "icone": "calendario"
+    }
+  ],
+  "como_chegar": {
+    "carro": "A entrada é pela Av. do Cursino, 6338, e não pela portaria do Zoológico.",
+    "estacionamento": "Fica em frente à entrada: R$ 40 por até 2 horas e R$ 20 por hora a mais. Só para carro de passeio, sem reserva."
+  }
 }

@@ -55,5 +55,60 @@
   "fonte_nome": "Animália Park",
   "fonte_link": "https://animaliapark.com.br/precos-e-horario/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Animália Park junta três passeios em um terreno de mais de 350 mil metros quadrados cercado de mata, em Cotia. Na Reserva ficam os animais. Na Diversão, os brinquedos de parque. E a Vila Animália completa o passeio.\nComece pelos bichos. O percurso da Reserva tem sentido único e inclui um grande viveiro de aves. Os brinquedos só abrem ao meio-dia, então a manhã rende para os animais e a tarde fica para o parque.\nÉ passeio de dia inteiro, com acesso pela Rodovia Raposo Tavares.",
+  "atracoes": [
+    {
+      "titulo": "Animália Reserva",
+      "texto": "Mamíferos, aves e répteis em um caminho no meio do verde.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Animália Forest",
+      "texto": "O grande viveiro das aves.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Brinquedos a partir de 70 cm",
+      "texto": "Animália Circles, Bella Giostra, Forte Apache e Mundo Doce recebem os menores.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Para quem já tem 1 metro",
+      "texto": "Balão Mexicano, Bear Mountain, Big Air Coaster e Vitória Régia.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Para os maiores",
+      "texto": "Splash e Cyber Hawk pedem 1,20 m. Cyclone e Moto GP, 1,30 m.",
+      "icone": "raio"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "O que é pago à parte",
+      "texto": "Os brinquedos, o teleférico, a tirolesa e o Aqua Combat. Os três últimos só são vendidos no local.",
+      "icone": "ingresso",
+      "link": "https://animaliapark.com.br/precos-e-horario/"
+    },
+    {
+      "titulo": "Lanche permitido",
+      "texto": "Fruta que não seja cítrica, sanduíche pronto, biscoito sem recheio, suco de caixinha e água. Piquenique e refrigerante não podem.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Nada de comida para os animais",
+      "texto": "Bicicleta, patinete e bicho de estimação também ficam em casa.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Chegue até as 15h",
+      "texto": "É o horário limite para entrar. Quinta e sexta, os brinquedos vão até 18h, e no fim de semana, até 19h.",
+      "icone": "relogio"
+    }
+  ],
+  "como_chegar": {
+    "carro": "Pegue a Rodovia Raposo Tavares até a altura do km 39 e siga para a Estrada do Furquim, 1490.",
+    "estacionamento": "Custa R$ 70, com seguro, e é pago no local."
+  }
 }

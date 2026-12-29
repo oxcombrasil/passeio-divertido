@@ -43,5 +43,66 @@
   "fonte_nome": "Parque da Mônica",
   "fonte_link": "https://parquedamonica.com.br/calendario/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": true
+  "fonte_incompleta": true,
+  "sobre": "O Parque da Mônica fica dentro do shopping SP Market e ocupa 12 mil metros quadrados, todos cobertos. O próprio parque se apresenta como o maior parque coberto da América Latina. Abriu em julho de 2015.\nSão cerca de 25 atrações espalhadas por cenários do bairro do Limoeiro. Tem brinquedo de parque, como montanha-russa e carrossel, e também lugares para brincar de verdade, como a casa da Mônica, a cozinha da Magali e o ateliê da Marina.\nÉ um dos passeios mais seguros para dia de chuva ou de muito calor, e funciona bem para irmãos de idades diferentes, porque existe um espaço só para bebês.",
+  "atracoes": [
+    {
+      "titulo": "Casa da Mônica e Quarto de Brincar",
+      "texto": "Entrar no cenário dos gibis e mexer nas coisas da turminha.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Montanha-russa do Astronauta",
+      "texto": "A estreia de muita criança em montanha-russa.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "Brinquedões do Sansão e do Chico Bento",
+      "texto": "Estruturas para subir, atravessar e escorregar.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Cozinha da Magali e Atelier da Marina",
+      "texto": "Para quem prefere faz de conta e desenho.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Horacic Park e Escalada do Piteco",
+      "texto": "Dinossauros e pré-história com a cara da turma.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Teatro da Mônica e Palco de Eventos",
+      "texto": "Apresentações ao longo do dia. Confira a programação na entrada.",
+      "icone": "estrela"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Veja o calendário antes",
+      "texto": "O horário muda conforme a data, e em alguns dias o parque fecha para evento.",
+      "icone": "calendario",
+      "link": "https://parquedamonica.com.br/calendario/"
+    },
+    {
+      "titulo": "Alguns brinquedos têm regra de altura",
+      "texto": "Consulte a tabela oficial com a criança antes de escolher por onde começar.",
+      "icone": "crianca",
+      "link": "https://parquedamonica.com.br/atracoes/"
+    },
+    {
+      "titulo": "Com bebê",
+      "texto": "O Cantinho Baby é a área dos menores. O parque tem sala de amamentação, sala de papinha, banheiro família e aluguel de carrinho.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "O que é pago à parte",
+      "texto": "Praça de alimentação, armário e estacionamento do shopping.",
+      "icone": "ingresso"
+    }
+  ],
+  "como_chegar": {
+    "carro": "A entrada é pelo shopping SP Market, na Av. das Nações Unidas, 22.540, na Marginal Pinheiros.",
+    "estacionamento": "É o do shopping, cobrado à parte."
+  }
 }

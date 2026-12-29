@@ -52,5 +52,72 @@
   "fonte_nome": "Museu do Ipiranga",
   "fonte_link": "https://museudoipiranga.org.br/en/visit/",
   "fonte_data": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O palácio foi construído entre 1885 e 1890 para homenagear a Independência e virou museu em 1895. É o museu público mais antigo de São Paulo e faz parte da USP.\nPor dentro, a história aparece em coisas que a criança reconhece: brinquedos antigos, louças, ferramentas, mapas e fotos da cidade. O famoso quadro Independência ou Morte, de Pedro Américo, ocupa uma parede inteira e impressiona pelo tamanho.\nDepois da visita, o Parque da Independência e o jardim ficam logo em frente, com espaço para correr.",
+  "atracoes": [
+    {
+      "titulo": "Centenas de brinquedos antigos",
+      "texto": "Casinhas, carrinhos, naves e foguetes na exposição que explica como o museu cuida das peças.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Independência ou Morte",
+      "texto": "O quadro gigante de Pedro Américo, daqueles que aparecem nos livros da escola.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Mirante",
+      "texto": "A exposição A cidade vista de cima tem fotos aéreas do Ipiranga e um mirante de verdade.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Maquete do prédio",
+      "texto": "A sala Para entender o Museu mostra a maquete original e uma experiência imersiva.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Vasos com água dos rios do Brasil",
+      "texto": "Ficam entre as esculturas que contam a formação do país.",
+      "icone": "planeta"
+    },
+    {
+      "titulo": "Peças para tocar e cheirar",
+      "texto": "Telas, modelos em 3D, texturas e aromas espalhados pelas salas.",
+      "icone": "ciencia"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Dias grátis têm fila",
+      "texto": "Toda quarta e no primeiro domingo do mês. Em janeiro de 2027, também em todos os domingos e no dia 25. A senha sai a cada 15 minutos, e parte da espera é no sol.",
+      "icone": "calendario",
+      "link": "https://museudoipiranga.org.br/visite/"
+    },
+    {
+      "titulo": "Segundas-feiras",
+      "texto": "Não abre às segundas. A exceção é 25 de janeiro, aniversário da cidade, com entrada grátis.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Mochila pequena",
+      "texto": "Só entram bolsas de até 20 x 30 x 30 cm. O resto fica no armário, que é gratuito. Bolsa com coisas de criança pode.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Carrinho de bebê entra",
+      "texto": "O modelo comum pode. Triciclo, bicicleta e carrinho de empurrar com haste, não. O prédio tem elevador e rampa.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Lanche fica para depois",
+      "texto": "Não se come nas salas. Fotos, só com celular e sem flash.",
+      "icone": "comida"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "A estação de metrô é a Alto do Ipiranga, da Linha 2-Verde, e a de trem é a Ipiranga, da Linha 10-Turquesa. Também chegam as linhas de ônibus 478P-10, 476G-41, 477A-10, 5108-10 e 874T-10, entre outras.",
+    "carro": "A entrada é pela Rua dos Patriotas, 100.",
+    "estacionamento": "O museu não tem estacionamento para visitantes, só vagas para pessoas com deficiência na Rua Xavier de Almeida."
+  },
+  "fonte_consultada": "dez/2026"
 }

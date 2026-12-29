@@ -53,5 +53,65 @@
   "fonte_nome": "Museu da Imaginação",
   "fonte_link": "https://www.museudaimaginacao.org.br/ingressos/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Museu da Imaginação tem cerca de 7 mil metros quadrados e uma regra diferente da dos outros museus: aqui é para mexer. Cada sala propõe uma brincadeira com ciência, arte ou construção.\nSão mais de vinte ambientes. Em alguns a criança pedala, joga em equipe ou programa um robô. Em outros, só se joga nas almofadas com um livro. Os adultos entram na brincadeira, porque vários jogos pedem mais de uma pessoa.\nQuase tudo é coberto, por isso funciona com chuva ou sol. Na área externa tem parque e uma confeitaria.",
+  "atracoes": [
+    {
+      "titulo": "Ponte Maluca",
+      "texto": "Cada um pedala uma bicicleta para subir ou descer um pedaço da ponte e levar os bonecos até o outro lado sem cair no rio.",
+      "icone": "raio"
+    },
+    {
+      "titulo": "O Poder das Águas",
+      "texto": "Com pistolas de água, a equipe gira rodas para gerar energia e encher o tubo antes dos outros.",
+      "icone": "ciencia"
+    },
+    {
+      "titulo": "InventLAB",
+      "texto": "Oficina de robótica com circuitos, programação e física.",
+      "icone": "ciencia"
+    },
+    {
+      "titulo": "Mundo das Maravilhas",
+      "texto": "Um cenário inspirado em Alice, para passear e brincar com os personagens.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Espaço Baby Sensorial",
+      "texto": "Feito para os menores explorarem com as mãos.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Sala Cultural",
+      "texto": "Oficina de pintura com cena ou modelo ao vivo.",
+      "icone": "foto"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Terça e quarta custam menos",
+      "texto": "Em janeiro, R$ 79,90 por pessoa. Bebês com menos de 2 anos não pagam.",
+      "icone": "ingresso",
+      "link": "https://www.museudaimaginacao.org.br/ingressos/"
+    },
+    {
+      "titulo": "Aniversário no mês da visita",
+      "texto": "A criança entra de graça com pelo menos dois acompanhantes pagantes e um documento.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Lanche",
+      "texto": "Não se come dentro das exposições. A confeitaria fica na área externa.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Reserve boa parte do dia",
+      "texto": "São muitas salas, e as crianças costumam querer repetir.",
+      "icone": "relogio"
+    }
+  ],
+  "como_chegar": {
+    "carro": "A entrada de pedestres é na Rua Virgílio Wey, 100, em frente à TV Cultura. A de carros é na Rua Antônio Nagib Ibrahim, 350.",
+    "estacionamento": "Custa R$ 40 pela visita inteira."
+  }
 }

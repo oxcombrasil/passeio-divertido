@@ -36,7 +36,7 @@
     "31/12",
     "01/01"
   ],
-  "preco_adulto": 25,
+  "preco_adulto": 26,
   "precos_crianca": [
     {
       "ate": 7,
@@ -44,12 +44,11 @@
     },
     {
       "ate": 14,
-      "preco": 12.5
+      "preco": 13
     }
   ],
   "extras_pagos": false,
   "dias_gratis": [
-    "dom",
     "ter"
   ],
   "primeiro_domingo_gratis": false,
@@ -59,5 +58,61 @@
   "fonte_nome": "Museu da Língua Portuguesa",
   "fonte_link": "https://www.museudalinguaportuguesa.org.br/visite/horarios-e-ingressos/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "observacao": "Preço a partir de 2 de janeiro de 2027. Até 30 de dezembro, R$ 25 a inteira, com entrada grátis também aos domingos.",
+  "sobre": "O museu ocupa a Estação da Luz, um dos prédios mais bonitos da cidade, com trens passando logo embaixo. O tema é a língua que a gente fala, contada com telas, sons e jogos, quase sem objeto parado em vitrine.\nA exposição tem dois andares. No primeiro, a viagem do português pelo mundo. No segundo, a língua viva, com pessoas de várias partes do Brasil falando do seu jeito.\nCrianças que já leem aproveitam mais, mas as projeções gigantes prendem também os menores.",
+  "atracoes": [
+    {
+      "titulo": "Beco das Palavras",
+      "texto": "Um jogo em que a criança junta pedaços e monta palavras.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Rua da Língua",
+      "texto": "Uma tela de 106 metros com poesia, desenho e intervenções.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Praça da Língua",
+      "texto": "Poemas e canções projetados em volta do público.",
+      "icone": "lua"
+    },
+    {
+      "titulo": "Falares",
+      "texto": "Telas para ouvir sotaques e histórias de todo o Brasil.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Línguas do Mundo",
+      "texto": "Uma sala para escutar idiomas bem diferentes do nosso.",
+      "icone": "planeta"
+    },
+    {
+      "titulo": "Terraço da torre",
+      "texto": "Vista de perto da torre do relógio da Estação da Luz.",
+      "icone": "casa"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Pegue a senha da Praça da Língua",
+      "texto": "A sala tem lugar limitado. Retire a senha com a equipe em frente ao auditório, no terceiro andar.",
+      "icone": "ingresso"
+    },
+    {
+      "titulo": "Quando é grátis",
+      "texto": "Terça-feira para todos, e todos os dias para crianças de até 7 anos.",
+      "icone": "calendario",
+      "link": "https://www.museudalinguaportuguesa.org.br/visite/horarios-e-ingressos/"
+    },
+    {
+      "titulo": "Dias em que fecha",
+      "texto": "Segundas-feiras, 24, 25 e 31 de dezembro e 1º de janeiro.",
+      "icone": "calendario"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Desça na Estação da Luz, que recebe as linhas 1-Azul e 4-Amarela do metrô e as linhas 7-Rubi e 11-Coral de trem. Saia para o lado do Parque da Luz e entre pelo Portão A, em frente à Pinacoteca.",
+    "estacionamento": "Os conveniados cobram de R$ 15 a R$ 18 por três horas. Ficam na Av. Tiradentes, 248, na Rua João Teodoro, 78, e na Rua Mauá, 51. Valide o tíquete no museu."
+  }
 }

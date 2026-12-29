@@ -55,5 +55,56 @@
   "fonte_nome": "Zoo São Paulo",
   "fonte_link": "https://zoologico.com.br/en/tickets",
   "fonte_data": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O zoológico abriu em 16 de março de 1958, com 482 animais, e virou um dos passeios mais lembrados da infância paulistana. Naquela época vivia ali a Cacareco, uma rinoceronte tão querida que recebeu votos para vereadora nas eleições de 1959.\nHoje o parque junta bichos brasileiros e de outros continentes e trabalha com conservação, pesquisa e educação ambiental. É grande e se faz a pé, então vale chegar na abertura e escolher com a criança os animais que ela mais quer ver.\nO Jardim Botânico e o Simba Safári ficam na mesma região, e o zoológico vende combos com esses dois passeios.",
+  "atracoes": [
+    {
+      "titulo": "Bichos do Brasil",
+      "texto": "Onças, jaguatiricas, veados e papagaios fazem parte da história do zoo desde a abertura.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Bichos de longe",
+      "texto": "A criança vê de perto animais que só conhece dos livros, como as girafas e os flamingos.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Um dia ao ar livre",
+      "texto": "O passeio é uma caminhada longa entre árvores, com paradas a cada recinto.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Combo com o Jardim Botânico",
+      "texto": "Um único ingresso vale para os dois. Para crianças pequenas, é melhor separar em dois dias, se o ingresso permitir.",
+      "icone": "ingresso"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Compre com um dia de antecedência",
+      "texto": "O preço na internet sai menor. Crianças de até 3 anos não pagam, e de 4 a 13 pagam meia. Leve o RG ou a certidão.",
+      "icone": "ingresso",
+      "link": "https://zoologico.com.br/en/tickets"
+    },
+    {
+      "titulo": "Aniversariante entra de graça",
+      "texto": "No dia do aniversário, com documento com foto, retire o ingresso na bilheteria junto de um pagante.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Aluguel de carrinho de bebê",
+      "texto": "Tem modelos com e sem cobertura, conforme a disponibilidade do dia.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Última entrada uma hora antes",
+      "texto": "De segunda a sexta, até as 16h. Sábado, domingo e feriado, até as 17h.",
+      "icone": "relogio"
+    }
+  ],
+  "como_chegar": {
+    "carro": "A entrada principal é na Av. Miguel Estefano, 4241. Vans e ônibus param na Rua Etruscos, 52, no Jardim Botânico.",
+    "estacionamento": "Tem 2.000 vagas em frente à entrada, sem reserva: R$ 50 por dia para carro e R$ 40 para moto. O carro pode ficar até as 18h."
+  },
+  "fonte_consultada": "dez/2026"
 }

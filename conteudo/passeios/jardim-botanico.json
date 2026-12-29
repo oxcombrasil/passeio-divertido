@@ -50,5 +50,66 @@
   "fonte_nome": "Jardim Botânico de São Paulo",
   "fonte_link": "https://www.jardimbotanico.com.br/ingressos/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": false
+  "fonte_incompleta": false,
+  "sobre": "O Jardim Botânico guarda um pedaço de Mata Atlântica dentro da cidade, com lagos, estufas antigas e trilhas curtas. O Jardim de Lineu, com o espelho d'água e as escadarias, é da década de 1920.\nPara as crianças, o melhor é andar devagar e prestar atenção. Dá para ver tartarugas e peixes no lago, tucanos entre as palmeiras e, com sorte, ouvir os bugios. O túnel de bambu e o jardim de cheiros e texturas viram brincadeira.\nÉ um passeio tranquilo, bom para quem quer natureza sem pegar estrada, e fica ao lado do Zoológico.",
+  "atracoes": [
+    {
+      "titulo": "Trilha da Nascente",
+      "texto": "São 360 metros fáceis, com acesso para carrinho e cadeira de rodas, até a nascente do córrego. Abre das 10h às 16h.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Lago das Ninfeias",
+      "texto": "O maior lago da visita, com plantas flutuantes, peixes, tartarugas e libélulas.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Túnel de Bambu",
+      "texto": "Os bambus se curvam e formam um corredor fresco e cheio de som.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Jardim dos Sentidos",
+      "texto": "Plantas para cheirar e tocar.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Lago dos Bugios",
+      "texto": "Os macacos vivem na mata em volta, e o ronco deles aparece com frequência.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Estufa e Museu Botânico",
+      "texto": "A estufa da Mata Atlântica é de 1929. Os dois abrem só em fim de semana e feriado, das 10h às 16h.",
+      "icone": "casa"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Piquenique pode",
+      "texto": "Nas áreas livres. O Bosque dos Passuarés é o gramado mais indicado. Também tem restaurante.",
+      "icone": "comida"
+    },
+    {
+      "titulo": "Quem paga menos",
+      "texto": "Até 3 anos não paga. De 4 a 13, meia. No dia do aniversário, o visitante paga meia.",
+      "icone": "ingresso",
+      "link": "https://www.jardimbotanico.com.br/ingressos/"
+    },
+    {
+      "titulo": "Vá no fim de semana para ver tudo",
+      "texto": "A estufa e o museu ficam fechados de segunda a sexta, e o museu também não abre com chuva.",
+      "icone": "calendario"
+    },
+    {
+      "titulo": "Combo com o Zoológico",
+      "texto": "Custa R$ 129,90 comprando antes e R$ 149,90 no dia.",
+      "icone": "ingresso"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "Os ônibus 4742-10 e 475R-10 passam pelas estações São Judas e Saúde, da Linha 1-Azul. O 4491-10 sai do Terminal Parque Dom Pedro II.",
+    "carro": "A entrada é pela Av. Miguel Estefano, 3031.",
+    "estacionamento": "Fica na Rua Etruscos, 52, em frente à entrada: R$ 35 de segunda a sexta e R$ 50 em fim de semana e feriado."
+  }
 }

@@ -42,5 +42,50 @@
   "fonte_nome": "Planetário Ibirapuera",
   "fonte_link": "https://planetario.ingresse.com/",
   "fonte_consultada": "dez/2026",
-  "fonte_incompleta": true
+  "fonte_incompleta": true,
+  "sobre": "As luzes se apagam, a cúpula vira céu e a cidade some. O Planetário do Ibirapuera projeta estrelas e planetas no teto redondo, com sessões de 35 a 50 minutos.\nPara crianças pequenas, a melhor escolha é O Show da Luna no Planetário, com a personagem dos desenhos. As maiores aproveitam Planetas do Universo e Olhar o céu de São Paulo outra vez, que mostra as estrelas que a luz da cidade esconde.\nAlgumas sessões especiais são apresentadas ao vivo, com temas como dinossauros e astronomia brasileira.",
+  "atracoes": [
+    {
+      "titulo": "O Show da Luna no Planetário",
+      "texto": "40 minutos feitos para os pequenos. Em sessões especiais, a personagem aparece ao vivo.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Planetas do Universo",
+      "texto": "50 minutos de viagem pelos planetas.",
+      "icone": "planeta"
+    },
+    {
+      "titulo": "Olhar o céu de São Paulo outra vez",
+      "texto": "40 minutos. Tem também uma versão gratuita em algumas datas.",
+      "icone": "lua"
+    },
+    {
+      "titulo": "O último céu dos dinossauros",
+      "texto": "Sessão ao vivo que junta dois assuntos favoritos das crianças.",
+      "icone": "bicho"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Escolha a sessão pela idade",
+      "texto": "As sessões têm temas e durações diferentes. Compre com antecedência.",
+      "icone": "ingresso",
+      "link": "https://planetario.ingresse.com/"
+    },
+    {
+      "titulo": "Avise que vai ficar escuro",
+      "texto": "Ajuda quem tem medo a entrar mais tranquilo.",
+      "icone": "lua"
+    },
+    {
+      "titulo": "Chegue com folga",
+      "texto": "O parque é grande, e do estacionamento até lá são uns 15 minutos a pé.",
+      "icone": "relogio"
+    }
+  ],
+  "como_chegar": {
+    "carro": "Entre pelo portão 10 do Parque Ibirapuera.",
+    "estacionamento": "O mais indicado é o do portão 3, na Av. Pedro Álvares Cabral."
+  }
 }
