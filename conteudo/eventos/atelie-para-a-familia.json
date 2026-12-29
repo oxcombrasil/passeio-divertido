@@ -5,7 +5,12 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/capa-oficina-3.jpg"
+      "arquivo": "/img/atelie-para-a-familia.jpg",
+      "legenda": "Foto ilustrativa: família pintando junta em volta da mesa",
+      "titulo": "Família pintando em casa",
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
     }
   ],
   "comeca_em": "2027-01-02",
