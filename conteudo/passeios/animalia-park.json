@@ -3,6 +3,9 @@
   "nome": "Animália Park",
   "frase": "Zoológico e parque de diversões no mesmo lugar, para passar o dia.",
   "tema": "bicho",
+  "tambem": [
+    "diversao"
+  ],
   "oculto": false,
   "fotos": [
     {

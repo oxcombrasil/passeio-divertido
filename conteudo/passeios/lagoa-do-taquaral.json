@@ -3,6 +3,9 @@
   "nome": "Lagoa do Taquaral",
   "frase": "Pedalinho, caravela para visitar e muito espaço em volta da lagoa.",
   "tema": "ar",
+  "tambem": [
+    "bate"
+  ],
   "oculto": false,
   "fotos": [
     {

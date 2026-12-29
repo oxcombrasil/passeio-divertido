@@ -3,6 +3,9 @@
   "nome": "Parque Edmundo Zanoni",
   "frase": "Lago com patos e pedalinho, viveiro de aves, parquinho e piquenique.",
   "tema": "ar",
+  "tambem": [
+    "bate"
+  ],
   "oculto": false,
   "fotos": [
     {

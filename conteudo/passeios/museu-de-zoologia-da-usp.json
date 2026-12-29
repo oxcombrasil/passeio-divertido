@@ -3,6 +3,9 @@
   "nome": "Museu de Zoologia da USP",
   "frase": "Museu de bichos, no mesmo bairro do Museu do Ipiranga.",
   "tema": "bicho",
+  "tambem": [
+    "ciencia"
+  ],
   "oculto": false,
   "fotos": [
     {

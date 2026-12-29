@@ -2,7 +2,10 @@
   "ordem": 69,
   "nome": "Hopi Hari",
   "frase": "Montanha-russa para os maiores e uma área inteira para os pequenos.",
-  "tema": "show",
+  "tema": "diversao",
+  "tambem": [
+    "bate"
+  ],
   "oculto": false,
   "fotos": [
     {

@@ -112,11 +112,16 @@ collections:
           - name: tema
             label: Tema
             widget: select
+            hint: 'Define onde o lugar aparece na home. Escolha pelo que a criança mais vai fazer lá.'
             options:
-              - { label: Parques e ar livre, value: ar }
-              - { label: Museus, value: museu }
-              - { label: Bichos e plantas, value: bicho }
-              - { label: 'Brinquedos, circo e histórias', value: show }
+              - { label: Parques e natureza, value: ar }
+              - { label: Bichos, value: bicho }
+              - { label: Diversão e aventura, value: diversao }
+              - { label: Ciência e descobertas, value: ciencia }
+              - { label: Museus e arte, value: museu }
+              - { label: 'Circo, teatro e histórias', value: show }
+              - { label: Descobrir a cidade, value: cidade }
+              - { label: Bate e volta, value: bate }
               - { label: Música, value: musica }
               - { label: Oficinas, value: oficina }
               - { label: Só nestas férias, value: ferias }
@@ -125,8 +130,16 @@ collections:
             widget: select
             multiple: true
             required: false
-            hint: 'Para um lugar que tem música ou oficinas, além do tema principal.'
+            hint: 'Se o lugar serve para outro tema, ele aparece também nesse filtro.'
             options:
+              - { label: Parques e natureza, value: ar }
+              - { label: Bichos, value: bicho }
+              - { label: Diversão e aventura, value: diversao }
+              - { label: Ciência e descobertas, value: ciencia }
+              - { label: Museus e arte, value: museu }
+              - { label: 'Circo, teatro e histórias', value: show }
+              - { label: Descobrir a cidade, value: cidade }
+              - { label: Bate e volta, value: bate }
               - { label: Música, value: musica }
               - { label: Oficinas, value: oficina }
           - { name: oculto, label: Esconder do site, widget: boolean, default: false, hint: 'Ligue para guardar como rascunho ou tirar do ar sem apagar.' }
@@ -331,10 +344,14 @@ collections:
             options:
               - { label: Música, value: musica }
               - { label: Oficinas, value: oficina }
-              - { label: 'Brinquedos, circo e histórias', value: show }
-              - { label: Museus, value: museu }
-              - { label: Parques e ar livre, value: ar }
-              - { label: Bichos e plantas, value: bicho }
+              - { label: Parques e natureza, value: ar }
+              - { label: Bichos, value: bicho }
+              - { label: Diversão e aventura, value: diversao }
+              - { label: Ciência e descobertas, value: ciencia }
+              - { label: Museus e arte, value: museu }
+              - { label: 'Circo, teatro e histórias', value: show }
+              - { label: Descobrir a cidade, value: cidade }
+              - { label: Bate e volta, value: bate }
           - { name: oculto, label: Esconder do site, widget: boolean, default: false, hint: 'Ligue para guardar como rascunho ou tirar do ar sem apagar.' }
           - name: fotos
             label: Fotos

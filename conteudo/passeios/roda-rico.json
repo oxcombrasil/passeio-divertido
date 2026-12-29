@@ -2,7 +2,10 @@
   "ordem": 38,
   "nome": "Roda Rico",
   "frase": "Roda-gigante com cabines fechadas ao lado do Parque Villa-Lobos.",
-  "tema": "show",
+  "tema": "cidade",
+  "tambem": [
+    "diversao"
+  ],
   "oculto": false,
   "fotos": [
     {

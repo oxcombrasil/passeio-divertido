@@ -2,7 +2,10 @@
   "ordem": 39,
   "nome": "Museu da Imaginação",
   "frase": "Instalações para subir, montar e inventar, com parque ao ar livre.",
-  "tema": "museu",
+  "tema": "ciencia",
+  "tambem": [
+    "diversao"
+  ],
   "oculto": false,
   "fotos": [
     {

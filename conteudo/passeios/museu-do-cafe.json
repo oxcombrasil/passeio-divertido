@@ -2,7 +2,10 @@
   "ordem": 68,
   "nome": "Museu do Café",
   "frase": "A antiga Bolsa do Café, no centro histórico, para combinar com a orla.",
-  "tema": "museu",
+  "tema": "bate",
+  "tambem": [
+    "museu"
+  ],
   "oculto": false,
   "fotos": [
     {

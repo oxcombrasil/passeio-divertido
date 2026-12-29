@@ -3,6 +3,9 @@
   "nome": "Mundo das Crianças",
   "frase": "Parque enorme com brinquedos, fontes para se molhar e área verde.",
   "tema": "ar",
+  "tambem": [
+    "bate"
+  ],
   "oculto": false,
   "fotos": [
     {

@@ -3,6 +3,9 @@
   "nome": "Parque da Ciência Butantan",
   "frase": "Cobras, aranhas e escorpiões de verdade em um parque arborizado.",
   "tema": "bicho",
+  "tambem": [
+    "ciencia"
+  ],
   "oculto": false,
   "fotos": [
     {

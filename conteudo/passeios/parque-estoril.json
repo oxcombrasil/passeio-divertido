@@ -3,6 +3,9 @@
   "nome": "Parque Estoril",
   "frase": "Zoológico, teleférico e natureza na beira da represa Billings.",
   "tema": "bicho",
+  "tambem": [
+    "ar"
+  ],
   "oculto": false,
   "fotos": [
     {

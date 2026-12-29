@@ -8,7 +8,7 @@ const RAIZ = fileURLToPath(new URL('..', import.meta.url));
 const ler = c => JSON.parse(readFileSync(RAIZ + c, 'utf8'));
 const DIAS = {dom: 0, seg: 1, ter: 2, qua: 3, qui: 4, sex: 5, sab: 6};
 const ZONAS = ['norte', 'sul', 'leste', 'oeste', 'centro', 'arredores', 'todas'];
-const TEMAS = ['ar', 'museu', 'bicho', 'show', 'musica', 'oficina', 'ferias'];
+const TEMAS = ['ar', 'bicho', 'diversao', 'ciencia', 'museu', 'show', 'cidade', 'bate', 'musica', 'oficina', 'ferias'];
 const erros = [];
 
 const vazio = v => v == null || v === '' || (Array.isArray(v) && !v.length);
@@ -48,7 +48,7 @@ const fotos = {};
 const passeios = visiveis.map(p => {
   const falta = ['nome', 'tema', 'zona', 'bairro', 'endereco', 'idade_min', 'idade_max', 'preco_adulto', 'lugar', 'horario', 'frase', 'fonte_nome', 'fonte_link', 'fotos', ...(p.evento ? ['local', 'comeca_em'] : [])].filter(k => vazio(p[k]));
   if (falta.length) { erros.push(`${p.slug}: falta preencher ${falta.join(', ')}`); return null; }
-  if (!ZONAS.includes(p.zona) || !TEMAS.includes(p.tema)) erros.push(`${p.slug}: zona ou tema desconhecido`);
+  if (!ZONAS.includes(p.zona) || !TEMAS.includes(p.tema) || (p.tambem || []).some(t => !TEMAS.includes(t))) erros.push(`${p.slug}: zona ou tema desconhecido`);
   if (p.evento && p.termina_em < p.comeca_em) erros.push(`${p.slug}: o último dia vem antes do primeiro`);
   p.fotos.forEach((f, i) => { fotos[p.slug + (i ? '#' + (i + 1) : '')] = foto(f, i ? '' : p.slug + '.jpg', p.slug); });
   // As avaliações no banco ficam ligadas ao primeiro nome publicado, mesmo que o passeio mude de nome.

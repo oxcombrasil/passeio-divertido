@@ -2,7 +2,10 @@
   "ordem": 60,
   "nome": "Museu das Ilusões",
   "frase": "Cenários que enganam os olhos e rendem fotos engraçadas.",
-  "tema": "museu",
+  "tema": "ciencia",
+  "tambem": [
+    "diversao"
+  ],
   "oculto": false,
   "fotos": [
     {
