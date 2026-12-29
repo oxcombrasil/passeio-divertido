@@ -1,0 +1,31 @@
+{
+  "nome": "Manihi Sushi",
+  "tipo": "restaurante",
+  "frase": "Comida japonesa com brinquedão e piscina de bolinhas.",
+  "ordem": 25,
+  "oculto": false,
+  "filtros_restaurante": [
+    "kid"
+  ],
+  "zona": "oeste",
+  "bairro": "Perdizes",
+  "endereco": "Rua Apinajés, 1359",
+  "horario": "Segunda a sexta, 12h às 15h e 19h às 23h. Sábado, 12h às 23h. Domingo e feriado, 12h às 22h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "observacao": "O espaço kids não abre às segundas e, de terça a sexta, só no jantar.",
+  "site": "manihisushi.com.br",
+  "instagram": "restaurantemanihisushi",
+  "telefone": "(11) 3672-4638",
+  "fonte_link": "https://manihisushi.com.br/unidades",
+  "fonte_consultada": "dez/2026"
+}

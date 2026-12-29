@@ -1,0 +1,30 @@
+{
+  "nome": "Fan Hour",
+  "tipo": "restaurante",
+  "frase": "Hambúrguer, videogame e mais de 75 jogos de tabuleiro.",
+  "ordem": 18,
+  "oculto": false,
+  "filtros_restaurante": [
+    "jog"
+  ],
+  "zona": "oeste",
+  "bairro": "Pinheiros",
+  "endereco": "Rua Artur de Azevedo, 898",
+  "horario": "Terça a sexta, 18h30 às 23h. Sábado, 13h às 22h30. Domingo, 13h às 22h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "fanhour.com.br",
+  "instagram": "fanhourbr",
+  "telefone": "(11) 3063-2070",
+  "email": "contato@fanhour.com.br",
+  "fonte_link": "https://fanhour.com.br/",
+  "fonte_consultada": "dez/2026"
+}

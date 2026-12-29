@@ -1,0 +1,26 @@
+{
+  "nome": "Travessa do Bruxo",
+  "tipo": "restaurante",
+  "frase": "Lanches e bebidas de bruxo, com acessórios para fotos.",
+  "ordem": 8,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem"
+  ],
+  "zona": "leste",
+  "bairro": "Tatuapé",
+  "endereco": "Rua Coelho Lisboa, 881",
+  "horario": "Terça a sexta, 18h às 23h. Sábado, 13h às 23h. Domingo, 13h às 21h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "travessadobruxo.com.br",
+  "instagram": "travessadobruxo"
+}

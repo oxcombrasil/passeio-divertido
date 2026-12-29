@@ -1,0 +1,20 @@
+{
+  "nome": "Iron Studios Concept Store",
+  "tipo": "brinquedo",
+  "frase": "Figuras de heróis e personagens para admirar e colecionar.",
+  "ordem": 34,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "col"
+  ],
+  "zona": "oeste",
+  "bairro": "Jardins",
+  "endereco": "Alameda Gabriel Monteiro da Silva, 946",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "ironstudios.com.br",
+  "instagram": "ironstudiosbr",
+  "telefone": "(11) 3062-3314",
+  "fonte_link": "https://ironstudios.com.br/pages/nossas-lojas",
+  "fonte_consultada": "dez/2026"
+}

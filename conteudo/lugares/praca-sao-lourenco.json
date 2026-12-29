@@ -1,0 +1,39 @@
+{
+  "nome": "Praça São Lourenço",
+  "tipo": "restaurante",
+  "frase": "Jardim, lago de carpas e casa na árvore, com monitoria no fim de semana.",
+  "ordem": 26,
+  "oculto": false,
+  "filtros_restaurante": [
+    "kid",
+    "ar"
+  ],
+  "zona": "sul",
+  "bairro": "Vila Olímpia",
+  "endereco": "Rua Casa do Ator, 608",
+  "horario": "Terça a sexta, 12h às 15h e 18h às 22h. Sábado, 12h às 16h e 18h às 22h30. Domingo, 12h às 16h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "noite_dias": [
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "observacao": "Monitoria a partir de 3 anos, só no fim de semana, 12h às 16h.",
+  "site": "pracasaolourenco.com.br",
+  "instagram": "pracasaolourenco",
+  "whatsapp": "(11) 99204-0838",
+  "telefone": "(11) 3053-9300",
+  "fonte_link": "https://pracasaolourenco.com.br/",
+  "fonte_consultada": "dez/2026"
+}

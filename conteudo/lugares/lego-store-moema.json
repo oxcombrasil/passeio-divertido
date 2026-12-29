@@ -1,0 +1,34 @@
+{
+  "nome": "LEGO Store Moema",
+  "tipo": "brinquedo",
+  "frase": "Loja oficial LEGO de rua em Moema.",
+  "ordem": 25,
+  "oculto": false,
+  "zona": "sul",
+  "bairro": "Moema",
+  "endereco": "Rua Gaivota, 1301",
+  "horario": "Segunda a sábado, 10h às 20h. Domingo, 10h às 16h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "noite_dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "site": "www.lego.com.br/lojas",
+  "telefone": "(11) 98139-6845",
+  "fonte_link": "https://www.lego.com/pt-pt/stores/store/moema",
+  "fonte_consultada": "dez/2026"
+}

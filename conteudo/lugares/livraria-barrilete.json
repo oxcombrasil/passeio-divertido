@@ -1,0 +1,22 @@
+{
+  "nome": "Livraria Barrilete",
+  "tipo": "livraria",
+  "frase": "Livraria de futebol com seção infantil, para pequenos torcedores.",
+  "ordem": 17,
+  "oculto": false,
+  "desenho": "bola",
+  "zona": "centro",
+  "bairro": "Bixiga",
+  "endereco": "Rua Doutor Luís Barreto, 103",
+  "horario": "Quarta a domingo, 14h às 20h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "instagram": "livrariabarrilete"
+}

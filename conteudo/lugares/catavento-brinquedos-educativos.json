@@ -1,0 +1,33 @@
+{
+  "nome": "Catavento Brinquedos Educativos",
+  "tipo": "brinquedo",
+  "frase": "Quebra-cabeças, jogos e brinquedos de madeira.",
+  "ordem": 10,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "edu"
+  ],
+  "zona": "norte",
+  "bairro": "Santana",
+  "endereco": "Rua Doutor César, 574",
+  "horario": "Terça a sexta, 9h30 às 18h30. Sábado, 9h às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "datas_fechado": [
+    "01/01"
+  ],
+  "site": "www.cataventobrinquedos.com.br",
+  "instagram": "cataventobrinquedoseducativos",
+  "whatsapp": "(11) 96413-0532",
+  "telefone": "(11) 2979-9666",
+  "email": "cataventosantana@gmail.com",
+  "fonte_link": "https://www.cataventobrinquedos.com.br/",
+  "fonte_consultada": "dez/2026"
+}

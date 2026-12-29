@@ -1,0 +1,29 @@
+{
+  "nome": "Limited Edition",
+  "tipo": "brinquedo",
+  "frase": "Personagens de filmes, games, animes e quadrinhos.",
+  "ordem": 33,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "col"
+  ],
+  "zona": "oeste",
+  "bairro": "Jardins",
+  "endereco": "Rua da Consolação, 2753",
+  "horario": "Segunda a sexta, 11h às 20h. Sábado, 10h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.limitededition.com.br",
+  "instagram": "limitededitionoficial",
+  "telefone": "(11) 3081-0128",
+  "fonte_link": "https://www.limitededition.com.br/pages/ajuda",
+  "fonte_consultada": "dez/2026"
+}

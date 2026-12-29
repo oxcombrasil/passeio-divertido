@@ -1,0 +1,16 @@
+{
+  "nome": "Ludus Luderia",
+  "tipo": "restaurante",
+  "frase": "Centenas de jogos de tabuleiro e monitores para ensinar.",
+  "ordem": 20,
+  "oculto": true,
+  "filtros_restaurante": [
+    "jog"
+  ],
+  "zona": "centro",
+  "bairro": "Bela Vista",
+  "endereco": "Rua Treze de Maio, 972",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "www.ludusluderia.com.br"
+}

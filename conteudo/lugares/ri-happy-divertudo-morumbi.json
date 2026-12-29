@@ -1,0 +1,30 @@
+{
+  "nome": "Ri Happy Divertudo, Morumbi",
+  "tipo": "brinquedo",
+  "frase": "Loja com espaço de recreação para crianças de 2 a 9 anos.",
+  "ordem": 31,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "bri",
+    "shp"
+  ],
+  "zona": "sul",
+  "bairro": "Morumbi",
+  "endereco": "Avenida Roque Petroni Júnior, 1089, MorumbiShopping",
+  "horario": "Segunda a sábado, 10h às 21h30. Domingo e feriado, 14h às 19h30",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "observacao": "Entrada até meia hora antes de fechar. Com 2 anos, só acompanhado.",
+  "site": "www.rihappy.com.br/divertudo/morumbi",
+  "fonte_link": "https://www.rihappy.com.br/divertudo/morumbi",
+  "fonte_consultada": "dez/2026"
+}

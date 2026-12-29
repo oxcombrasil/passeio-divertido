@@ -1,0 +1,31 @@
+{
+  "nome": "Bodogami",
+  "tipo": "restaurante",
+  "frase": "Restaurante com jogos de tabuleiro para várias idades.",
+  "ordem": 19,
+  "oculto": false,
+  "filtros_restaurante": [
+    "jog"
+  ],
+  "zona": "centro",
+  "bairro": "Liberdade",
+  "endereco": "Avenida da Liberdade, 456",
+  "horario": "Terça a quinta, 11h às 22h. Sexta, sábado e feriado, 11h às 22h30. Domingo, 11h às 21h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "observacao": "Para jogar: R$ 25 de segunda a sexta e R$ 35 em fim de semana e feriado, por pessoa.",
+  "site": "www.bodogami.com.br",
+  "instagram": "bodogami",
+  "whatsapp": "(11) 97702-8516",
+  "telefone": "(11) 97702-8516",
+  "fonte_link": "https://www.bodogami.com.br/venha-conhecer/",
+  "fonte_consultada": "dez/2026"
+}

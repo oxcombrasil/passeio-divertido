@@ -1,0 +1,29 @@
+{
+  "nome": "Coleciona Brinquedos, 25 de Março",
+  "tipo": "brinquedo",
+  "frase": "Hot Wheels, miniaturas e personagens.",
+  "ordem": 35,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "col"
+  ],
+  "zona": "centro",
+  "bairro": "Centro",
+  "endereco": "Rua Barão de Duprat, 258",
+  "horario": "Segunda a sexta, 8h às 18h. Sábado, 8h às 16h",
+  "confirmar_horario": false,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "site": "www.coleciona.com.br",
+  "instagram": "colecionabrinquedos",
+  "telefone": "(11) 3313-7477",
+  "fonte_link": "https://www.coleciona.com.br/lojas",
+  "fonte_consultada": "dez/2026"
+}

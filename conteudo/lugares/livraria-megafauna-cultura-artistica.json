@@ -1,0 +1,38 @@
+{
+  "nome": "Livraria Megafauna, Cultura Artística",
+  "tipo": "livraria",
+  "frase": "No Teatro Cultura Artística, com espaço para leitura infantil.",
+  "ordem": 19,
+  "oculto": false,
+  "filtros_livraria": [
+    "can"
+  ],
+  "desenho": "livro",
+  "zona": "centro",
+  "bairro": "Consolação",
+  "endereco": "Rua Nestor Pestana, 196",
+  "horario": "Terça a sexta, 12h às 21h. Sábado, 10h às 21h. Domingo, 10h às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "noite_dias": [
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "site": "www.livrariamegafauna.com.br",
+  "instagram": "livrariamegafauna",
+  "whatsapp": "(11) 97132-0725",
+  "telefone": "(11) 5178-5555",
+  "fonte_link": "https://www.livrariamegafauna.com.br",
+  "fonte_consultada": "dez/2026"
+}

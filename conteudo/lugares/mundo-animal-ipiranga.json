@@ -1,0 +1,31 @@
+{
+  "nome": "Mundo Animal, Ipiranga",
+  "tipo": "restaurante",
+  "frase": "Lanches no meio da selva, com bichos por todo lado.",
+  "ordem": 4,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem",
+    "kid"
+  ],
+  "zona": "sul",
+  "bairro": "Vila das Mercês",
+  "endereco": "Rua Dom Vilares, 493",
+  "horario": "Segunda a quinta, 18h às 23h. Sexta, 17h às 23h30. Sábado, 12h às 23h30. Domingo, 12h às 22h30",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.euamomundoanimal.com.br",
+  "instagram": "euamomundoanimal",
+  "telefone": "(11) 94043-1256",
+  "fonte_link": "https://www.euamomundoanimal.com.br/ipiranga",
+  "fonte_consultada": "dez/2026"
+}

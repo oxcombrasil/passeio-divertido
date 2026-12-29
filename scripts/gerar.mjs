@@ -3,6 +3,7 @@
 import {readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, rmSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {pagina} from './pagina.mjs';
+import {paginaLugar, LISTAS, CORES, DESENHOS, desenho} from './lugar.mjs';
 
 const RAIZ = fileURLToPath(new URL('..', import.meta.url));
 const ler = c => JSON.parse(readFileSync(RAIZ + c, 'utf8'));
@@ -85,6 +86,27 @@ if (!destaques.length) erros.push('destaques: precisa de pelo menos um passeio p
 // Boas ideias da home: a ordem é a do painel. Quem não estiver aberto no dia dá a vez ao próximo da lista.
 const ideias = ler('conteudo/ideias.json').ideias.filter(s => passeios.some(p => p.im === s) || console.warn(`Ideia sem passeio publicado, ficou de fora: ${s}`));
 
+// Livrarias, restaurantes e lojas de brinquedos: lugares para emendar no passeio. Não têm preço nem página própria, e a foto é opcional
+const TIPOS = {livraria: 'LIVRARIAS', restaurante: 'RESTAURANTES', brinquedo: 'BRINQUEDOS'};
+const lugares = Object.fromEntries(Object.values(TIPOS).map(t => [t, []])), paginasLugar = [];
+for (const p of pasta('conteudo/lugares').filter(p => !p.oculto).sort((a, b) => (a.ordem ?? 1e9) - (b.ordem ?? 1e9) || a.slug.localeCompare(b.slug))) {
+  const falta = ['nome', 'tipo', 'frase', 'zona', 'bairro', 'endereco', ...(vazio(p.horario) ? [] : ['dias'])].filter(k => vazio(p[k]));
+  if (falta.length) { erros.push(`${p.slug}: falta preencher ${falta.join(', ')}`); continue; }
+  if (!ZONAS.includes(p.zona) || !TIPOS[p.tipo]) { erros.push(`${p.slug}: zona ou tipo desconhecido`); continue; }
+  const f = vazio(p.fotos) ? undefined : p.fotos.map(f => foto(f, '', p.slug));
+  const tg = p['filtros_' + p.tipo] ?? [];
+  const v = {
+    sl: p.slug, n: p.nome.trim(), z: p.zona, b: p.bairro, e: p.endereco, x: p.frase, tg, m: desenho(p.tipo, tg, p.desenho), co: paginasLugar.length % CORES.length,
+    s: site(p.site), tel: texto(p.telefone), wa: texto(p.whatsapp), ig: perfil(p.instagram), em: texto(p.email),
+    d: dias(p.dias), h: texto(p.horario), conf: p.horario && p.confirmar_horario ? 1 : undefined,
+    nt: p.noite === 'dia_e_noite' ? dias(p.noite_dias) ?? 1 : undefined, sn: p.noite === 'so_noite' ? 1 : undefined,
+    fecha: vazio(p.datas_fechado) ? undefined : p.datas_fechado.map(diaMes), k: texto(p.observacao),
+    im: f?.[0].arq, jaNoSite: passeios.some(q => q.im === p.ja_no_site) ? p.ja_no_site : undefined,
+  };
+  lugares[TIPOS[p.tipo]].push(v);
+  paginasLugar.push({v, p});
+}
+
 if (erros.length) {
   for (const e of erros) console.error(`${process.env.GITHUB_ACTIONS ? '::error::' : 'Erro: '}${e}`);
   process.exit(1);
@@ -108,6 +130,13 @@ const IDEIAS=${JSON.stringify(ideias)};
 {const h=new Date(),hoje=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(n=>String(n).padStart(2,'0')).join('-');
 for(const p of PASSEIOS)for(const f of p.pf||[])if(f.de<=hoje){p.a=f.a;if(f.c)p.c=f.c;if(f.gp)p.gp=f.gp}}
 `);
+writeFileSync(RAIZ + 'lugares.js', `/* Arquivo gerado por scripts/gerar.mjs. Não edite aqui: mude em conteudo/lugares/ ou no painel em /admin/.
+   Mesmos campos de passeios.js, mais sl: página em lugares/ | tg: filtros | m e co: desenho e cor da capa quando não há foto | im: primeira foto | jaNoSite: endereço do passeio que já fala deste lugar */
+${Object.entries(lugares).map(([k, l]) => `const ${k}=[\n${linhas(l)}\n];`).join('\n')}
+const FILTROS=${JSON.stringify(Object.fromEntries(Object.values(LISTAS).map(t => [t.chave, t.tg])))};
+const CORES=${JSON.stringify(CORES)};
+const DESENHOS=${JSON.stringify(DESENHOS)};
+`);
 writeFileSync(RAIZ + 'fotos.js', `/* Arquivo gerado por scripts/gerar.mjs. Não edite aqui: mude em conteudo/ ou no painel em /admin/. */
 const NOTA_FOTOS="Quase todas as fotos são ilustrativas e não mostram os lugares citados.";
 const FOTOS={
@@ -127,4 +156,11 @@ for (const p of passeios) {
   mkdirSync(`${RAIZ}passeios/${p.im}`, {recursive: true});
   writeFileSync(`${RAIZ}passeios/${p.im}/index.html`, pagina(p, c, album, passeios, capa, SITE, HOJE));
 }
-console.log(`${passeios.filter(p => !p.ev).length} passeios e ${passeios.filter(p => p.ev).length} eventos publicados, ${lista.length - visiveis.length} escondidos, ${destaques.length} destaques.`);
+// Uma página por livraria, restaurante e loja, menos para quem já tem página de passeio
+rmSync(RAIZ + 'lugares', {recursive: true, force: true});
+for (const {v, p} of paginasLugar) if (!v.jaNoSite) {
+  const album = (vazio(p.fotos) ? [] : p.fotos).map(f => ({src: arquivo(f.arquivo), legenda: texto(f.legenda), titulo: texto(f.titulo), autor: texto(f.autor), lic: texto(f.licenca)}));
+  mkdirSync(`${RAIZ}lugares/${v.sl}`, {recursive: true});
+  writeFileSync(`${RAIZ}lugares/${v.sl}/index.html`, paginaLugar(v, p, p.tipo, album, passeios, capa, SITE, HOJE));
+}
+console.log(`${passeios.filter(p => !p.ev).length} passeios e ${passeios.filter(p => p.ev).length} eventos publicados, ${lista.length - visiveis.length} escondidos, ${destaques.length} destaques, ${Object.values(lugares).flat().length} livrarias, restaurantes e lojas.`);

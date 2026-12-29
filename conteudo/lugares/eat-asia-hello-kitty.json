@@ -1,0 +1,32 @@
+{
+  "nome": "Eat Asia + Hello Kitty",
+  "tipo": "restaurante",
+  "frase": "Pratos asiáticos e doces no mundo da Hello Kitty.",
+  "ordem": 12,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem"
+  ],
+  "zona": "centro",
+  "bairro": "Liberdade",
+  "endereco": "Rua Thomaz Gonzaga, 61",
+  "horario": "Domingo a sexta, 11h às 19h. Sábado, 11h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "noite_dias": [
+    "sab"
+  ],
+  "site": "eatasia.com.br",
+  "instagram": "eatasiabr",
+  "fonte_link": "https://eatasia.com.br/",
+  "fonte_consultada": "dez/2026"
+}

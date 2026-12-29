@@ -1,0 +1,27 @@
+{
+  "nome": "Casa de Livros",
+  "tipo": "livraria",
+  "frase": "Uma casa acolhedora dedicada à literatura infantil e juvenil.",
+  "ordem": 7,
+  "oculto": false,
+  "filtros_livraria": [
+    "inf"
+  ],
+  "desenho": "livro",
+  "zona": "sul",
+  "bairro": "Chácara Santo Antônio",
+  "endereco": "Rua Capitão Otávio Machado, 259",
+  "horario": "Segunda a sexta, 9h às 19h. Sábado, 10h às 14h",
+  "confirmar_horario": true,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "instagram": "casadelivros_livraria",
+  "telefone": "(11) 98335-9260"
+}

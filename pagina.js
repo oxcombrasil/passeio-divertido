@@ -1,6 +1,7 @@
 // Página de cada passeio: galeria, conta da família, salvar e avaliações. O HTML sai de scripts/pagina.mjs.
 {
-const $=i=>document.getElementById(i),P=PASSEIOS.find(p=>p.im===document.body.dataset.passeio);
+const $=i=>document.getElementById(i),P=typeof PASSEIOS==='undefined'?null:PASSEIOS.find(p=>p.im===document.body.dataset.passeio);
+if($('fotos')){
 const F=$('fotos'),R=$('rolo'),n=F.children.length,pos=e=>Math.round(e.scrollLeft/e.clientWidth);
 const num=()=>$('fn').textContent=n>1?`${pos(R)+1} de ${n}`:'',vai=(i,b='smooth')=>R.scrollTo({left:((i+n)%n)*R.clientWidth,behavior:b});
 if($('cont'))F.addEventListener('scroll',()=>$('cont').textContent=`${pos(F)+1} de ${n}`,{passive:true});
@@ -9,10 +10,11 @@ const abre=i=>{$('dlg').showModal();vai(i,'instant');num()};
 F.onclick=e=>{const b=e.target.closest('button');if(b)abre(+b.dataset.i)};if($('abre'))$('abre').onclick=()=>abre(0);
 $('fa').hidden=$('fp').hidden=n<2;$('fx').onclick=()=>$('dlg').close();$('fa').onclick=()=>vai(pos(R)-1);$('fp').onclick=()=>vai(pos(R)+1);
 $('dlg').addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();vai(pos(R)+d)}});
+}
 
 const hoje=new Date().toLocaleDateString('en-CA',{timeZone:'America/Sao_Paulo'}),[a,m,d]=hoje.split('-');
 document.querySelector(`[data-d="${new Date(a,m-1,d).getDay()}"]`)?.setAttribute('aria-current','date');
-const ate=$('fim').dataset.ate;if(ate&&ate<hoje)$('fim').hidden=false;
+const ate=$('fim')?.dataset.ate;if(ate&&ate<hoje)$('fim').hidden=false;
 
 if(P){
   // Salvos: a mesma lista do coração dos cartões, só neste navegador
@@ -34,4 +36,15 @@ if(P){
 
   const avs=()=>{const h=AV.detalhe(P.n);$('avs').hidden=!h;$('avs').innerHTML=h};avs();document.addEventListener('avaliacoes',avs);
 }
+
+// Quadro oficial do Instagram: só carrega quando a pessoa toca. O botão "Abrir no Instagram" fica sempre na página
+if($('igb'))$('igb').onclick=()=>{
+  const q=$('igq'),w=Math.round(q.clientWidth),f=document.createElement('iframe');let ok=false;
+  f.scrolling='no';f.title=`Publicações de @${q.dataset.ig} no Instagram`;f.style.height=Math.round(195+w*2/3)+'px';
+  f.src=`https://www.instagram.com/${q.dataset.ig}/embed/?cr=1&v=14&wp=${w}`;
+  const falhou=()=>{if(ok)return;ok=true;q.remove();$('igm').textContent='Não foi possível carregar as publicações aqui. Toque em "Abrir no Instagram".'};
+  addEventListener('securitypolicyviolation',e=>{if(/instagram/.test(e.blockedURI))falhou()});
+  addEventListener('message',e=>{if(e.source!==f.contentWindow||e.origin!=='https://www.instagram.com')return;ok=true;
+    try{const d=JSON.parse(e.data),h=d.type==='MEASURE'&&+d.details.height;if(h>100&&h<1500)f.style.height=h+2+'px'}catch{}});
+  setTimeout(falhou,10000);q.replaceChildren(f)};
 }

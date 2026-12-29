@@ -1,0 +1,30 @@
+{
+  "nome": "Casa Cosmos",
+  "tipo": "livraria",
+  "frase": "Oficinas criativas, contação de histórias, atividades sensoriais e café no jardim.",
+  "ordem": 1,
+  "oculto": false,
+  "filtros_livraria": [
+    "inf",
+    "his",
+    "caf",
+    "qui"
+  ],
+  "desenho": "arvore",
+  "zona": "oeste",
+  "bairro": "Vila Madalena",
+  "endereco": "Rua Natingui, 544",
+  "horario": "Terça a sexta, 10h às 19h. Sábado, 9h às 19h. Domingo, 9h às 16h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "instagram": "acasacosmos",
+  "telefone": "(11) 99822-6548"
+}

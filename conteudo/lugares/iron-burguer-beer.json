@@ -1,0 +1,28 @@
+{
+  "nome": "Iron Burguer & Beer",
+  "tipo": "restaurante",
+  "frase": "Super-heróis, robôs e um espaço para brincar.",
+  "ordem": 11,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem",
+    "kid"
+  ],
+  "zona": "leste",
+  "bairro": "Parque São Jorge",
+  "endereco": "Rua São Felipe, 325",
+  "horario": "Segunda a sexta, 17h às 23h. Sábado, 12h à 0h. Domingo, 12h às 23h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "instagram": "ironburguerebeer",
+  "telefone": "(11) 2092-9733"
+}

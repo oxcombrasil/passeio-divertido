@@ -1,0 +1,26 @@
+{
+  "nome": "Livraria Simples",
+  "tipo": "livraria",
+  "frase": "Independente, com livros para várias idades e eventos infantis.",
+  "ordem": 14,
+  "oculto": false,
+  "filtros_livraria": [
+    "his"
+  ],
+  "desenho": "balao",
+  "zona": "centro",
+  "bairro": "Bela Vista",
+  "endereco": "Rua Rocha, 259",
+  "horario": "Segunda a sábado, 10h às 18h",
+  "confirmar_horario": true,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "instagram": "livraria_simples"
+}

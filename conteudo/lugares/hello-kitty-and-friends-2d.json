@@ -1,0 +1,29 @@
+{
+  "nome": "Hello Kitty and Friends 2D",
+  "tipo": "restaurante",
+  "frase": "Um salão pintado em preto e branco, como dentro de um gibi.",
+  "ordem": 13,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem"
+  ],
+  "zona": "centro",
+  "bairro": "Liberdade",
+  "endereco": "Rua Américo de Campos, 118",
+  "horario": "Segunda a sexta, 12h às 20h. Sábado e domingo, 11h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "eatasia.com.br",
+  "instagram": "hellokitty2d_eatasia",
+  "fonte_link": "https://eatasia.com.br/",
+  "fonte_consultada": "dez/2026"
+}

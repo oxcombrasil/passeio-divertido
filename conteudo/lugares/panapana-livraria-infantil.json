@@ -1,0 +1,32 @@
+{
+  "nome": "PanaPaná Livraria Infantil",
+  "tipo": "livraria",
+  "frase": "Livros infantis, brinquedos educativos e oficinas.",
+  "ordem": 6,
+  "oculto": false,
+  "filtros_livraria": [
+    "inf",
+    "his",
+    "bri"
+  ],
+  "desenho": "bloco",
+  "zona": "sul",
+  "bairro": "Vila Clementino",
+  "endereco": "Rua Leandro Dupré, 396",
+  "horario": "Segunda a sexta, 9h às 18h. Sábado, 9h30 às 17h30",
+  "confirmar_horario": false,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "site": "www.livrariapanapana.com.br",
+  "instagram": "panapana_livraria_infantil",
+  "telefone": "(11) 91463-7786",
+  "fonte_link": "https://www.livrariapanapana.com.br",
+  "fonte_consultada": "dez/2026"
+}

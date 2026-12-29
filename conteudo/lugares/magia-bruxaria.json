@@ -1,0 +1,18 @@
+{
+  "nome": "Magia & Bruxaria",
+  "tipo": "restaurante",
+  "frase": "Refeição com personagens e aulas de magia para pequenos bruxos.",
+  "ordem": 7,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem",
+    "sho"
+  ],
+  "zona": "sul",
+  "bairro": "Jurubatuba",
+  "endereco": "Avenida Engenheiro Alberto de Zagottis, 853",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "www.magiaebruxaria.com.br",
+  "instagram": "magia.bruxaria"
+}

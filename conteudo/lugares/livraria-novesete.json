@@ -1,0 +1,32 @@
+{
+  "nome": "Livraria NoveSete",
+  "tipo": "livraria",
+  "frase": "Quintal, oficinas, teatro e contação de histórias.",
+  "ordem": 2,
+  "oculto": false,
+  "filtros_livraria": [
+    "inf",
+    "his",
+    "qui"
+  ],
+  "desenho": "balao",
+  "zona": "sul",
+  "bairro": "Vila Mariana",
+  "endereco": "Rua França Pinto, 97",
+  "horario": "Segunda a sexta, 10h às 18h30. Sábado, 10h às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "site": "www.livrarianovesete.com.br",
+  "instagram": "livrarianovesete",
+  "telefone": "(11) 5573-7889",
+  "fonte_link": "https://www.livrarianovesete.com.br",
+  "fonte_consultada": "dez/2026"
+}

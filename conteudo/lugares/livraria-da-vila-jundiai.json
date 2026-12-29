@@ -1,0 +1,20 @@
+{
+  "nome": "Livraria da Vila, Jundiaí",
+  "tipo": "livraria",
+  "frase": "Espaço lúdico para os pequenos leitores e livros por faixa etária.",
+  "ordem": 26,
+  "oculto": false,
+  "filtros_livraria": [
+    "can"
+  ],
+  "desenho": "bloco",
+  "zona": "arredores",
+  "bairro": "Jundiaí",
+  "endereco": "Avenida Nove de Julho, 3333, JundiaíShopping",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "www.livrariadavila.com.br",
+  "instagram": "livrariadavila",
+  "fonte_link": "https://www.livrariadavila.com.br/institucional/lojas",
+  "fonte_consultada": "dez/2026"
+}

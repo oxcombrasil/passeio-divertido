@@ -1,0 +1,21 @@
+{
+  "nome": "Arte em Retalhos, Eldorado",
+  "tipo": "brinquedo",
+  "frase": "Brinquedos, oficinas de arte e recreação.",
+  "ordem": 14,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "ofi",
+    "bri",
+    "shp"
+  ],
+  "zona": "oeste",
+  "bairro": "Pinheiros",
+  "endereco": "Avenida Rebouças, 3970, Shopping Eldorado",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "www.arteemretalhos.com.br",
+  "instagram": "arteemretalhos",
+  "fonte_link": "https://www.arteemretalhos.com.br/unidades/",
+  "fonte_consultada": "dez/2026"
+}

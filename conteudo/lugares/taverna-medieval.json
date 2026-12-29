@@ -1,0 +1,36 @@
+{
+  "nome": "Taverna Medieval",
+  "tipo": "restaurante",
+  "frase": "Banquete de cavaleiros e princesas, com cardápio infantil. Só com reserva.",
+  "ordem": 9,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem"
+  ],
+  "zona": "sul",
+  "bairro": "Vila Clementino",
+  "endereco": "Rua Gandavo, 456",
+  "horario": "Terça a sexta, 17h às 23h20. Sábado, 14h às 23h20. Domingo, 13h às 22h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "datas_fechado": [
+    "24/12",
+    "25/12",
+    "31/12",
+    "01/01"
+  ],
+  "site": "www.tavernamedieval.com.br",
+  "instagram": "taverna_medieval",
+  "whatsapp": "(11) 4114-2816",
+  "telefone": "(11) 4114-2816",
+  "fonte_link": "https://www.tavernamedieval.com.br/",
+  "fonte_consultada": "dez/2026"
+}

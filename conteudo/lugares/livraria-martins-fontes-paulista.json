@@ -1,0 +1,29 @@
+{
+  "nome": "Livraria Martins Fontes Paulista",
+  "tipo": "livraria",
+  "frase": "Livros infantis para folhear sem pressa e uma cafeteria para a pausa.",
+  "ordem": 22,
+  "oculto": false,
+  "filtros_livraria": [
+    "caf"
+  ],
+  "desenho": "xicara",
+  "ja_no_site": "livraria-martins-fontes",
+  "zona": "centro",
+  "bairro": "Avenida Paulista",
+  "endereco": "Av. Paulista, 509",
+  "horario": "Segunda a sábado, 8h às 23h. Domingo e feriado, 9h às 22h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "fonte_link": "https://www.martinsfontespaulista.com.br/institucional/nossas-lojas",
+  "fonte_consultada": "dez/2026"
+}

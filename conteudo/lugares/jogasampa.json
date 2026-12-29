@@ -1,0 +1,32 @@
+{
+  "nome": "JogaSampa",
+  "tipo": "brinquedo",
+  "frase": "Mais de 300 jogos de tabuleiro para experimentar de graça.",
+  "ordem": 39,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "tab",
+    "bri"
+  ],
+  "zona": "sul",
+  "bairro": "Moema",
+  "endereco": "Alameda dos Anapurus, 1664",
+  "horario": "Terça a domingo, 13h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.jogasampa.com.br",
+  "instagram": "jogasampa",
+  "whatsapp": "(11) 5096-6548",
+  "telefone": "(11) 5096-6548",
+  "email": "jogasampasp@gmail.com",
+  "fonte_link": "https://www.jogasampa.com.br/pagina/quem-somos.html",
+  "fonte_consultada": "dez/2026"
+}

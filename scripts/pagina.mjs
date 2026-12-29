@@ -28,20 +28,20 @@ const D = {
   dna: '<path d="M7 2.500c0 7 10 5.500 10 12 0 3-1.500 5-1.500 7M17 2.500c0 7-10 5.500-10 12 0 3 1.500 5 1.500 7M8 5.500h8M8 18.500h8M9.500 15h5"/>',
   estrela: '<path d="M12 2.800l2.800 5.900 6.400.8-4.700 4.500 1.200 6.400L12 17.300l-5.700 3.100 1.200-6.400L2.800 9.500l6.400-.8z"/>',
 };
-const ic = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${D[n] || D.estrela}</svg>`;
-const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
-const linhas = s => esc(s).replace(/\n+/g, '<br>');
-const fora = 'target="_blank" rel="noopener"';
-const num = t => t.replace(/\D/g, '');
+export const ic = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${D[n] || D.estrela}</svg>`;
+export const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+export const linhas = s => esc(s).replace(/\n+/g, '<br>');
+export const fora = 'target="_blank" rel="noopener"';
+export const num = t => t.replace(/\D/g, '');
 const rs = v => 'R$ ' + v.toLocaleString('pt-BR', {minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2});
-const ponto = s => /[.!?]$/.test(s.trim()) ? s.trim() : s.trim() + '.';
-const e = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' e ' + l.at(-1);
+export const ponto = s => /[.!?]$/.test(s.trim()) ? s.trim() : s.trim() + '.';
+export const e = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' e ' + l.at(-1);
 const NOS = ['aos domingos', 'às segundas', 'às terças', 'às quartas', 'às quintas', 'às sextas', 'aos sábados'];
-const ZONA = {norte: 'Zona Norte', sul: 'Zona Sul', leste: 'Zona Leste', oeste: 'Zona Oeste', centro: 'Centro', arredores: 'Arredores', todas: 'Várias zonas'};
+export const ZONA = {norte: 'Zona Norte', sul: 'Zona Sul', leste: 'Zona Leste', oeste: 'Zona Oeste', centro: 'Centro', arredores: 'Arredores', todas: 'Várias zonas'};
 const LUGAR = {coberto: ['casa', 'Lugar coberto'], ar: ['sol', 'Ao ar livre'], misto: ['sol', 'Parte coberta, parte ao ar livre']};
-const SEMANA = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
-const idade = p => (p.id[0] === 0 ? 'Até ' + p.id[1] : p.id[0] + ' a ' + p.id[1]) + ' anos';
-const curta = (s, n) => s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…';
+export const SEMANA = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
+export const idade = p => (p.id[0] === 0 ? 'Até ' + p.id[1] : p.id[0] + ' a ' + p.id[1]) + ' anos';
+export const curta = (s, n) => s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…';
 
 // Preço que vale em uma data (AAAA-MM-DD), com as mudanças marcadas no painel
 export function precoEm(p, hoje) {
@@ -70,7 +70,7 @@ function perguntasPadrao(p, v) {
 
 // Vizinhos quando o painel não escolheu: mesmo bairro primeiro, depois a mesma zona
 const semAcento = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
-function vizinhos(p, todos, hoje) {
+export function vizinhos(p, todos, hoje) {
   const nota = q => (semAcento(q.b) === semAcento(p.b) ? 4 : 0) + (q.z === p.z ? 2 : 0) + (q.tm !== p.tm ? .5 : 0) - (q.ate ? 1.5 : 0);
   return todos.filter(q => !(q.ate < hoje) && q.im !== p.im && q.z === p.z && p.z !== 'todas').sort((a, b) => nota(b) - nota(a)).slice(0, 3);
 }

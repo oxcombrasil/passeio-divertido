@@ -1,0 +1,27 @@
+{
+  "nome": "Aigo Livros",
+  "tipo": "livraria",
+  "frase": "Literatura de vários países, com seleção de livros para crianças.",
+  "ordem": 16,
+  "oculto": false,
+  "desenho": "livro",
+  "zona": "centro",
+  "bairro": "Bom Retiro",
+  "endereco": "Rua Ribeiro de Lima, 453, loja 73",
+  "horario": "Terça a sexta, 10h às 18h. Sábado e feriado, 10h às 17h",
+  "confirmar_horario": false,
+  "dias": [
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "site": "www.aigolivros.com.br",
+  "instagram": "aigolivros",
+  "telefone": "(11) 94040-3425",
+  "email": "oi@aigolivros.com.br",
+  "fonte_link": "https://www.aigolivros.com.br",
+  "fonte_consultada": "dez/2026"
+}

@@ -1,0 +1,20 @@
+{
+  "nome": "Ri Happy Divertudo, Cidade São Paulo",
+  "tipo": "brinquedo",
+  "frase": "Loja com espaço de recreação para crianças de 2 a 9 anos.",
+  "ordem": 28,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "bri",
+    "shp"
+  ],
+  "zona": "centro",
+  "bairro": "Avenida Paulista",
+  "endereco": "Avenida Paulista, 1230, Shopping Cidade São Paulo, 1º piso",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "observacao": "Entrada até meia hora antes de fechar. Com 2 anos, só acompanhado.",
+  "site": "www.rihappy.com.br/divertudo/cidade-sao-paulo",
+  "fonte_link": "https://www.rihappy.com.br/divertudo",
+  "fonte_consultada": "dez/2026"
+}

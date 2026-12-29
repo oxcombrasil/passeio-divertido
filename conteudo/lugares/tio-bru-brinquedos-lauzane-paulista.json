@@ -1,0 +1,17 @@
+{
+  "nome": "Tio Bru Brinquedos, Lauzane Paulista",
+  "tipo": "brinquedo",
+  "frase": "Loja de brinquedos de bairro no Lauzane Paulista.",
+  "ordem": 22,
+  "oculto": false,
+  "zona": "norte",
+  "bairro": "Lauzane Paulista",
+  "endereco": "Rua Padre Corino Sani, 340",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "www.tiobrubrinquedos.com.br",
+  "instagram": "tiobrubrinquedos.lauzanep",
+  "whatsapp": "(11) 92472-9819",
+  "fonte_link": "https://www.tiobrubrinquedos.com.br/quem-somos",
+  "fonte_consultada": "dez/2026"
+}

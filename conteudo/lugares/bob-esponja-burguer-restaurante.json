@@ -1,0 +1,27 @@
+{
+  "nome": "Bob Esponja Burguer & Restaurante",
+  "tipo": "restaurante",
+  "frase": "A Fenda do Biquíni em tamanho real, com hambúrgueres e espaço para brincar.",
+  "ordem": 1,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem",
+    "kid"
+  ],
+  "zona": "oeste",
+  "bairro": "Itaim Bibi",
+  "endereco": "Rua Professor Atílio Innocenti, 53",
+  "horario": "Todos os dias, 12h às 22h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "instagram": "bobesponjabyfanfood"
+}

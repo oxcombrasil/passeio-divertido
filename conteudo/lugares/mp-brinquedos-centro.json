@@ -1,0 +1,27 @@
+{
+  "nome": "MP Brinquedos, Centro",
+  "tipo": "brinquedo",
+  "frase": "Loja de brinquedos na região da 25 de Março.",
+  "ordem": 19,
+  "oculto": false,
+  "zona": "centro",
+  "bairro": "Centro",
+  "endereco": "Rua Barão de Duprat, 21",
+  "horario": "Segunda a sexta, 8h às 18h. Sábado, 8h às 15h",
+  "confirmar_horario": false,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "site": "www.mpbrinquedos.com.br",
+  "instagram": "mpbrinquedos",
+  "whatsapp": "(11) 94474-7467",
+  "telefone": "(11) 3313-4466",
+  "fonte_link": "https://www.mpbrinquedos.com.br",
+  "fonte_consultada": "dez/2026"
+}

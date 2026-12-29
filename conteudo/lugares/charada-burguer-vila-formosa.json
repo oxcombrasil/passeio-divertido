@@ -1,0 +1,26 @@
+{
+  "nome": "Charada Burguer, Vila Formosa",
+  "tipo": "restaurante",
+  "frase": "Hambúrguer e videogames clássicos para jogar em família.",
+  "ordem": 15,
+  "oculto": false,
+  "filtros_restaurante": [
+    "jog"
+  ],
+  "zona": "leste",
+  "bairro": "Vila Formosa",
+  "endereco": "Avenida Renata, 320",
+  "horario": "Segunda a sexta, 16h às 23h. Sábado e domingo, 12h às 23h30",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "charadaburguer.com.br"
+}

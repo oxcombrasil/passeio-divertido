@@ -1,0 +1,30 @@
+{
+  "nome": "Azul & Rosa Brinquedos Educativos",
+  "tipo": "brinquedo",
+  "frase": "Brinquedos pedagógicos, sensoriais e jogos.",
+  "ordem": 8,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "edu"
+  ],
+  "zona": "leste",
+  "bairro": "Mooca",
+  "endereco": "Avenida Paes de Barros, 766",
+  "horario": "Segunda a sábado, 10h às 18h",
+  "confirmar_horario": true,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "site": "azulerosabrinquedos.com.br",
+  "instagram": "azulerosabrinquedos",
+  "whatsapp": "(11) 94785-2135",
+  "telefone": "(11) 2605-2033",
+  "fonte_link": "https://azulerosabrinquedos.com.br/",
+  "fonte_consultada": "dez/2026"
+}

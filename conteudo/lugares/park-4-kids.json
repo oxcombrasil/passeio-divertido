@@ -1,0 +1,30 @@
+{
+  "nome": "Park 4 Kids",
+  "tipo": "restaurante",
+  "frase": "Restaurante com parque de verdade dentro, aberto todos os dias.",
+  "ordem": 30,
+  "oculto": false,
+  "filtros_restaurante": [
+    "kid"
+  ],
+  "zona": "norte",
+  "bairro": "Santana",
+  "endereco": "Rua Carlos Escobar, 148",
+  "horario": "Todos os dias, 12h às 23h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.park4kids.com.br",
+  "instagram": "park4kids",
+  "whatsapp": "(11) 94155-5227",
+  "fonte_link": "https://www.park4kids.com.br",
+  "fonte_consultada": "dez/2026"
+}

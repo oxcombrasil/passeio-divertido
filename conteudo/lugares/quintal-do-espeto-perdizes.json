@@ -1,0 +1,21 @@
+{
+  "nome": "Quintal do Espeto, Perdizes",
+  "tipo": "restaurante",
+  "frase": "Espetinhos, música ao vivo e espaço para as crianças.",
+  "ordem": 31,
+  "oculto": false,
+  "filtros_restaurante": [
+    "kid",
+    "ar"
+  ],
+  "zona": "oeste",
+  "bairro": "Perdizes",
+  "endereco": "Rua Cotoxó, 582",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "quintaldoespeto.com.br",
+  "instagram": "quintaldoespeto",
+  "telefone": "(11) 5095-6565",
+  "fonte_link": "https://quintaldoespeto.com.br/unidades",
+  "fonte_consultada": "dez/2026"
+}

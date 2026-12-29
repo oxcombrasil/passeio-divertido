@@ -1,0 +1,29 @@
+{
+  "nome": "Ideiaria Brinquedos, Vila Nova Conceição",
+  "tipo": "brinquedo",
+  "frase": "Brinquedos educativos, lúdicos e criativos.",
+  "ordem": 5,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "edu"
+  ],
+  "zona": "sul",
+  "bairro": "Vila Nova Conceição",
+  "endereco": "Rua João Cachoeira, 1316",
+  "horario": "Segunda a sábado, 9h às 19h",
+  "confirmar_horario": false,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "site": "www.ideiariabrinquedos.com.br",
+  "whatsapp": "(11) 2638-9400",
+  "telefone": "(11) 2638-9400",
+  "fonte_link": "https://www.ideiariabrinquedos.com.br/quem-somos",
+  "fonte_consultada": "dez/2026"
+}

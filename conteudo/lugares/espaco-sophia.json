@@ -1,0 +1,33 @@
+{
+  "nome": "Espaço Sophia",
+  "tipo": "livraria",
+  "frase": "Livraria infantil com cafeteria, atividades culturais e espaço para a família.",
+  "ordem": 11,
+  "oculto": false,
+  "filtros_livraria": [
+    "inf",
+    "caf"
+  ],
+  "desenho": "xicara",
+  "zona": "leste",
+  "bairro": "Jardim Anália Franco",
+  "endereco": "Rua Padre Landell de Moura, 159",
+  "horario": "Segunda a sexta, 8h às 19h. Sábado, 9h às 19h",
+  "confirmar_horario": true,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "site": "www.espacosophia.com.br",
+  "instagram": "espaco.sophia",
+  "whatsapp": "(11) 97313-7577",
+  "telefone": "(11) 2673-7799",
+  "email": "cliente@espacosophia.com.br",
+  "fonte_link": "https://www.espacosophia.com.br",
+  "fonte_consultada": "dez/2026"
+}

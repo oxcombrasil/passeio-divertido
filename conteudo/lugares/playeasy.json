@@ -1,0 +1,20 @@
+{
+  "nome": "Playeasy",
+  "tipo": "brinquedo",
+  "frase": "Jogos de tabuleiro, RPG e cartas.",
+  "ordem": 38,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "tab"
+  ],
+  "zona": "centro",
+  "bairro": "Consolação",
+  "endereco": "Rua Pedro Taques, 47",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "www.playeasy.com.br",
+  "instagram": "playeasyjogos",
+  "telefone": "(11) 2594-9933",
+  "fonte_link": "https://www.playeasy.com.br/faq",
+  "fonte_consultada": "dez/2026"
+}

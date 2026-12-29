@@ -96,7 +96,7 @@ dialog{border:0;border-radius:24px;background:var(--bg);color:var(--ink);max-hei
 .cs,#cg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}.cs{font-size:14px;font-weight:600;color:var(--soft);padding-bottom:8px}
 #cg button{height:52px;padding:0;border:0;border-radius:16px;background:none;font-size:18px;font-weight:600}#cg button:disabled{color:var(--soft);opacity:.5;font-weight:400;cursor:default}
 #cg [aria-current]{box-shadow:inset 0 0 0 2px var(--bt)}#cg button[aria-pressed=true]{background:var(--bt);color:var(--btx)}
-#lj{padding:0;width:min(520px,calc(100% - 24px))}.capa{background:var(--c);color:var(--t);padding:30px 74px 26px 28px}.capa h2{font-size:30px}#ljx{position:absolute;right:12px;top:12px}.dt{padding:20px 28px 26px}dl{margin:14px 0 0}dt{font-weight:600}dd{margin:0 0 10px;color:var(--soft);overflow-wrap:anywhere}
+.dt{padding:20px 28px 26px}dl{margin:14px 0 0}dt{font-weight:600}dd{margin:0 0 10px;color:var(--soft);overflow-wrap:anywhere}
 
 @media(max-width:900px){.fila>*{flex-basis:calc((100% - 14px)/2)}.cmp .fila>*{flex-basis:calc((100% - 28px)/3)}.bl{grid-template-columns:minmax(0,1fr)}.tx{position:static}.tx p{max-width:60ch;margin-top:6px}.cp .i{display:none}}
 /* Celular e tablet em pé: duas linhas, com Mais filtros ao lado */
@@ -134,3 +134,6 @@ header{padding:12px}.lg{height:44px}.logo small{display:none}.gr{min-height:44px
 .div{padding:56px 24px 16px}.div .w{display:flex;align-items:center;gap:16px 40px;max-width:920px;background:#ffeee6;color:#141d2e;border-radius:20px;padding:26px 32px}.div .w>div:first-child{flex:1}.div h2{font-size:22px}.div p{margin-top:6px;max-width:48ch;font-size:15px}
 .dvb{flex:none}.dvb .ok{display:inline-flex;align-items:center;min-height:46px;background:none;border:1px solid #141d2e66;color:#141d2e;text-decoration:none;font-size:15px}.dvb .ok:hover{background:#ffdccd}.div .dvb p{font-size:14px}.dvb b{font-weight:600}.dvb button{border:0;background:none;padding:10px 4px;text-decoration:underline;font-weight:600}a.lk{text-decoration:none;color:var(--ink)}
 @media(max-width:860px){.div{padding:40px 16px 0}.div .w{flex-direction:column;align-items:stretch;padding:22px 20px}.dvb .ok{width:100%;justify-content:center}}
+/* Livrarias, restaurantes e lojas */
+.lv .st::before{background:currentColor}.lv .st.du::before{background:none;border:2px solid currentColor}.lv .st.no::before{opacity:.5}
+.cp:disabled{opacity:.42;cursor:default}

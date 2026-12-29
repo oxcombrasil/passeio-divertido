@@ -1,0 +1,31 @@
+{
+  "nome": "MP Brinquedos, Jardim Pamplona",
+  "tipo": "brinquedo",
+  "frase": "Brinquedos para todas as idades, dentro do shopping.",
+  "ordem": 20,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "shp"
+  ],
+  "zona": "oeste",
+  "bairro": "Jardim Paulista",
+  "endereco": "Rua Pamplona, 1704, Shopping Jardim Pamplona, piso 2",
+  "horario": "Segunda a sábado, 10h às 22h. Domingo, 14h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.mpbrinquedos.com.br",
+  "instagram": "mpbrinquedos",
+  "whatsapp": "(11) 97133-1195",
+  "telefone": "(11) 3051-3779",
+  "fonte_link": "https://www.mpbrinquedos.com.br",
+  "fonte_consultada": "dez/2026"
+}

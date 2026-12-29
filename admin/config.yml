@@ -433,6 +433,179 @@ collections:
           - { name: fonte_link, label: Link da fonte, widget: string, pattern: ['^https?://', 'Comece com https://'] }
           - { name: fonte_consultada, label: Mês em que consultamos a fonte, widget: string, required: false, hint: 'Ex.: dez/2026', pattern: ['^[a-z]{3}/20\d\d$', 'Use mês/ano, como dez/2026'] }
 
+  - name: lugares
+    label: Livrarias, restaurantes e lojas
+    label_singular: Lugar
+    icon: storefront
+    folder: conteudo/lugares
+    extension: json
+    format: json
+    identifier_field: nome
+    slug: { template: '{{nome}}', editable: [create] }
+    summary: '{{nome}}'
+    thumbnail: fotos.0.arquivo
+    reorder: { key: ordem }
+    description: 'Lugares para emendar no passeio. Não têm preço e a foto é opcional.'
+    table_columns: [nome, tipo, zona, bairro, horario]
+    search_fields: [nome, bairro, endereco, frase]
+    sortable_fields: [nome, bairro, commit_date]
+    view_groups:
+      - { name: tipo, label: Tipo, field: tipo }
+      - { name: zona, label: Zona, field: zona }
+    view_filters:
+      - { label: Escondidos do site, field: oculto, eq: true }
+      - { label: Sem foto, field: fotos, empty: true }
+      - { label: Sem horário, field: horario, empty: true }
+      - { label: Horário a confirmar, field: confirmar_horario, eq: true }
+    field_groups:
+      - name: principal
+        label: Principal
+        fields:
+          - { name: nome, label: Nome, widget: string, unique: true, maxlength: 120, hint: 'Em redes, ponha a unidade depois da vírgula.' }
+          - name: tipo
+            label: Tipo
+            widget: select
+            options:
+              - { label: Livraria, value: livraria }
+              - { label: Restaurante, value: restaurante }
+              - { label: Loja de brinquedos, value: brinquedo }
+          - { name: frase, label: Frase curta, widget: text }
+          - name: filtros_livraria
+            label: Filtros
+            widget: select
+            multiple: true
+            required: false
+            condition: { field: tipo, value: livraria }
+            options:
+              - { label: Só infantil, value: inf }
+              - { label: Histórias e oficinas, value: his }
+              - { label: Café, value: caf }
+              - { label: Cantinho para crianças, value: can }
+              - { label: Quintal ou jardim, value: qui }
+              - { label: Brinquedos e jogos, value: bri }
+          - name: filtros_restaurante
+            label: Filtros
+            widget: select
+            multiple: true
+            required: false
+            condition: { field: tipo, value: restaurante }
+            options:
+              - { label: Temático, value: tem }
+              - { label: Espaço para brincar, value: kid }
+              - { label: Jogos, value: jog }
+              - { label: Área ao ar livre, value: ar }
+              - { label: Shows e personagens, value: sho }
+          - name: filtros_brinquedo
+            label: Filtros
+            widget: select
+            multiple: true
+            required: false
+            condition: { field: tipo, value: brinquedo }
+            options:
+              - { label: Educativos, value: edu }
+              - { label: Oficinas, value: ofi }
+              - { label: Pode brincar na loja, value: bri }
+              - { label: Colecionáveis, value: col }
+              - { label: Jogos de tabuleiro, value: tab }
+              - { label: No shopping, value: shp }
+          - { name: oculto, label: Esconder do site, widget: boolean, default: false, hint: 'Ligue para guardar como rascunho ou tirar do ar sem apagar.' }
+          - name: fotos
+            label: Fotos
+            label_singular: foto
+            widget: list
+            required: false
+            collapsed: auto
+            thumbnail: arquivo
+            summary: '{{legenda}}'
+            hint: 'A primeira é a capa. Sem foto, o site usa um desenho.'
+            fields: [{ include: foto }]
+          - name: desenho
+            label: Desenho da capa
+            widget: select
+            required: false
+            condition: { field: tipo, value: livraria }
+            hint: 'Só aparece quando não há foto.'
+            options:
+              - { label: Livro, value: livro }
+              - { label: Xícara, value: xicara }
+              - { label: Árvore, value: arvore }
+              - { label: Balão, value: balao }
+              - { label: Blocos, value: bloco }
+              - { label: Bola, value: bola }
+          - { name: ja_no_site, label: Já é um passeio do site, widget: relation, required: false, collection: passeios, value_field: '{{slug}}', display_fields: [nome], search_fields: [nome], hint: 'Escolha o passeio para não repetir o lugar.' }
+      - name: onde
+        label: Lugar
+        fields:
+          - name: zona
+            label: Zona
+            widget: select
+            options:
+              - { label: Norte, value: norte }
+              - { label: Sul, value: sul }
+              - { label: Leste, value: leste }
+              - { label: Oeste, value: oeste }
+              - { label: Centro, value: centro }
+              - { label: Arredores, value: arredores }
+          - { name: bairro, label: Bairro ou cidade, widget: string }
+          - { name: endereco, label: Endereço, widget: string }
+      - name: datas
+        label: Dias e horários
+        fields:
+          - { name: horario, label: Horário, widget: text, required: false, hint: 'Deixe vazio se não souber. Ex.: Terça a domingo, 9h às 18h' }
+          - { name: confirmar_horario, label: Pedir para confirmar o horário, widget: boolean, default: false }
+          - name: dias
+            label: Dias em que abre
+            widget: select
+            multiple: true
+            required: false
+            dropdown_threshold: 7
+            hint: 'É o que o filtro de data do site usa. Preencha sempre que tiver horário.'
+            options: *dias
+          - name: noite
+            label: Dia ou noite
+            widget: select
+            default: dia
+            hint: 'Noite é aberto depois das 19h.'
+            options:
+              - { label: Só de dia, value: dia }
+              - { label: Dia e noite, value: dia_e_noite }
+              - { label: Só à noite, value: so_noite }
+          - name: noite_dias
+            label: Noites em que abre
+            widget: select
+            multiple: true
+            required: false
+            dropdown_threshold: 7
+            hint: 'Deixe vazio se abre à noite em todos os dias marcados acima.'
+            condition: { field: noite, value: dia_e_noite }
+            options: *dias
+          - name: datas_fechado
+            label: Datas em que fecha todo ano
+            label_singular: data
+            widget: list
+            required: false
+            field: { name: data, label: Data, widget: string, hint: 'Ex.: 25/12', pattern: ['^(0[1-9]|[12]\d|3[01])/(0[1-9]|1[0-2])$', 'Use dia/mês, como 25/12'] }
+      - name: contato
+        label: Links
+        fields:
+          - { name: observacao, label: Observação, widget: text, required: false, hint: 'Ex.: O espaço kids não abre às segundas.' }
+          - name: atracoes
+            label: O que as crianças vão encontrar
+            label_singular: atração
+            widget: list
+            required: false
+            summary: '{{titulo}}'
+            hint: 'Aparece na página do lugar. Sem nada aqui, essa parte não é mostrada.'
+            fields: [{ include: dicas }]
+          - { name: reserva_link, label: Link para reservar mesa, widget: string, required: false, pattern: ['^https?://', 'Comece com https://'] }
+          - { name: site, label: Site oficial, widget: string, required: false }
+          - { name: instagram, label: Instagram, widget: string, required: false, hint: 'Só o @ do lugar.' }
+          - { name: whatsapp, label: WhatsApp, widget: string, required: false, hint: 'Com DDD. Ex.: (11) 99999-9999' }
+          - { name: telefone, label: Telefone, widget: string, required: false, hint: 'Com DDD.' }
+          - { name: email, label: E-mail, widget: string, required: false }
+          - { name: fonte_link, label: Link da fonte, widget: string, required: false, hint: 'Só o site oficial do lugar.', pattern: ['^https?://', 'Comece com https://'] }
+          - { name: fonte_consultada, label: Mês em que consultamos a fonte, widget: string, required: false, hint: 'Ex.: dez/2026', pattern: ['^[a-z]{3}/20\d\d$', 'Use mês/ano, como dez/2026'] }
+
 singletons:
   - name: destaques
     label: Destaques do topo

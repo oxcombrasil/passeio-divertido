@@ -1,0 +1,33 @@
+{
+  "nome": "Livraria da Tarde",
+  "tipo": "livraria",
+  "frase": "Cafeteria, sala só para as crianças e atividades literárias.",
+  "ordem": 12,
+  "oculto": false,
+  "filtros_livraria": [
+    "caf",
+    "can"
+  ],
+  "desenho": "xicara",
+  "zona": "oeste",
+  "bairro": "Pinheiros",
+  "endereco": "Rua Cônego Eugênio Leite, 956",
+  "horario": "Segunda a sexta, 11h às 19h. Sábado, 10h às 18h",
+  "confirmar_horario": true,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "site": "www.livrariadatarde.com.br",
+  "instagram": "livrariadatarde",
+  "whatsapp": "(11) 96383-1939",
+  "telefone": "(11) 3064-9664",
+  "email": "site@livrariadatarde.com.br",
+  "fonte_link": "https://www.livrariadatarde.com.br",
+  "fonte_consultada": "dez/2026"
+}

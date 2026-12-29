@@ -1,0 +1,26 @@
+{
+  "nome": "Livraria Leitura, Santo André",
+  "tipo": "livraria",
+  "frase": "Livros infantis, quadrinhos, literatura juvenil e papelaria.",
+  "ordem": 25,
+  "oculto": false,
+  "desenho": "balao",
+  "zona": "arredores",
+  "bairro": "Santo André",
+  "endereco": "Avenida Pereira Barreto, 42, Shopping ABC",
+  "horario": "Segunda a sábado, 10h às 22h. Domingo, 14h às 20h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.leitura.com.br",
+  "whatsapp": "(11) 91001-6499",
+  "telefone": "(11) 4994-2454"
+}

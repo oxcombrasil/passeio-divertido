@@ -1,0 +1,30 @@
+{
+  "nome": "Empório 167 Pizza & Bar",
+  "tipo": "restaurante",
+  "frase": "Pizza e quatro ambientes para brincar, com monitores todos os dias.",
+  "ordem": 28,
+  "oculto": false,
+  "filtros_restaurante": [
+    "kid"
+  ],
+  "zona": "leste",
+  "bairro": "Mooca",
+  "endereco": "Rua Juventus, 167",
+  "horario": "Domingo a quinta, 18h à 0h. Sexta e sábado, 18h à 1h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "so_noite",
+  "site": "www.emporio167pizzabar.com.br",
+  "instagram": "emporio_167",
+  "telefone": "(11) 2606-0167",
+  "fonte_link": "https://www.emporio167pizzabar.com.br/",
+  "fonte_consultada": "dez/2026"
+}

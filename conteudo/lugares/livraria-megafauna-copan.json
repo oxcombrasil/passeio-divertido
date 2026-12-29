@@ -1,0 +1,35 @@
+{
+  "nome": "Livraria Megafauna, Copan",
+  "tipo": "livraria",
+  "frase": "Seleção infantil, eventos literários e gastronomia no Edifício Copan.",
+  "ordem": 18,
+  "oculto": false,
+  "desenho": "livro",
+  "zona": "centro",
+  "bairro": "República",
+  "endereco": "Avenida Ipiranga, 200, loja 53",
+  "horario": "Terça a sábado, 10h às 21h. Domingo, 10h às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "noite_dias": [
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "site": "www.livrariamegafauna.com.br",
+  "instagram": "livrariamegafauna",
+  "whatsapp": "(11) 91015-0156",
+  "telefone": "(11) 3138-0250",
+  "fonte_link": "https://www.livrariamegafauna.com.br",
+  "fonte_consultada": "dez/2026"
+}

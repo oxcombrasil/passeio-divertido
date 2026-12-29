@@ -1,0 +1,31 @@
+{
+  "nome": "Trends Brinquedos, Ibirapuera",
+  "tipo": "brinquedo",
+  "frase": "Brinquedos para todas as idades, dentro do shopping.",
+  "ordem": 16,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "shp"
+  ],
+  "zona": "sul",
+  "bairro": "Moema",
+  "endereco": "Avenida Ibirapuera, 3103, Shopping Ibirapuera, Piso Moema, loja 9",
+  "horario": "Segunda a sábado, 10h às 22h. Domingo e feriado, 14h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.trendsbrinquedos.com.br",
+  "instagram": "trendsbrinquedos",
+  "whatsapp": "(11) 94825-0496",
+  "telefone": "(11) 3813-6533",
+  "fonte_link": "https://www.trendsbrinquedos.com.br/pagina/sobre-nos.html",
+  "fonte_consultada": "dez/2026"
+}

@@ -65,3 +65,12 @@ dialog{border:0;padding:0;max-width:none;max-height:none;width:100vw;height:100d
 .nt label:has(input:checked) .i,.nt label:has(~label input:checked) .i{fill:#ffb400;stroke:#ffb400}.nt label:has(:focus-visible){outline:3px solid #2f7bf0}
 .ck{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}.ck input{width:22px;height:22px;flex:none;margin:0}.mel{position:absolute;left:-9999px}
 #avf details{font-size:14px;color:var(--soft)}#avf summary{padding:4px 0 8px}#ave{color:#c02a1c;font-weight:600}#ave:empty{display:none}#avo{display:grid;gap:16px}#avo h2{padding-right:52px;outline:0}.ok:disabled{opacity:.6}
+/* Livrarias, restaurantes e lojas (lugares/<slug>/). O HTML sai de scripts/lugar.mjs */
+.ig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:20px clamp(20px,3vw,40px);align-items:start}.ig p{color:var(--soft)}.ig .conta{font-size:20px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.igq{border-radius:16px;overflow:hidden;background:var(--faixa)}.igq button{width:100%;min-height:300px;border:0;background:none;display:grid;justify-items:center;align-content:center;gap:14px;padding:24px;text-align:center}
+.igq button>span:first-child{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:#ffaee0}.igq button>span:first-child .i{width:34px;height:34px}.igq small{font-size:14px;color:var(--soft);max-width:30ch}
+.igq iframe,.igq img{display:block;width:100%;border:1px solid var(--line);border-radius:16px;background:#fff}
+#igm{font-size:14px;margin-top:10px}#igm:empty{display:none}
+@media(max-width:820px){.ig{grid-template-columns:minmax(0,1fr)}.igq{max-width:440px;width:100%}}
+.dese{height:clamp(200px,34vh,320px);border-radius:6px;display:grid;place-items:center}.dese svg{height:128px;fill:currentColor}.hrs{gap:10px;margin-top:18px}
+@media(max-width:700px){.dese{margin-inline:-16px;border-radius:0}}

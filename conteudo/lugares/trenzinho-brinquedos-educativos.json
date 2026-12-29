@@ -1,0 +1,21 @@
+{
+  "nome": "Trenzinho Brinquedos Educativos",
+  "tipo": "brinquedo",
+  "frase": "Jogos e brinquedos de madeira que ensinam brincando.",
+  "ordem": 2,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "edu"
+  ],
+  "zona": "oeste",
+  "bairro": "Pinheiros",
+  "endereco": "Rua Fradique Coutinho, 184",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "www.trenzinho.com.br",
+  "instagram": "trenzinho_",
+  "whatsapp": "(11) 97388-8688",
+  "telefone": "(11) 3088-0936",
+  "fonte_link": "https://www.trenzinho.com.br/",
+  "fonte_consultada": "dez/2026"
+}

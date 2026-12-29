@@ -1,0 +1,61 @@
+{
+  "nome": "Restaurante Bananeira",
+  "tipo": "restaurante",
+  "frase": "Comida brasileira entre árvores, com playground de madeira.",
+  "ordem": 27,
+  "oculto": false,
+  "filtros_restaurante": [
+    "kid",
+    "ar"
+  ],
+  "zona": "sul",
+  "bairro": "Morumbi",
+  "endereco": "Rua Marechal Hastimphilo de Moura, 419",
+  "horario": "Terça a quinta, 18h às 23h. Sexta, 12h às 15h e 18h às 23h. Sábado, 12h às 23h. Domingo, 12h às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "noite_dias": [
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "site": "www.bananeiramorumbi.com.br",
+  "instagram": "bananeira.morumbi",
+  "whatsapp": "(11) 98974-5781",
+  "telefone": "(11) 3542-4630",
+  "fonte_link": "https://www.bananeiramorumbi.com.br/",
+  "fonte_consultada": "dez/2026",
+  "atracoes": [
+    {
+      "titulo": "Playground de madeira",
+      "texto": "Fica ao ar livre, com ponte suspensa, escorregador e teia de cordas.",
+      "icone": "sol"
+    },
+    {
+      "titulo": "Cantinho para pintar",
+      "texto": "Um espaço coberto com desenhos, material de pintura e livros infantis.",
+      "icone": "estrela"
+    },
+    {
+      "titulo": "Monitora no almoço",
+      "texto": "Nos fins de semana e feriados, com oficinas de recreação e pintura.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Menu infantil",
+      "texto": "O restaurante tem um cardápio só para as crianças.",
+      "icone": "comida"
+    }
+  ],
+  "reserva_link": "https://go.tagme.com.br/bananeiramorumbi"
+}

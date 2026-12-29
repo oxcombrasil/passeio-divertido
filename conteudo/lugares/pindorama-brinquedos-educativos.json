@@ -1,0 +1,30 @@
+{
+  "nome": "Pindorama Brinquedos Educativos",
+  "tipo": "brinquedo",
+  "frase": "Brinquedos criativos, educativos e artesanais.",
+  "ordem": 3,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "edu"
+  ],
+  "zona": "oeste",
+  "bairro": "Vila Madalena",
+  "endereco": "Rua Purpurina, 242",
+  "horario": "Segunda a sábado, 10h às 19h",
+  "confirmar_horario": false,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "site": "pindoramabrinquedos.com.br",
+  "instagram": "pindoramabrinquedoseducativos",
+  "whatsapp": "(11) 98904-1226",
+  "telefone": "(11) 3032-7871",
+  "fonte_link": "https://pindoramabrinquedos.com.br/",
+  "fonte_consultada": "dez/2026"
+}

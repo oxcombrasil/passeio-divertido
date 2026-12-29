@@ -1,0 +1,31 @@
+{
+  "nome": "Livraria Candeeiro",
+  "tipo": "livraria",
+  "frase": "Casa centenária com café, contação de histórias e encontros literários.",
+  "ordem": 27,
+  "oculto": false,
+  "filtros_livraria": [
+    "his",
+    "caf"
+  ],
+  "desenho": "xicara",
+  "zona": "arredores",
+  "bairro": "Campinas",
+  "endereco": "Rua Dr. Vieira Bueno, 170, Cambuí",
+  "horario": "Terça a sexta, 10h às 19h. Sábado, 9h às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "site": "www.livrariacandeeiro.com.br",
+  "instagram": "livrariacandeeiro",
+  "telefone": "(19) 99631-7886",
+  "email": "contato@livrariacandeeiro.com.br",
+  "fonte_link": "https://www.livrariacandeeiro.com.br",
+  "fonte_consultada": "dez/2026"
+}

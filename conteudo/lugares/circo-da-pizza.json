@@ -1,0 +1,29 @@
+{
+  "nome": "Circo da Pizza",
+  "tipo": "restaurante",
+  "frase": "Pizza com apresentações de circo entre as mesas.",
+  "ordem": 10,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem",
+    "kid",
+    "sho"
+  ],
+  "zona": "norte",
+  "bairro": "Vila Guilherme",
+  "endereco": "Avenida Otto Baumgart, 33",
+  "horario": "Segunda a quinta, 18h às 22h30. Sexta, 18h às 23h. Sábado, 16h às 23h. Domingo, 16h às 22h30",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "circodapizza.com.br",
+  "instagram": "circodapizza"
+}

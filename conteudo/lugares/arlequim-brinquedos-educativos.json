@@ -1,0 +1,29 @@
+{
+  "nome": "Arlequim Brinquedos Educativos",
+  "tipo": "brinquedo",
+  "frase": "Brinquedos de madeira e tecido, livros e instrumentos musicais.",
+  "ordem": 9,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "edu"
+  ],
+  "zona": "leste",
+  "bairro": "Tatuapé",
+  "endereco": "Rua Serra de Japi, 1427",
+  "horario": "Segunda a sexta, 10h às 19h",
+  "confirmar_horario": false,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex"
+  ],
+  "noite": "dia",
+  "site": "www.arlequimbrinquedos.com.br",
+  "instagram": "arlequimbrinquedos",
+  "whatsapp": "(11) 99480-2077",
+  "telefone": "(11) 2671-8708",
+  "fonte_link": "https://www.arlequimbrinquedos.com.br/",
+  "fonte_consultada": "dez/2026"
+}

@@ -1,0 +1,37 @@
+{
+  "nome": "Ri Happy Divertudo, Miruna",
+  "tipo": "brinquedo",
+  "frase": "Loja com espaço de recreação para crianças de 2 a 9 anos.",
+  "ordem": 32,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "bri"
+  ],
+  "zona": "sul",
+  "bairro": "Indianópolis",
+  "endereco": "Avenida Miruna, 197",
+  "horario": "Segunda a sábado, 9h às 19h30. Domingo e feriado, 10h às 17h30",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "noite_dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "observacao": "Entrada até meia hora antes de fechar. Com 2 anos, só acompanhado.",
+  "site": "www.rihappy.com.br/divertudo/miruna",
+  "fonte_link": "https://www.rihappy.com.br/divertudo/miruna",
+  "fonte_consultada": "dez/2026"
+}

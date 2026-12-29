@@ -1,0 +1,27 @@
+{
+  "nome": "Livraria da Travessa, Alphaville",
+  "tipo": "livraria",
+  "frase": "Acervo variado, com livros para crianças e adolescentes.",
+  "ordem": 24,
+  "oculto": false,
+  "desenho": "livro",
+  "zona": "arredores",
+  "bairro": "Barueri",
+  "endereco": "Alameda Rio Negro, 111, Shopping Iguatemi Alphaville",
+  "horario": "Segunda a sábado, 10h às 22h. Domingo e feriado, 12h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.travessa.com.br",
+  "telefone": "(11) 2394-6050",
+  "fonte_link": "https://www.travessa.com.br/wpgNossasLojas.aspx",
+  "fonte_consultada": "dez/2026"
+}

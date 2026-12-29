@@ -1,0 +1,30 @@
+{
+  "nome": "Babatchu",
+  "tipo": "brinquedo",
+  "frase": "Um sobrado cheio de cantos para brincar, com oficinas, livros e café.",
+  "ordem": 1,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "edu",
+    "ofi",
+    "bri"
+  ],
+  "zona": "oeste",
+  "bairro": "Água Branca",
+  "endereco": "Rua Dona Germaine Burchard, 418",
+  "horario": "Todos os dias, 9h às 19h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "site": "www.babatchu.com.br",
+  "instagram": "babatchu",
+  "whatsapp": "(11) 96284-5341"
+}

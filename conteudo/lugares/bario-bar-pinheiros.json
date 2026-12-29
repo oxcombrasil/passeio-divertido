@@ -1,0 +1,29 @@
+{
+  "nome": "Bario Bar, Pinheiros",
+  "tipo": "restaurante",
+  "frase": "Pinball e fliperamas clássicos para jogar entre um lanche e outro.",
+  "ordem": 22,
+  "oculto": true,
+  "filtros_restaurante": [
+    "jog"
+  ],
+  "zona": "oeste",
+  "bairro": "Pinheiros",
+  "endereco": "Rua Coropé, 41",
+  "horario": "Segunda, 17h às 22h. Terça a quinta, 18h à 0h. Sexta, 18h à 1h. Sábado, 12h à 1h. Domingo, 15h às 22h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.bario.com.br",
+  "instagram": "bario_bar",
+  "fonte_link": "https://www.bario.com.br/",
+  "fonte_consultada": "dez/2026"
+}

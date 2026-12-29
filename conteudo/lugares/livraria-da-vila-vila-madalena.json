@@ -1,0 +1,32 @@
+{
+  "nome": "Livraria da Vila, Vila Madalena",
+  "tipo": "livraria",
+  "frase": "Espaço infantil, livros, jogos educativos e brinquedos.",
+  "ordem": 20,
+  "oculto": false,
+  "filtros_livraria": [
+    "can",
+    "bri"
+  ],
+  "desenho": "bloco",
+  "zona": "oeste",
+  "bairro": "Vila Madalena",
+  "endereco": "Rua Fradique Coutinho, 915",
+  "horario": "Segunda a sexta, 9h às 22h. Sábado e domingo, 10h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.livrariadavila.com.br",
+  "instagram": "livrariadavila",
+  "telefone": "(11) 3814-5811",
+  "fonte_link": "https://www.livrariadavila.com.br/institucional/lojas",
+  "fonte_consultada": "dez/2026"
+}

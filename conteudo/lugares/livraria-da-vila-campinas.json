@@ -1,0 +1,18 @@
+{
+  "nome": "Livraria da Vila, Campinas",
+  "tipo": "livraria",
+  "frase": "Para toda a família, com literatura infantil e juvenil.",
+  "ordem": 28,
+  "oculto": false,
+  "desenho": "livro",
+  "zona": "arredores",
+  "bairro": "Campinas",
+  "endereco": "Avenida Iguatemi, 777, Shopping Iguatemi Campinas",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "www.livrariadavila.com.br",
+  "instagram": "livrariadavila",
+  "telefone": "(19) 2042-4464",
+  "fonte_link": "https://www.livrariadavila.com.br/store/shopping-iguatemi-campinas-19-2042-4464-sp-13092-500/14",
+  "fonte_consultada": "dez/2026"
+}

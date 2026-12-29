@@ -1,0 +1,27 @@
+{
+  "nome": "Pé de Livro",
+  "tipo": "livraria",
+  "frase": "Literatura infantil, com lançamentos e eventos para pequenos leitores.",
+  "ordem": 5,
+  "oculto": false,
+  "filtros_livraria": [
+    "inf",
+    "his"
+  ],
+  "desenho": "livro",
+  "zona": "oeste",
+  "bairro": "Pompeia",
+  "endereco": "Rua Tucuna, 298",
+  "horario": "Terça a sábado, 10h às 18h30",
+  "confirmar_horario": true,
+  "dias": [
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "instagram": "pedelivro.livrariainfantil",
+  "telefone": "(11) 95169-2683"
+}

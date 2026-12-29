@@ -1,0 +1,28 @@
+{
+  "nome": "Livraria Miúda",
+  "tipo": "livraria",
+  "frase": "Oficinas, clubes de leitura, contação de histórias e encontros com escritores.",
+  "ordem": 4,
+  "oculto": false,
+  "filtros_livraria": [
+    "inf",
+    "his"
+  ],
+  "desenho": "balao",
+  "zona": "oeste",
+  "bairro": "Pompeia",
+  "endereco": "Rua Coronel Melo de Oliveira, 766",
+  "horario": "Segunda, 13h às 19h. Terça a sexta, 11h às 19h. Sábado, 10h às 17h",
+  "confirmar_horario": true,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "instagram": "livrariamiuda",
+  "telefone": "(11) 3871-5155"
+}

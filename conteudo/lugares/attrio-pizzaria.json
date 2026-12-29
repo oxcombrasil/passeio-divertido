@@ -1,0 +1,31 @@
+{
+  "nome": "Attrio Pizzaria",
+  "tipo": "restaurante",
+  "frase": "Pizza e massas, com uma área colorida para as crianças.",
+  "ordem": 29,
+  "oculto": false,
+  "filtros_restaurante": [
+    "kid"
+  ],
+  "zona": "leste",
+  "bairro": "Jardim Anália Franco",
+  "endereco": "Rua Eleonora Cintra, 310",
+  "horario": "Domingo a quarta, 18h à 0h. Quinta a sábado, 18h à 1h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "so_noite",
+  "site": "www.attrio.com.br",
+  "instagram": "attriopizzaria",
+  "telefone": "(11) 2673-2477",
+  "email": "contato@attrio.com.br",
+  "fonte_link": "https://www.attrio.com.br/",
+  "fonte_consultada": "dez/2026"
+}

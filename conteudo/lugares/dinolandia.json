@@ -1,0 +1,28 @@
+{
+  "nome": "Dinolândia",
+  "tipo": "restaurante",
+  "frase": "Dinossauros, personagens e shows durante a refeição.",
+  "ordem": 3,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem",
+    "kid",
+    "sho"
+  ],
+  "zona": "sul",
+  "bairro": "Interlagos",
+  "endereco": "Avenida Atlântica, 3391",
+  "horario": "Segunda, quarta, quinta e sexta, 18h às 23h. Sábado, 12h às 23h. Domingo e feriado, 12h às 22h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "seg",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "instagram": "dinolandia1",
+  "telefone": "(11) 98890-3461"
+}

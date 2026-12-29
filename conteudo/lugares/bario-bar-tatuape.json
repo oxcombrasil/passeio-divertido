@@ -1,0 +1,29 @@
+{
+  "nome": "Bario Bar, Tatuapé",
+  "tipo": "restaurante",
+  "frase": "Máquinas de pinball e fliperama de outras gerações.",
+  "ordem": 23,
+  "oculto": true,
+  "filtros_restaurante": [
+    "jog"
+  ],
+  "zona": "leste",
+  "bairro": "Tatuapé",
+  "endereco": "Rua Euclides Pacheco, 880",
+  "horario": "Segunda, 17h às 22h. Terça a quinta, 17h à 0h. Sexta, 17h à 1h. Sábado, 12h à 1h. Domingo, 15h às 22h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.bario.com.br",
+  "instagram": "bario_bar",
+  "fonte_link": "https://www.bario.com.br/",
+  "fonte_consultada": "dez/2026"
+}

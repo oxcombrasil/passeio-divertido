@@ -1,0 +1,31 @@
+{
+  "nome": "Trends Brinquedos, Eldorado",
+  "tipo": "brinquedo",
+  "frase": "Brinquedos para todas as idades, dentro do shopping.",
+  "ordem": 17,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "shp"
+  ],
+  "zona": "oeste",
+  "bairro": "Pinheiros",
+  "endereco": "Avenida Rebouças, 3970, Shopping Eldorado, 1º piso",
+  "horario": "Segunda a sábado, 10h às 22h. Domingo e feriado, 14h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.trendsbrinquedos.com.br",
+  "instagram": "trendsbrinquedos",
+  "whatsapp": "(11) 94825-0496",
+  "telefone": "(11) 3813-6533",
+  "fonte_link": "https://www.trendsbrinquedos.com.br/pagina/sobre-nos.html",
+  "fonte_consultada": "dez/2026"
+}

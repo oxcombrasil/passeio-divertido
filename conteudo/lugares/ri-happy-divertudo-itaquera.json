@@ -1,0 +1,30 @@
+{
+  "nome": "Ri Happy Divertudo, Itaquera",
+  "tipo": "brinquedo",
+  "frase": "Loja com espaço de recreação para crianças de 2 a 9 anos.",
+  "ordem": 29,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "bri",
+    "shp"
+  ],
+  "zona": "leste",
+  "bairro": "Itaquera",
+  "endereco": "Avenida José Pinheiro Borges, Shopping Metrô Itaquera",
+  "horario": "Segunda a sábado, 10h às 21h30. Domingo e feriado, 12h às 19h30",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "observacao": "Entrada até meia hora antes de fechar. Com 2 anos, só acompanhado.",
+  "site": "www.rihappy.com.br/divertudo/metro-itaquera",
+  "fonte_link": "https://www.rihappy.com.br/divertudo/metro-itaquera",
+  "fonte_consultada": "dez/2026"
+}

@@ -1,0 +1,31 @@
+{
+  "nome": "Coleciona Brinquedos, Center Norte",
+  "tipo": "brinquedo",
+  "frase": "Hot Wheels, miniaturas e personagens.",
+  "ordem": 37,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "col",
+    "shp"
+  ],
+  "zona": "norte",
+  "bairro": "Vila Guilherme",
+  "endereco": "Shopping Center Norte, loja 923",
+  "horario": "Segunda a sábado, 10h às 22h. Domingo e feriado, 14h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.coleciona.com.br",
+  "instagram": "colecionabrinquedos",
+  "telefone": "(11) 97882-8557",
+  "fonte_link": "https://www.coleciona.com.br/lojas",
+  "fonte_consultada": "dez/2026"
+}

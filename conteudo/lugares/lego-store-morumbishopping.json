@@ -1,0 +1,29 @@
+{
+  "nome": "LEGO Store MorumbiShopping",
+  "tipo": "brinquedo",
+  "frase": "Loja oficial LEGO dentro do shopping.",
+  "ordem": 26,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "shp"
+  ],
+  "zona": "sul",
+  "bairro": "Morumbi",
+  "endereco": "Avenida Roque Petroni Júnior, 1089, loja 111, MorumbiShopping",
+  "horario": "Segunda a sábado, 10h às 22h. Domingo, 14h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "www.lego.com.br/lojas",
+  "telefone": "(11) 94173-3352",
+  "fonte_link": "https://www.lego.com/pt-pt/stores/store/morumbi",
+  "fonte_consultada": "dez/2026"
+}

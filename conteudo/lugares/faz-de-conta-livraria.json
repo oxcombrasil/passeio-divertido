@@ -1,0 +1,32 @@
+{
+  "nome": "Faz de Conta Livraria",
+  "tipo": "livraria",
+  "frase": "Livros ilustrados, café e espaço de leitura.",
+  "ordem": 8,
+  "oculto": false,
+  "filtros_livraria": [
+    "inf",
+    "caf",
+    "can"
+  ],
+  "desenho": "xicara",
+  "zona": "centro",
+  "bairro": "Bixiga",
+  "endereco": "Rua Treze de Maio, 515",
+  "horario": "Terça a sábado, 9h às 18h",
+  "confirmar_horario": true,
+  "dias": [
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "site": "livrariafazdeconta.lojavirtualnuvem.com.br",
+  "instagram": "fazdecontalivraria",
+  "telefone": "(11) 2373-9006",
+  "email": "fazdecontalivraria@gmail.com",
+  "fonte_link": "https://livrariafazdeconta.lojavirtualnuvem.com.br",
+  "fonte_consultada": "dez/2026"
+}

@@ -1,0 +1,32 @@
+{
+  "nome": "Dino Restaurante, Vila Olímpia",
+  "tipo": "restaurante",
+  "frase": "Jantar entre dinossauros, com brinquedão e área para bebês.",
+  "ordem": 2,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem",
+    "kid"
+  ],
+  "zona": "sul",
+  "bairro": "Vila Olímpia",
+  "endereco": "Rua das Olimpíadas, 360, loja 105, Shopping Vila Olímpia",
+  "horario": "Todos os dias, 11h30 às 23h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "dinorestaurante.com.br",
+  "instagram": "dinorestaurante",
+  "whatsapp": "(11) 4302-6507",
+  "telefone": "(11) 4302-6507",
+  "fonte_link": "https://dinorestaurante.com.br/",
+  "fonte_consultada": "dez/2026"
+}

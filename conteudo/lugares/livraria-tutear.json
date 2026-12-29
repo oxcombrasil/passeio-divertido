@@ -1,0 +1,27 @@
+{
+  "nome": "Livraria Tutear",
+  "tipo": "livraria",
+  "frase": "Livros infantis e juvenis, cantinho de leitura e programação cultural.",
+  "ordem": 10,
+  "oculto": false,
+  "filtros_livraria": [
+    "inf",
+    "can"
+  ],
+  "desenho": "livro",
+  "zona": "oeste",
+  "bairro": "Vila Leopoldina",
+  "endereco": "Rua Tripoli, 166",
+  "horario": "Terça a sexta, 10h às 18h. Sábado, 10h às 16h",
+  "confirmar_horario": true,
+  "dias": [
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "instagram": "tutearlivraria",
+  "email": "contato@tutear.com.br"
+}

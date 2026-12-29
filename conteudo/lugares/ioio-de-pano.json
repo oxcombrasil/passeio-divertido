@@ -1,0 +1,20 @@
+{
+  "nome": "Ioiô de Pano",
+  "tipo": "brinquedo",
+  "frase": "Brinquedos de linha Montessori e Waldorf dentro do mercado.",
+  "ordem": 11,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "edu"
+  ],
+  "zona": "sul",
+  "bairro": "Santo Amaro",
+  "endereco": "Santo Mercado, Rua Ministro Roberto Cardoso Alves, 359",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "www.ioiodepano.com.br",
+  "instagram": "ioiodepano_",
+  "whatsapp": "(11) 92066-6988",
+  "fonte_link": "https://www.ioiodepano.com.br/pagina/sobre-nos.html",
+  "fonte_consultada": "dez/2026"
+}

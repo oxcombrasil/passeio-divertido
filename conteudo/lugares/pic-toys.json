@@ -1,0 +1,25 @@
+{
+  "nome": "Pic Toys",
+  "tipo": "brinquedo",
+  "frase": "Brinquedos e um showroom de playgrounds.",
+  "ordem": 23,
+  "oculto": false,
+  "zona": "norte",
+  "bairro": "Carandiru",
+  "endereco": "Avenida Zaki Narchi, 1210",
+  "horario": "Segunda a sexta, 9h às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex"
+  ],
+  "noite": "dia",
+  "site": "www.pictoys.com.br",
+  "instagram": "pictoysbrinquedos",
+  "telefone": "(11) 2283-1509",
+  "fonte_link": "https://www.pictoys.com.br/quem-somos",
+  "fonte_consultada": "dez/2026"
+}

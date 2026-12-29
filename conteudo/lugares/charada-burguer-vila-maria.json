@@ -1,0 +1,26 @@
+{
+  "nome": "Charada Burguer, Vila Maria",
+  "tipo": "restaurante",
+  "frase": "Lanches artesanais e jogos eletrônicos na mesma parada.",
+  "ordem": 16,
+  "oculto": false,
+  "filtros_restaurante": [
+    "jog"
+  ],
+  "zona": "norte",
+  "bairro": "Vila Maria",
+  "endereco": "Praça Santo Eduardo, 67",
+  "horario": "Segunda a sexta, 16h às 23h. Sábado e domingo, 12h às 23h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "charadaburguer.com.br"
+}

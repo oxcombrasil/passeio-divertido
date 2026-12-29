@@ -1,0 +1,26 @@
+{
+  "nome": "Livraria das Perdizes",
+  "tipo": "livraria",
+  "frase": "Espaço infantil com mesas e cadeiras para ler, lançamentos e eventos.",
+  "ordem": 13,
+  "oculto": false,
+  "filtros_livraria": [
+    "can"
+  ],
+  "desenho": "livro",
+  "zona": "oeste",
+  "bairro": "Perdizes",
+  "endereco": "Rua Bartira, 317",
+  "horario": "Segunda a sexta, 10h às 19h. Sábado, 10h às 14h",
+  "confirmar_horario": true,
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "instagram": "livrariadasperdizes"
+}

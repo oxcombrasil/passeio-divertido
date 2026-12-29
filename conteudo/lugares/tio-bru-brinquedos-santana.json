@@ -1,0 +1,17 @@
+{
+  "nome": "Tio Bru Brinquedos, Santana",
+  "tipo": "brinquedo",
+  "frase": "Loja de brinquedos de bairro em Santana.",
+  "ordem": 21,
+  "oculto": false,
+  "zona": "norte",
+  "bairro": "Santana",
+  "endereco": "Rua Pedro Doll, 451",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "www.tiobrubrinquedos.com.br",
+  "instagram": "tiobrubrinquedos.santana",
+  "whatsapp": "(11) 92472-9819",
+  "fonte_link": "https://www.tiobrubrinquedos.com.br/quem-somos",
+  "fonte_consultada": "dez/2026"
+}

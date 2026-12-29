@@ -1,0 +1,26 @@
+{
+  "nome": "A Banca de Livros, Arte e Cultura",
+  "tipo": "livraria",
+  "frase": "Pequena livraria de rua com literatura infantil e juvenil escolhida a dedo.",
+  "ordem": 9,
+  "oculto": false,
+  "filtros_livraria": [
+    "inf"
+  ],
+  "desenho": "livro",
+  "zona": "centro",
+  "bairro": "Higienópolis",
+  "endereco": "Rua Alagoas, 112",
+  "horario": "Terça a sábado, 10h às 16h",
+  "confirmar_horario": true,
+  "dias": [
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "instagram": "abancadelivros",
+  "telefone": "(11) 99776-5727"
+}

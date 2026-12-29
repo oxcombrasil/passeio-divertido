@@ -1,0 +1,26 @@
+{
+  "nome": "Beco Hexagonal",
+  "tipo": "restaurante",
+  "frase": "Varinhas, poções e hambúrgueres em um beco de magia.",
+  "ordem": 6,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem"
+  ],
+  "zona": "sul",
+  "bairro": "Moema",
+  "endereco": "Avenida Pavão, 577",
+  "horario": "Terça a quinta, 18h às 22h. Sexta e sábado, 18h às 23h. Domingo, 13h às 20h30",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "instagram": "becohexagonal",
+  "telefone": "(11) 99686-8025"
+}

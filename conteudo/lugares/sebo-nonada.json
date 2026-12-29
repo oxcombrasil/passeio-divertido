@@ -1,0 +1,28 @@
+{
+  "nome": "Sebo Nonada",
+  "tipo": "livraria",
+  "frase": "Sebo com sala infantil, café, quintal arborizado e parede de escalada para crianças.",
+  "ordem": 3,
+  "oculto": false,
+  "filtros_livraria": [
+    "caf",
+    "can",
+    "qui"
+  ],
+  "desenho": "arvore",
+  "zona": "oeste",
+  "bairro": "Butantã",
+  "endereco": "Rua Antônio Mariani, 253",
+  "horario": "Terça a sábado, 9h às 18h. Domingo, 13h às 18h",
+  "confirmar_horario": true,
+  "dias": [
+    "dom",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "instagram": "sebo.nonada"
+}

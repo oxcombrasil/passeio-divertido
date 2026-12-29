@@ -1,0 +1,32 @@
+{
+  "nome": "Garagem 55",
+  "tipo": "restaurante",
+  "frase": "Carros antigos, boliche e área infantil com mais de 40 atrações.",
+  "ordem": 21,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem",
+    "kid",
+    "jog"
+  ],
+  "zona": "leste",
+  "bairro": "Mooca",
+  "endereco": "Rua Borges de Figueiredo, 1098",
+  "horario": "Sexta, 17h às 23h. Sábado, 12h às 23h. Domingo, 10h às 18h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "noite_dias": [
+    "sex",
+    "sab"
+  ],
+  "site": "garagem55mooca.com.br",
+  "instagram": "garagem55mooca",
+  "whatsapp": "(11) 95041-0630",
+  "fonte_link": "https://garagem55mooca.com.br/",
+  "fonte_consultada": "dez/2026"
+}

@@ -1,0 +1,16 @@
+{
+  "nome": "LEGO Store Oscar Freire",
+  "tipo": "brinquedo",
+  "frase": "A maior loja LEGO da América Latina, com peças para montar e mosaicos.",
+  "ordem": 24,
+  "oculto": false,
+  "filtros_brinquedo": [
+    "bri"
+  ],
+  "zona": "oeste",
+  "bairro": "Jardins",
+  "endereco": "Rua Oscar Freire, 1106",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "www.lego.com.br/lojas"
+}

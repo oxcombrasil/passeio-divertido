@@ -1,0 +1,34 @@
+{
+  "nome": "Afrika Park",
+  "tipo": "restaurante",
+  "frase": "Safári com trenzinho, brinquedão de escalada e caça ao tesouro.",
+  "ordem": 5,
+  "oculto": false,
+  "filtros_restaurante": [
+    "tem",
+    "kid",
+    "sho"
+  ],
+  "zona": "norte",
+  "bairro": "Tucuruvi",
+  "endereco": "Avenida Nova Cantareira, 2200, TriMais Places",
+  "horario": "Segunda a sábado, 12h às 22h. Domingo, 12h às 20h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia_e_noite",
+  "site": "afrikapark.com.br",
+  "instagram": "afrika.park",
+  "whatsapp": "(11) 96429-0977",
+  "telefone": "(11) 96429-0977",
+  "email": "comercial@afrikapark.com.br",
+  "fonte_link": "https://afrikapark.com.br/",
+  "fonte_consultada": "dez/2026"
+}

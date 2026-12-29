@@ -1,0 +1,18 @@
+{
+  "nome": "Livraria da Vila, Guarulhos",
+  "tipo": "livraria",
+  "frase": "Livros para todas as idades, com literatura infantil e juvenil.",
+  "ordem": 23,
+  "oculto": false,
+  "desenho": "livro",
+  "zona": "arredores",
+  "bairro": "Guarulhos",
+  "endereco": "Avenida Bartolomeu de Carlos, 401, Parque Shopping Maia",
+  "confirmar_horario": false,
+  "noite": "dia",
+  "site": "www.livrariadavila.com.br",
+  "instagram": "livrariadavila",
+  "telefone": "(11) 4200-1361",
+  "fonte_link": "https://www.livrariadavila.com.br/store/parque-shopping-maia-11-4200-1361-sp-07097-420/9",
+  "fonte_consultada": "dez/2026"
+}
