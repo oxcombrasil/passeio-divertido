@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Passeio Divertido São Paulo</title>
-<meta name="claude:search" content="Guia com filtro de passeios infantis em São Paulo. A pessoa escolhe zona, dia ou noite, data, idade das crianças e gasto total, e vê passeios em cartões com foto divididos por tema. Visual claro de site de viagem, com foto grande em carrossel no topo. Buscador de programas com crianças.">
+<meta name="claude:search" content="Guia com filtro de passeios infantis em São Paulo. A pessoa escolhe zona ou arredores, dia ou noite, data, idade das crianças e gasto total, e vê passeios em cartões com foto divididos por tema. Visual claro de site de viagem, com foto grande em carrossel no topo. Buscador de programas com crianças.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap">
 <style>
 :root{color-scheme:light;--bg:#fff;--ink:#141d2e;--soft:#565e6c;--faixa:#f4f3ee;--line:#d9d9d3;--bt:#1d2f22;--btx:#fff;--vidro:#efebe2e8;--vt:#1b231d}
@@ -83,7 +83,7 @@ footer{background:var(--faixa);padding-block:34px;font-size:15px;color:var(--sof
 <button class="ok">Mostrar passeios</button></form></div>
 <div class="fx" id="resultados"><div class="w"><div><h1 id="conta" aria-live="polite"></h1><p id="resumo"></p></div><button class="lk" id="limpar" type="button">Limpar filtros</button><button class="lk" id="salvos" type="button"></button></div></div>
 <main class="w"><p id="aviso"></p><div id="blocos"></div></main>
-<footer><div class="w"><h3>Sobre este website</h3><p>Os <span id="total"></span> passeios são reais e foram pesquisados em 27 de dezembro de 2026. Preços e horários vêm da fonte indicada em cada um e podem mudar, então confirme antes de sair. Quando a fonte não informa a idade, a faixa é uma sugestão nossa.</p><p id="notafoto"></p><details><summary>Créditos das fotos</summary><ul id="cred"></ul></details></div></footer>
+<footer><div class="w"><h3>Sobre este website</h3><p>Os <span id="total"></span> passeios são reais e foram pesquisados em 27 e 28 de dezembro de 2026. Preços e horários vêm da fonte indicada em cada um e podem mudar, então confirme antes de sair. Quando a fonte não informa a idade, a faixa é uma sugestão nossa.</p><p id="notafoto"></p><details><summary>Créditos das fotos</summary><ul id="cred"></ul></details></div></footer>
 <dialog id="dlg" aria-labelledby="dn"><button class="ro" id="fecha" type="button" aria-label="Fechar"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="det"></div></dialog>
 <script src="passeios.js"></script><script src="fotos.js"></script>
 <script>
@@ -92,7 +92,7 @@ const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#
 const ic=d=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 const PINO=ic('<path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/>'),SETA=ic('<path d="M5 12h14M13 6l6 6-6 6"/>'),CORA=ic('<path d="M12 20.500 4 12.600A5 5 0 0 1 12 6.600a5 5 0 0 1 8 6z"/>'),SOL=ic('<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>'),LUA=ic('<path d="M20 14A8 8 0 1 1 10 4a7 7 0 0 0 10 10z"/>'),RIR=ic('<circle cx="12" cy="12" r="9"/><path d="M8 14c2 3 6 3 8 0M9 9v.5M15 9v.5"/>');
 const TIQ=ic('<path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4zM14 7v10"/>');
-const ZN={norte:'Zona Norte',sul:'Zona Sul',oeste:'Zona Oeste',centro:'Centro',leste:'Zona Leste'};
+const ZN={norte:'Zona Norte',sul:'Zona Sul',oeste:'Zona Oeste',centro:'Centro',leste:'Zona Leste',arredores:'Arredores'};
 const TEMAS=[['ar','Parques para correr e gastar energia','Gramado, parquinho, trilha e água. Leve lanche, protetor e uma troca de roupa.'],['museu','Museus que as crianças curtem','Ciência, futebol, palavras e planetas. Boa parte tem um dia de entrada grátis.'],['bicho','Bichos e plantas de perto','De cobras a tubarões, para quem adora perguntar o nome de tudo.'],['show','Brinquedos, circo e histórias','Para pular, dar risada e ouvir uma boa história.'],['ferias','Só nestas férias','Programação com data para acabar. Veja o período antes de combinar.']];
 const DEST=[['Parque Ibirapuera','Um dia inteiro no Ibirapuera'],['Museu Catavento','Ciência para pôr a mão'],['Museu do Ipiranga','Um palácio para explorar'],['Jardim Botânico','Verde por todos os lados'],['Museu do Futebol','Para quem vive com a bola']];
 const DIA=['domingo','segunda','terça','quarta','quinta','sexta','sábado'],DIAS=['aos domingos','às segundas','às terças','às quartas','às quintas','às sextas','aos sábados'];
@@ -103,7 +103,7 @@ const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+Stri
 const dt=s=>{const[a,m,d]=s.split('-');return new Date(a,m-1,d)},mais=n=>{const d=new Date();d.setDate(d.getDate()+n);return iso(d)},prox=w=>mais((w-new Date().getDay()+7)%7);
 const rs=v=>v===0?'Grátis':'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2});
 const crianca=(p,i)=>p.c?(p.c.find(f=>i<=f[0])||[0,p.a])[1]:p.a;
-const cheio=(p,s)=>Math.round((p.a*s.ad+s.i.reduce((t,i)=>t+crianca(p,i),0))*100)/100;
+const cheio=(p,s)=>p.gp?p.gp:Math.round((p.a*s.ad+s.i.reduce((t,i)=>t+crianca(p,i),0))*100)/100;
 const gratisEm=(p,d)=>(p.g||[]).includes(d.getDay())||(p.g1&&d.getDay()===0&&d.getDate()<=7);
 const custo=(p,s)=>s.q&&gratisEm(p,dt(s.q))?0:cheio(p,s);
 const foto=p=>`img/${FOTOS[p.im]?.arq||p.im+'.jpg'}`;
@@ -124,8 +124,15 @@ const selo=p=>{const v=custo(p,S);return v===0?(p.extra?'Entrada grátis':'Grát
 const heart=p=>`<button class="ro sv" type="button" data-sal="${esc(p.n)}" aria-pressed="${sal.includes(p.n)}" aria-label="Salvar ${esc(p.n)}">${CORA}</button>`;
 const cartao=p=>`<article class="cd"><img src="${foto(p)}" alt="" loading="lazy"><button class="ab" type="button" data-ver="${esc(p.n)}"><h3>${esc(p.n)}</h3><span>${PINO}${esc(p.b)}</span><span>${RIR}${idade(p)}</span>${!S.q&&p.g&&cheio(p,S)?`<span>${TIQ}Grátis ${p.g.map(x=>DIAS[x]).join(' e ')}</span>`:''}</button><span class="tg">${selo(p)}</span><span class="ro" aria-hidden="true">${SETA}</span>${heart(p)}</article>`;
 
+const contato=p=>{const num=t=>t.replace(/\D/g,''),l=[];
+  if(p.ig)l.push(`Instagram: <a href="https://www.instagram.com/${esc(p.ig)}/">@${esc(p.ig)}</a>`);
+  if(p.s)l.push(`Site: <a href="https://${esc(p.s)}">${esc(p.s.replace(/^www\./,'').replace(/\/$/,''))}</a>`);
+  if(p.wa)l.push(`WhatsApp: <a href="https://wa.me/55${num(p.wa)}">${esc(p.wa)}</a>`);
+  if(p.tel)l.push(`Telefone: <a href="tel:${/^0800/.test(p.tel)?num(p.tel):'+55'+num(p.tel)}">${esc(p.tel)}</a>`);
+  if(p.em)l.push(`E-mail: <a href="mailto:${esc(p.em)}">${esc(p.em)}</a>`);
+  return l.length?`<dt>Redes e contato</dt><dd>${l.join('<br>')}</dd>`:''};
 function abre(n){const p=PASSEIOS.find(x=>x.n===n),g=(p.g||[]).map(x=>DIAS[x]).join(' e ');
-  $('det').innerHTML=`<img src="${foto(p)}" alt=""><div class="dt"><h2 id="dn">${esc(p.n)}</h2><p style="margin-top:10px">${esc(p.x)}</p><dl><dt>Horário</dt><dd>${esc(p.h)}${p.conf?'. Confirme antes de ir.':''}</dd><dt>Endereço</dt><dd>${esc(p.e)}. <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.n+' São Paulo')}">Ver no Google Maps</a></dd><dt>Entradas</dt><dd>${p.a===0&&!p.c?'Gratuitas.':`${rs(cheio(p,S))} no total. Adulto: ${rs(p.a)}. ${S.i.map(i=>`Criança, ${anos(i)}: ${rs(crianca(p,i))}`).join('. ')}.`}${g?` Grátis ${g}.`:''} ${esc(p.k||'')}</dd><dt>Idade</dt><dd>${idade(p)}</dd><dt>Fonte</dt><dd><a href="${esc(p.l)}">${esc(p.f)}</a>, ${p.u==='sem data'?'página sem data':'atualizada em '+p.u}</dd></dl></div>`;$('dlg').showModal();$('dlg').scrollTop=0}
+  $('det').innerHTML=`<img src="${foto(p)}" alt=""><div class="dt"><h2 id="dn">${esc(p.n)}</h2><p style="margin-top:10px">${esc(p.x)}</p><dl><dt>Horário</dt><dd>${esc(p.h)}${p.conf?'. Confirme antes de ir.':''}</dd><dt>Endereço</dt><dd>${esc(p.e)}. <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.n+(p.z==='arredores'?', '+p.e+', SP':' São Paulo'))}">Ver no Google Maps</a></dd><dt>Entradas</dt><dd>${p.gp?`${rs(p.gp)} no total.`:p.a===0&&!p.c?'Gratuitas.':`${rs(cheio(p,S))} no total. Adulto: ${rs(p.a)}. ${S.i.map(i=>`Criança, ${anos(i)}: ${rs(crianca(p,i))}`).join('. ')}.`}${g?` Grátis ${g}.`:''} ${esc(p.k||'')}</dd><dt>Idade</dt><dd>${idade(p)}</dd>${contato(p)}<dt>Fonte</dt><dd><a href="${esc(p.l)}">${esc(p.f)}</a>, ${p.u==='sem data'?'página sem data':'atualizada em '+p.u}</dd></dl></div>`;$('dlg').showModal();$('dlg').scrollTop=0}
 
 function pop(){$('pop').innerHTML=`<div class="li"><span>Adultos</span><button type="button" data-ad="-1" aria-label="Menos adultos">−</button><b>${S.ad}</b><button type="button" data-ad="1" aria-label="Mais adultos">+</button></div>`+S.i.map((i,k)=>`<div class="li"><span>${S.i.length>1?`Criança ${k+1}`:'Criança'}</span><button type="button" data-k="${k}" data-v="-1" aria-label="Diminuir idade">−</button><b>${anos(i)}</b><button type="button" data-k="${k}" data-v="1" aria-label="Aumentar idade">+</button></div>`).join('')+`<div class="li">${S.i.length<4?'<button type="button" class="lk" style="width:auto;border-radius:99px;font-size:15px" data-nova>Mais uma</button>':''}${S.i.length>1?'<button type="button" class="lk" style="width:auto;border-radius:99px;font-size:15px" data-tira>Tirar última</button>':''}</div>`}
 
@@ -140,21 +147,21 @@ function desenha(){
   $('gasto').innerHTML=vs.map(v=>`<option value="${v}" ${v===S.r?'selected':''}>${v===null?'Qualquer valor':v===0?'Só grátis':'Até R$ '+v}</option>`).join('');$('lugar').value=S.l;
   const l=soSal?PASSEIOS.filter(p=>sal.includes(p.n)):acha(S),n=l.length;
   $('conta').textContent=n===0?(soSal?'Nada salvo ainda':'Nenhum passeio encontrado'):soSal?(n===1?'1 passeio salvo':n+' passeios salvos'):n===1?'1 passeio para vocês':n+' passeios para vocês';
-  $('resumo').textContent=[ZN[S.z]||'São Paulo inteira',S.i.map(anos).join(' e '),S.r===null?'qualquer valor':S.r===0?'só grátis':'até R$ '+S.r+' no total',S.q?quando(S.q):'qualquer dia',S.t==='noite'?'aberto depois das 19h':'',S.l==='coberto'?'coberto':S.l==='ar'?'ar livre':''].filter(Boolean).join(', ');
+  $('resumo').textContent=[ZN[S.z]||'São Paulo e arredores',S.i.map(anos).join(' e '),S.r===null?'qualquer valor':S.r===0?'só grátis':'até R$ '+S.r+' no total',S.q?quando(S.q):'qualquer dia',S.t==='noite'?'aberto depois das 19h':'',S.l==='coberto'?'coberto':S.l==='ar'?'ar livre':''].filter(Boolean).join(', ');
   $('salvos').textContent=soSal?'Voltar à busca':`Salvos (${sal.length})`;$('salvos').setAttribute('aria-pressed',soSal);
   $('aviso').textContent=S.q&&/12-(24|25|31)|01-(01|25)/.test(S.q.slice(5))?'Esta data é feriado ou véspera. Muitos lugares fecham ou mudam o horário, então confirme antes de sair.':'';
   let h2=TEMAS.map(([t,a,b])=>{const c=l.filter(p=>p.tm===t).sort((x,y)=>(x.conf||0)-(y.conf||0));return c.length?`<section class="bl"><div class="tx"><h2>${a}</h2><p>${b}</p></div><div class="gd">${c.map(cartao).join('')}</div></section>`:''}).join('');
-  if(!soSal&&n<3){const op=[['São Paulo inteira',{z:'todas'}],['Qualquer dia',{q:''}],['Qualquer valor',{r:null}],['De dia',{t:'dia'}],['Qualquer lugar',{l:''}]].map(([t,m])=>[t,m,acha({...S,...m}).length]).filter(o=>o[2]>n);
+  if(!soSal&&n<3){const op=[['São Paulo e arredores',{z:'todas'}],['Qualquer dia',{q:''}],['Qualquer valor',{r:null}],['De dia',{t:'dia'}],['Qualquer lugar',{l:''}]].map(([t,m])=>[t,m,acha({...S,...m}).length]).filter(o=>o[2]>n);
     h2+=`<div class="vz"><h2>${n?'Quer mais opções?':'Vamos afrouxar a busca'}</h2><div>${op.length?op.map(o=>`<button class="lk" type="button" data-m='${JSON.stringify(o[1])}'>${o[0]} (${o[2]})</button>`).join(''):'<button class="lk" type="button" data-limpa>Limpar filtros</button>'}</div></div>`}
   else if(soSal&&!n)h2='<div class="vz"><h2>Toque no coração de um passeio para guardar aqui</h2></div>';
   $('blocos').innerHTML=h2;if(f)document.querySelector(`[data-f="${f}"]`)?.focus({preventScroll:true});guarda('pd-filtros',S)}
 const muda=m=>{S={...S,...m};soSal=false;desenha()};
 
-const BAIRROS={oeste:'pinheiros|butanta|perdizes|pompeia|lapa|vila madalena|pacaembu|barra funda|agua branca|morumbi|jardins',leste:'tatuape|itaquera|mooca|penha|analia franco|vila formosa|sao miguel|belem',sul:'ibirapuera|vila mariana|moema|ipiranga|santo amaro|interlagos|saude|jabaquara|campo belo|brooklin',norte:'santana|tucuruvi|casa verde|horto|jaragua|carandiru|pirituba|vila maria',centro:'paulista|liberdade|aclimacao|bela vista|republica|consolacao'};
+const BAIRROS={oeste:'pinheiros|butanta|perdizes|pompeia|lapa|vila madalena|pacaembu|barra funda|agua branca|morumbi|jardins',leste:'tatuape|itaquera|mooca|penha|analia franco|vila formosa|sao miguel|belem',sul:'ibirapuera|vila mariana|moema|ipiranga|santo amaro|interlagos|saude|jabaquara|campo belo|brooklin',norte:'santana|tucuruvi|casa verde|horto|jaragua|carandiru|pirituba|vila maria',centro:'paulista|liberdade|aclimacao|bela vista|republica|consolacao',arredores:'cotia|embu|jundiai|itu|santos|vinhedo|guararema|sao roque|atibaia|holambra|campinas|santo andre|paranapiacaba|sao bernardo|parnaiba|interior|bate e volta'};
 function entende(t){
   const s=t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),m={};
   for(const[z,r]of Object.entries(BAIRROS))if(new RegExp('\\b('+r+')\\b').test(s)){m.z=z;break}
-  const z=s.match(/\b(norte|sul|leste|oeste|centro)\b/);if(z)m.z=z[1];else if(/todas as zonas|cidade toda|qualquer (zona|lugar|regiao)/.test(s))m.z='todas';
+  const z=s.match(/\b(norte|sul|leste|oeste|centro|arredores)\b/);if(z)m.z=z[1];else if(/todas as zonas|cidade toda|qualquer (zona|lugar|regiao)/.test(s))m.z='todas';
   const v=s.match(/(?:ate|r\$|maximo(?: de)?)\s*(?:r\$)?\s*(\d+)(?!\d|\s*(?:anos?|meses|e\s*\d+\s*anos))/)||s.match(/(\d+)\s*reais/);
   if(/gratis|gratuit|de graca/.test(s))m.r=0;else if(/sem limite|qualquer valor/.test(s))m.r=null;else if(v)m.r=+v[1];
   const id=s.match(/(\d+(?:\s*(?:,|e)\s*\d+)*)\s*anos?/);if(id){const a=id[1].match(/\d+/g).map(Number).filter(n=>n<15).slice(0,4);if(a.length)m.i=a}
@@ -185,7 +192,7 @@ $('limpar').onclick=()=>{$('frase').value='';muda({...PADRAO})};$('salvos').oncl
 $('fecha').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 $('total').textContent=PASSEIOS.length;$('notafoto').textContent=NOTA_FOTOS;
 $('cred').innerHTML=[...new Map(Object.values(FOTOS).map(f=>[f.url,f])).values()].map(f=>`<li><a href="${esc(f.url)}">${esc(f.titulo)}</a>, ${esc(f.autor)}, ${esc(f.lic)}</li>`).join('');
-function rota(){const m=location.hash.match(/^#(todas|norte|sul|leste|oeste|centro)-(\d+)-(\d+|livre)$/);if(!m)return false;S={...PADRAO,z:m[1],i:[Math.min(14,+m[2])],r:m[3]==='livre'?null:+m[3]};soSal=false;desenha();$('resultados').scrollIntoView();return true}
+function rota(){const m=location.hash.match(/^#(todas|norte|sul|leste|oeste|centro|arredores)-(\d+)-(\d+|livre)$/);if(!m)return false;S={...PADRAO,z:m[1],i:[Math.min(14,+m[2])],r:m[3]==='livre'?null:+m[3]};soSal=false;desenha();$('resultados').scrollIntoView();return true}
 addEventListener('hashchange',rota);
 function comeca(v){sal=pega('cp-salvos')||[];const f=v?.S||pega('pd-filtros');if(f&&Array.isArray(f.i)&&f.i.length)S={...PADRAO,...f};if(S.q&&S.q<mais(0))S.q='';if(v?.frase)$('frase').value=v.frase;if(v||!rota())desenha()}
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,frase:$('frase').value}));hot?.ready?hot.ready(comeca):comeca(hot?.data);
