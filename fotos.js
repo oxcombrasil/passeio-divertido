@@ -1,4 +1,4 @@
-/* Arquivo gerado por scripts/gerar.mjs. Não edite aqui: mude em conteudo/ ou no painel em /admin/. */
+/* Arquivo gerado por scripts/gerar.mjs. Não edite aqui: mude em conteudo/ ou pelo painel em /admin/. */
 const NOTA_FOTOS="Quase todas as fotos são ilustrativas e não mostram os lugares citados.";
 const FOTOS={
 "museu-do-futebol":{"titulo":"Football","autor":"Tyler Yeo","url":"https://www.flickr.com/photos/tylermyeo/5199176410","lic":"CC BY 2.0"},
