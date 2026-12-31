@@ -37,14 +37,15 @@ if(P){
   const avs=()=>{const h=AV.detalhe(P.n);$('avs').hidden=!h;$('avs').innerHTML=h};avs();document.addEventListener('avaliacoes',avs);
 }
 
-// Quadro oficial do Instagram: só carrega quando a pessoa toca. O botão "Abrir no Instagram" fica sempre na página
-if($('igb'))$('igb').onclick=()=>{
+// Quadro oficial do Instagram: carrega sozinho quando a pessoa chega perto da seção ao rolar. O botão "Abrir no Instagram" fica sempre na página
+if($('igq'))new IntersectionObserver((v,o)=>{
+  if(!v.some(e=>e.isIntersecting))return;o.disconnect();
   const q=$('igq'),w=Math.round(q.clientWidth),f=document.createElement('iframe');let ok=false;
   f.scrolling='no';f.title=`Publicações de @${q.dataset.ig} no Instagram`;f.style.height=Math.round(195+w*2/3)+'px';
   f.src=`https://www.instagram.com/${q.dataset.ig}/embed/?cr=1&v=14&wp=${w}`;
-  const falhou=()=>{if(ok)return;ok=true;q.remove();$('igm').textContent='Não foi possível carregar as publicações aqui. Toque em "Abrir no Instagram".'};
+  const falhou=()=>{if(ok)return;ok=true;q.remove();document.querySelector('.igr')?.remove();$('igm').textContent='Não foi possível carregar as publicações aqui. Toque em "Abrir no Instagram".'};
   addEventListener('securitypolicyviolation',e=>{if(/instagram/.test(e.blockedURI))falhou()});
   addEventListener('message',e=>{if(e.source!==f.contentWindow||e.origin!=='https://www.instagram.com')return;ok=true;
     try{const d=JSON.parse(e.data),h=d.type==='MEASURE'&&+d.details.height;if(h>100&&h<1500)f.style.height=h+2+'px'}catch{}});
-  setTimeout(falhou,10000);q.replaceChildren(f)};
+  setTimeout(falhou,10000);q.replaceChildren(f)},{rootMargin:'500px 0px'}).observe($('igq'));
 }
