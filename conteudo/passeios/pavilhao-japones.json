@@ -1,0 +1,133 @@
+{
+  "ordem": 27,
+  "nome": "Pavilhão Japonês",
+  "frase": "Casa japonesa com jardim e um lago cheio de carpas coloridas, dentro do Ibirapuera.",
+  "tema": "museu",
+  "tambem": [
+    "ar"
+  ],
+  "oculto": false,
+  "fotos": [
+    {
+      "arquivo": "/img/pavilhao-japones.jpg",
+      "legenda": "Entrada do Pavilhão Japonês",
+      "do_lugar": true,
+      "autor": "Custa Martins",
+      "licenca": "licença Unsplash",
+      "link": "https://unsplash.com/photos/KcRwq0ooG1w"
+    },
+    {
+      "arquivo": "/img/pavilhao-japones-2.jpg",
+      "legenda": "Pinheiro podado no jardim do Pavilhão Japonês",
+      "do_lugar": true,
+      "autor": "Denis Santos",
+      "licenca": "licença Unsplash",
+      "link": "https://unsplash.com/photos/Zvpvwl7g-dY"
+    },
+    {
+      "arquivo": "/img/parque-ibirapuera-6.jpg",
+      "legenda": "A ponte sobre o lago do Parque Ibirapuera",
+      "do_lugar": true,
+      "autor": "danilo.alvesd",
+      "licenca": "licença Unsplash",
+      "link": "https://unsplash.com/photos/Hkmnur6K530"
+    }
+  ],
+  "zona": "sul",
+  "bairro": "Vila Mariana",
+  "endereco": "Parque Ibirapuera, portão 10, Av. Pedro Álvares Cabral, s/n",
+  "lugar": "misto",
+  "idade_min": 0,
+  "idade_max": 14,
+  "horario": "Quinta a domingo e feriados, 10h às 17h",
+  "confirmar_horario": false,
+  "dias": [
+    "dom",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "datas_fechado": [
+    "31/12",
+    "01/01",
+    "02/01",
+    "03/01"
+  ],
+  "noite": "dia",
+  "preco_adulto": 20,
+  "precos_crianca": [
+    {
+      "ate": 4,
+      "preco": 0
+    },
+    {
+      "ate": 12,
+      "preco": 10
+    }
+  ],
+  "extras_pagos": false,
+  "dias_gratis": [
+    "qui"
+  ],
+  "primeiro_domingo_gratis": false,
+  "observacao": "O pacote família, para até 4 pessoas, custa R$ 50. Estudante com carteirinha e quem tem 60 anos ou mais pagam R$ 10.",
+  "site": "bunkyo.org.br/br/pavilhao-japones",
+  "instagram": "pavilhao_japones",
+  "telefone": "(11) 99538-1927",
+  "email": "pavilhao@bunkyo.org.br",
+  "fonte_nome": "Bunkyo",
+  "fonte_link": "https://bunkyo.org.br/br/pavilhao-japones/",
+  "fonte_consultada": "dez/2026",
+  "fonte_incompleta": false,
+  "sobre": "O Pavilhão Japonês foi um presente do governo do Japão e da comunidade japonesa para os 400 anos de São Paulo, em 1954. As peças vieram desmontadas do Japão, e o projeto se inspira no Palácio Katsura, de Quioto.\nPara as crianças, é como entrar em outro país sem sair do Ibirapuera: portas de correr, sala de chá com tatame, jardim de pinheiros e o lago das carpas.\nDá para juntar com o parque no mesmo dia. O pavilhão passou por reforma e reabriu em abril de 2026, com jardins refeitos e o lago renovado.",
+  "atracoes": [
+    {
+      "titulo": "Lago das carpas",
+      "texto": "São cerca de 320 nishikigoi, as carpas coloridas, em um lago de 100 mil litros. Desafie a criança a achar a mais colorida.",
+      "icone": "bicho"
+    },
+    {
+      "titulo": "Sala da cerimônia do chá",
+      "texto": "Tem tatame no chão, restaurado em 2026.",
+      "icone": "casa"
+    },
+    {
+      "titulo": "Salão de exposição",
+      "texto": "Peças originais e réplicas de tesouros do Japão.",
+      "icone": "foto"
+    },
+    {
+      "titulo": "Jardins",
+      "texto": "Pinheiros podados e bancos de madeira para descansar.",
+      "icone": "sol"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Recesso até 6 de janeiro",
+      "texto": "O pavilhão reabre em 7 de janeiro de 2027, uma quinta, dia de entrada grátis.",
+      "icone": "calendario",
+      "link": "https://bunkyo.org.br/br/2026/12/recesso-pavilhao-2026/"
+    },
+    {
+      "titulo": "Quem paga menos",
+      "texto": "Até 4 anos não paga, e de 5 a 12 custa R$ 10. Às quintas, ninguém paga.",
+      "icone": "ingresso"
+    },
+    {
+      "titulo": "Perto do lago, de mãos dadas",
+      "texto": "Com os pequenos, fique por perto na hora de ver as carpas.",
+      "icone": "crianca"
+    }
+  ],
+  "como_chegar": {
+    "transporte": "A estação AACD-Servidor, da Linha 5-Lilás, fica a cerca de 1 km.",
+    "carro": "Entre pelo portão 10 do parque. O pavilhão fica perto do Planetário e do Museu Afro Brasil.",
+    "estacionamento": "O parque tem estacionamento no portão 3, na Av. Pedro Álvares Cabral, e no portão 7, na Av. República do Líbano."
+  },
+  "proximos": [
+    "parque-ibirapuera",
+    "planetario-do-ibirapuera",
+    "japan-house"
+  ]
+}

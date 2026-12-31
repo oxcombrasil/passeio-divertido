@@ -7,10 +7,67 @@
   "fotos": [
     {
       "arquivo": "/img/parque-ibirapuera.jpg",
-      "titulo": "IMG_0284",
-      "autor": "Adam",
-      "licenca": "CC BY 2.0",
-      "link": "https://www.flickr.com/photos/adpal80/65780966/"
+      "legenda": "O lago do Ibirapuera com o Obelisco ao fundo",
+      "do_lugar": true,
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
+    },
+    {
+      "arquivo": "/img/parque-ibirapuera-2.jpg",
+      "legenda": "Gente na ponte sobre o lago",
+      "do_lugar": true,
+      "autor": "Andre Moura",
+      "licenca": "licença Pexels",
+      "link": "https://www.pexels.com/photo/37594353/"
+    },
+    {
+      "arquivo": "/img/pavilhao-japones.jpg",
+      "legenda": "Entrada do Pavilhão Japonês",
+      "do_lugar": true,
+      "autor": "Custa Martins",
+      "licenca": "licença Unsplash",
+      "link": "https://unsplash.com/photos/KcRwq0ooG1w"
+    },
+    {
+      "arquivo": "/img/parque-ibirapuera-3.jpg",
+      "legenda": "O parque e o Obelisco vistos do alto, no fim da tarde",
+      "do_lugar": true,
+      "autor": "Aurelio J",
+      "licenca": "licença Unsplash",
+      "link": "https://unsplash.com/photos/av8JQZmSrEI"
+    },
+    {
+      "arquivo": "/img/pavilhao-japones-2.jpg",
+      "legenda": "Pinheiro podado no jardim do Pavilhão Japonês",
+      "do_lugar": true,
+      "autor": "Denis Santos",
+      "licenca": "licença Unsplash",
+      "link": "https://unsplash.com/photos/Zvpvwl7g-dY"
+    },
+    {
+      "arquivo": "/img/parque-ibirapuera-4.jpg",
+      "legenda": "As fontes do lago",
+      "do_lugar": true,
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
+    },
+    {
+      "arquivo": "/img/parque-ibirapuera-6.jpg",
+      "legenda": "A ponte sobre o lago do Parque Ibirapuera",
+      "do_lugar": true,
+      "autor": "danilo.alvesd",
+      "licenca": "licença Unsplash",
+      "link": "https://unsplash.com/photos/Hkmnur6K530"
+    },
+    {
+      "arquivo": "/img/parque-ibirapuera-5.jpg",
+      "legenda": "Banco na beira do lago",
+      "do_lugar": true,
+      "autor": "Ariyan",
+      "licenca": "licença Pexels",
+      "link": "https://www.pexels.com/photo/34161929/"
     }
   ],
   "zona": "sul",
@@ -59,6 +116,11 @@
       "icone": "foto"
     },
     {
+      "titulo": "Pavilhão Japonês",
+      "texto": "Uma casa em estilo japonês, com jardim e um lago com cerca de 320 carpas coloridas. O ingresso é à parte, e às quintas é grátis.",
+      "icone": "casa"
+    },
+    {
       "titulo": "Lago e gramados",
       "texto": "Decks à beira da água, a Ponte de Ferro e espaço de sobra para correr e estender a toalha.",
       "icone": "sol"
@@ -95,5 +157,10 @@
   "como_chegar": {
     "carro": "Os estacionamentos ficam no portão 3, na Av. Pedro Álvares Cabral, e no portão 7, na Av. República do Líbano.",
     "estacionamento": "No portão 3, de segunda a quinta, custa R$ 25 por até 3 horas. De sexta a domingo e em feriado, R$ 30 até as 19h30. No portão 7, R$ 33 por até 3 horas e R$ 50 de sexta a domingo."
-  }
+  },
+  "proximos": [
+    "pavilhao-japones",
+    "planetario-do-ibirapuera",
+    "ferias-no-mam"
+  ]
 }
