@@ -37,7 +37,9 @@ header{position:absolute;z-index:3;inset:0 0 auto;padding:18px clamp(16px,2.4vw,
 .cp{flex:1;display:flex;align-items:center;gap:12px;text-align:left;min-height:64px;padding:6px 14px;border:0;border-radius:18px;background:none;position:relative}
 .cp+.cp::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:1px;background:color-mix(in srgb,var(--vt) 18%,transparent)}
 .cp span{display:block;font-size:14px;line-height:1.3}.cp b{display:block;font-size:14.4px;line-height:1.3;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#ct0{flex-grow:1.9}#cq{flex-grow:1.15}.cp>div{flex:1}.cp[aria-expanded=true]{background:var(--bg);color:var(--ink)}
+.cp>div{flex:1}.cp[aria-expanded=true]{background:var(--bg);color:var(--ink)}
+/* No computador, cada campo tem a largura do que está escrito nele e a barra encolhe junto */
+@media(min-width:981px){.bar{width:fit-content;max-width:min(1200px,calc(100% - 48px))}.cp{flex:0 1 auto;min-width:104px;padding-inline:20px}}
 @media(min-width:981px) and (max-width:1160px){.cp b{font-size:13.1px;letter-spacing:-.025em}}
 @media(hover:hover){.cp:hover{background:color-mix(in srgb,var(--vt) 8%,transparent)}.cp[aria-expanded=true]:hover{background:var(--bg)}.lk:not([aria-pressed=true]):hover{background:var(--faixa)}}
 
