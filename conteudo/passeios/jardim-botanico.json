@@ -6,11 +6,12 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/jardim-botanico.jpg",
-      "titulo": "Untitled",
-      "autor": "Jeremy Rebelka",
-      "licenca": "CC BY 2.0",
-      "link": "https://www.flickr.com/photos/jeremyrebelka/3560237873/"
+      "arquivo": "/img/jardim-botanico-estufas.jpg",
+      "titulo": "As estufas e o espelho d'água do Jardim Botânico de São Paulo",
+      "autor": "Andre Machado",
+      "licenca": "licença Unsplash",
+      "link": "https://unsplash.com/photos/oc9RipEQDZU",
+      "do_lugar": true
     }
   ],
   "zona": "sul",
