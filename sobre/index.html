@@ -13,6 +13,12 @@
 .txt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,90px);padding-block:clamp(40px,5vw,72px)}.txt section{padding:0;border:0}.txt p{font-size:18px;max-width:54ch}.txt p+p{margin-top:14px}
 @media(max-width:800px){.obra .w,.txt{grid-template-columns:minmax(0,1fr)}.obra .w{gap:0}.obra .tx{padding-bottom:8px}.obra p{font-size:18px}}
 @media(max-width:700px){.bts .bt{width:100%}}
+.div{background:var(--faixa)}.div .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px);padding-block:clamp(40px,5vw,72px);align-items:start}.div p{font-size:18px;max-width:46ch}.div p+p{margin-top:14px}
+#ev{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;background:var(--bg);border-radius:24px;padding:clamp(20px,3vw,36px)}#ev[hidden]{display:none}#ev>*{grid-column:1/-1}#ev .m{grid-column:auto}
+#ev label{display:block;font-weight:600;font-size:15px}#ev input,#ev textarea{display:block;width:100%;margin-top:6px;padding:12px 14px;min-height:50px;border:1px solid #858b95;border-radius:12px;background:var(--bg);color:inherit;font:400 16px/1.45 Poppins,system-ui,sans-serif}#ev textarea{resize:vertical}
+#ev label span,#ev small{font-weight:400;color:var(--soft)}#ev small{font-size:14px}#ev .mel{position:absolute;left:-9999px}#eve{color:#b3261e;font-weight:600;font-size:16px!important}#eve:empty{display:none}
+#ev button{border:0;min-height:52px;font-size:16px}#ev button:disabled{opacity:.6}#evo h2:focus{outline:0}#evo{background:var(--bg);border-radius:24px;padding:clamp(20px,3vw,36px)}#evo a{font-weight:600}
+@media(max-width:800px){.div .w{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){#ev .m{grid-column:1/-1}}
 </style></head><body>
 <!-- topo --><header class="w topo"><a href="../"><img src="../img/logo.svg" alt="Passeio Divertido, página inicial"></a>
 <a class="bt" id="favs" href="../#salvos" aria-label="Passeios salvos"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500 4 12.600A5 5 0 0 1 12 6.600a5 5 0 0 1 8 6z"/></svg><b>0</b></a><a class="bt so nig" href="https://www.instagram.com/passeiodivertido/" target="_blank" rel="noopener" aria-label="Instagram @passeiodivertido"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M16.800 7.200v.01"/></svg></a><button type="button" class="bt so" data-menu aria-haspopup="dialog" aria-label="Abrir o menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></header>
@@ -43,6 +49,39 @@
 <p>Pode ser um preço errado, um link quebrado ou aquele lugar incrível que ficou de fora. Conte para a gente. Capacete não é obrigatório.</p>
 <p>E confirme preço e horário com o lugar antes de sair, porque eles adoram mudar sem avisar.</p>
 <div class="bts"><a class="bt" href="mailto:agenda@passeiodivertido.com.br?subject=Recado%20para%20o%20Passeio%20Divertido">Mandar um e-mail</a><a class="bt" href="https://www.instagram.com/passeiodivertido/" target="_blank" rel="noopener">Falar no Instagram</a></div></section>
-</div></main>
+</div>
+<div class="div" id="divulgar"><div class="w"><div><h2>Divulgue seu evento</h2>
+<p>Tem um show, uma oficina ou uma festa para crianças em São Paulo? Conte aqui.</p>
+<p>A gente lê tudo antes de publicar. Se combinar com o site, seu evento pode aparecer por aqui. Mandar não custa nada.</p></div>
+<div><form id="ev">
+<label>Nome do evento<input name="evento" required minlength="2" maxlength="120"></label>
+<label class="m">Data e horário<input name="quando" required minlength="2" maxlength="200" placeholder="Sábado, 16/1, às 15h"></label>
+<label class="m">Local e endereço<input name="onde" required minlength="2" maxlength="200"></label>
+<label class="m">Preço <span>(opcional)</span><input name="preco" maxlength="120" placeholder="Grátis ou R$ 30"></label>
+<label class="m">Idade indicada <span>(opcional)</span><input name="idade" maxlength="60" placeholder="De 4 a 10 anos"></label>
+<label>Como vai ser<textarea name="descricao" rows="4" required minlength="3" maxlength="1500" placeholder="O que as crianças vão fazer ou ver?"></textarea></label>
+<label>Site, ingressos ou Instagram <span>(opcional)</span><input name="link" maxlength="300" autocapitalize="none" spellcheck="false"></label>
+<label class="m">Seu nome<input name="nome" required minlength="2" maxlength="60" autocomplete="name"></label>
+<label class="m">Seu e-mail<input name="email" type="email" required maxlength="160" autocomplete="email"></label>
+<label class="mel" aria-hidden="true">Deixe em branco<input name="site" tabindex="-1" autocomplete="off"></label>
+<small>Seu nome e seu e-mail não aparecem no site. Servem só para falar com você sobre o evento. Para apagar seus dados, escreva para agenda@passeiodivertido.com.br.</small>
+<p id="eve" role="alert"></p><button class="bt p">Enviar meu evento</button></form>
+<div id="evo" hidden><h2 tabindex="-1">Recebemos seu evento!</h2><p>Vamos ler com calma e, se faltar alguma coisa, escrevemos para você.</p><p>Tem foto ou cartaz? Mande para <a href="mailto:agenda@passeiodivertido.com.br?subject=Foto%20do%20meu%20evento">agenda@passeiodivertido.com.br</a> e diga de quem é a foto.</p><div class="bts"><button type="button" class="bt">Enviar outro evento</button></div></div></div></div></div></main>
 <script src="../barra.js?v=3"></script><script src="../menu.js?v=2"></script>
+<script src="../config.js"></script>
+<script>
+// Divulgue seu evento: grava em eventos_enviados, no Supabase. A leitura diária da agenda olha essa tabela; nada entra no site sozinho.
+{const C=AVALIACOES_CONFIG,f=document.getElementById('ev'),ok=document.getElementById('evo'),er=document.getElementById('eve'),b=f.querySelector('button');let enviando=false;
+f.addEventListener('submit',async e=>{e.preventDefault();if(enviando)return;er.textContent='';
+  const v=Object.fromEntries([...new FormData(f)].map(([k,x])=>[k,x.trim()]));
+  for(const c of f.querySelectorAll('[required]'))if(v[c.name].length<(c.minLength>0?c.minLength:1)){er.textContent='Falta preencher: '+c.closest('label').firstChild.textContent.trim()+'.';c.focus();return}
+  enviando=true;b.disabled=true;b.textContent='Enviando';
+  try{if(!v.site){const r=await fetch(C.url+'/rest/v1/rpc/enviar_evento',{method:'POST',headers:{apikey:C.chave,'Content-Type':'application/json'},signal:AbortSignal.timeout(15000),
+      body:JSON.stringify({p_evento:v.evento,p_quando:v.quando,p_onde:v.onde,p_descricao:v.descricao,p_nome:v.nome,p_email:v.email,p_preco:v.preco,p_idade:v.idade,p_link:v.link})});
+      if(!r.ok)throw new Error(await r.text())}
+    f.reset();f.hidden=true;ok.hidden=false;ok.querySelector('h2').focus()}
+  catch(x){er.textContent=/limite_de_envios/.test(x.message)?'Recebemos muitos eventos agora. Tente de novo mais tarde.':/eventos_enviados_email_check/.test(x.message)?'Confira se o seu e-mail está completo.':'Não deu para enviar. Confira a internet e tente de novo. O que você escreveu continua aqui.'}
+  enviando=false;b.disabled=false;b.textContent='Enviar meu evento'});
+ok.querySelector('button').onclick=()=>{ok.hidden=true;f.hidden=false;f.evento.focus()}}
+</script>
 </body></html>
