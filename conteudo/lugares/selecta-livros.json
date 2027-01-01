@@ -7,6 +7,11 @@
   "filtros_livraria": [
     "caf"
   ],
+  "capa_marca": {
+    "fachada": "/img/selecta-livros-fachada.jpg",
+    "logo": "/img/selecta-livros-logo.png",
+    "cor": "#522c85"
+  },
   "desenho": "xicara",
   "zona": "leste",
   "bairro": "Mooca",

@@ -140,3 +140,7 @@ header{padding:12px}.gr.ig{display:none}.lg{height:44px}.logo small{display:none
 /* Livrarias, restaurantes e lojas */
 .lv .st::before{background:currentColor}.lv .st.du::before{background:none;border:2px solid currentColor}.lv .st.no::before{opacity:.5}
 .cp:disabled{opacity:.5;cursor:default}
+/* Capa com a marca da livraria: fachada com moldura, logo e cor da loja. O nome fica só para leitor de tela, porque o logo já diz */
+.mc::before{content:none}.mc>img{inset:5px auto auto 5px;width:calc(100% - 10px);height:auto;aspect-ratio:5/3;border-radius:calc(var(--curva) - 4px)}.mc:hover>img{transform:none}
+.mc .ab{padding:calc(60% + 5px) 10px 16px 11%}.mc h3{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.mc .cap{position:relative;margin:10px 0 10px calc(10px - 11%)}@media(max-width:600px){.mc .cap{margin-block:6px 4px}.mc .ab{padding-bottom:12px}}.mc .cap img{inset:0;margin:auto;width:66%;height:100%;object-fit:contain;z-index:0;transform:none;filter:none}
