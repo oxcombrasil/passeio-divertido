@@ -43,5 +43,9 @@
       "icone": "calendario",
       "link": "https://quintaldoespeto.com.br/unidades"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-quintal-do-espeto.png",
+    "cor": "#2c5809"
+  }
 }

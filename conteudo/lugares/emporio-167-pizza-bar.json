@@ -52,5 +52,9 @@
       "icone": "relogio",
       "link": "https://www.emporio167pizzabar.com.br/"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-emporio-167.png",
+    "cor": "#15100b"
+  }
 }

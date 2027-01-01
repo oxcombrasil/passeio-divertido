@@ -53,5 +53,9 @@
       "icone": "relogio",
       "link": "https://www.euamomundoanimal.com.br/ipiranga"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-mundo-animal.png",
+    "cor": "#ffb120"
+  }
 }

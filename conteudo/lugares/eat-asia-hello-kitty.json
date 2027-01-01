@@ -59,5 +59,10 @@
       "texto": "Às 19h, e às 20h no sábado.",
       "icone": "relogio"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-eat-asia.png",
+    "cor": "#ffd05c",
+    "mostrar_nome": true
+  }
 }

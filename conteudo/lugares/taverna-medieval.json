@@ -68,5 +68,9 @@
       "texto": "A criança vai se sentir em casa.",
       "icone": "crianca"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-taverna-medieval.png",
+    "cor": "#f7eed8"
+  }
 }

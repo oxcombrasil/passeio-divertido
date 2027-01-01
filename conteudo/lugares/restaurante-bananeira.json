@@ -58,5 +58,9 @@
     }
   ],
   "reserva_link": "https://go.tagme.com.br/bananeiramorumbi",
-  "sobre": "No Morumbi, o Bananeira serve comida brasileira entre árvores. As crianças têm playground de madeira, com ponte suspensa e escorregador, e um canto coberto para pintar e ler.\nNo almoço de fim de semana e feriado, uma monitora faz oficinas e brincadeiras. É o melhor horário para ir em família."
+  "sobre": "No Morumbi, o Bananeira serve comida brasileira entre árvores. As crianças têm playground de madeira, com ponte suspensa e escorregador, e um canto coberto para pintar e ler.\nNo almoço de fim de semana e feriado, uma monitora faz oficinas e brincadeiras. É o melhor horário para ir em família.",
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-bananeira.png",
+    "cor": "#355225"
+  }
 }

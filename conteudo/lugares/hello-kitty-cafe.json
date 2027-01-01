@@ -49,5 +49,10 @@
       "icone": "relogio",
       "link": "https://eatasia.com.br/"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-eat-asia.png",
+    "cor": "#ffd05c",
+    "mostrar_nome": true
+  }
 }

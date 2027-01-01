@@ -71,5 +71,9 @@
       "texto": "Tem salão próprio, recreador e os mascotes na hora do parabéns.",
       "icone": "estrela"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-afrika-park.png",
+    "cor": "#3b822f"
+  }
 }

@@ -58,5 +58,9 @@
       "icone": "calendario",
       "link": "https://www.bodogami.com.br/venha-conhecer/"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-bodogami.png",
+    "cor": "#0b2a4a"
+  }
 }

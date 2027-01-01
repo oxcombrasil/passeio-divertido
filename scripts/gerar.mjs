@@ -101,8 +101,8 @@ for (const p of pasta('conteudo/lugares').filter(p => !p.oculto).sort((a, b) => 
   if (!ZONAS.includes(p.zona) || !TIPOS[p.tipo]) { erros.push(`${p.slug}: zona ou tipo desconhecido`); continue; }
   const f = vazio(p.fotos) ? undefined : p.fotos.map(f => foto(f, '', p.slug));
   const tg = p['filtros_' + p.tipo] ?? [];
-  // Capa com a marca da livraria: vale com logo e cor, e a fachada pode entrar depois. Sem logo ou sem cor, fica o desenho
-  const m = p.tipo === 'livraria' && p.capa_marca || {}, marca = ['logo', 'cor'].filter(k => vazio(m[k]));
+  // Capa com a marca, para livrarias e restaurantes: vale com logo e cor, e a fachada pode entrar depois. Sem logo ou sem cor, fica o desenho
+  const m = ['livraria', 'restaurante'].includes(p.tipo) && p.capa_marca || {}, marca = ['logo', 'cor'].filter(k => vazio(m[k]));
   if (!marca.length && vazio(m.fachada)) esperando.push(p.nome);
   if (!marca.length) {
     if (!/^#[0-9a-f]{6}$/i.test(m.cor)) erros.push(`${p.slug}: a cor da capa precisa ser como #522c85`);

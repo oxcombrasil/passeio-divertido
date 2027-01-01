@@ -69,5 +69,9 @@
       "texto": "A casa abre às 10h e fecha às 18h.",
       "icone": "sol"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-garagem-55.png",
+    "cor": "#1e1e1e"
+  }
 }

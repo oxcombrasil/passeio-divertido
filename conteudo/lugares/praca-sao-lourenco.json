@@ -76,5 +76,9 @@
       "texto": "O serviço é terceirizado.",
       "icone": "carro"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-praca-sao-lourenco.png",
+    "cor": "#34452b"
+  }
 }

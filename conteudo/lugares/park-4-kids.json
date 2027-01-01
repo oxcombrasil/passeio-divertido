@@ -67,5 +67,9 @@
       "texto": "Reserve pelo WhatsApp.",
       "icone": "calendario"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-park-4-kids.png",
+    "cor": "#6a3fa0"
+  }
 }

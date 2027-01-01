@@ -56,5 +56,9 @@
       "icone": "ingresso"
     }
   ],
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-circo-da-pizza.png",
+    "cor": "#b3121d"
+  }
 }

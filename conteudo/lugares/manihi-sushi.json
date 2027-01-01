@@ -53,5 +53,9 @@
       "icone": "calendario",
       "link": "https://manihisushi.com.br/unidades"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-manihi.png",
+    "cor": "#ab1e24"
+  }
 }

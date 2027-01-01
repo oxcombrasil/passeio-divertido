@@ -62,5 +62,9 @@
       "texto": "E a cozinha fecha meia hora antes da casa.",
       "icone": "calendario"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-fan-hour.png",
+    "cor": "#3445a1"
+  }
 }

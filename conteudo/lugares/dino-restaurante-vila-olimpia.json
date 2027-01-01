@@ -59,5 +59,9 @@
       "texto": "A entrada é por ordem de chegada.",
       "icone": "relogio"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-restaurante-dino.png",
+    "cor": "#c6e796"
+  }
 }
