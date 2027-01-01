@@ -195,7 +195,7 @@ function pinta(){const f=document.activeElement?.dataset?.f;$('pan').innerHTML=P
 const posiciona=(c,b)=>{const falta=innerWidth>600?b.getBoundingClientRect().bottom+24+c.offsetHeight-innerHeight:0;if(falta>0)scrollBy({top:Math.min(falta,$('bar').getBoundingClientRect().top-8),behavior:'instant'});const r=b.getBoundingClientRect(),L=document.documentElement.clientWidth;c.style.top=Math.max(12,Math.min(r.bottom+12,innerHeight-c.offsetHeight-12))+'px';c.style.left=Math.max(12,Math.min(r.left,L-c.offsetWidth-12))+'px'};
 function painel(k){aberta=k;avisoGeo='';pinta();$('pan').classList.toggle('lg2',k==='ambiente'&&!!S.cat||k==='tipo');if(!$('pan').open)$('pan').showModal();for(const c of Object.values(CAMPO))$(c).setAttribute('aria-expanded',CAMPO[k]===c);posiciona($('pan'),$(CAMPO[k]));($('pan').querySelector('[aria-pressed=true]')||$('pan').querySelector('button')).focus()}
 $('pan').addEventListener('close',()=>{for(const c of Object.values(CAMPO))$(c).setAttribute('aria-expanded',false)});
-const volta=()=>{const r=$('ideias').hidden||EVT[S.tm]?$('evs'):$('ideias');if(r.getBoundingClientRect().top<60)r.scrollIntoView()};
+const volta=ja=>{const r=$('ideias').hidden||EVT[S.tm]?$('evs'):$('ideias');if(ja===true||r.getBoundingClientRect().top<60)r.scrollIntoView()};
 for(const k of Object.keys(CAMPO))$(CAMPO[k]).onclick=()=>painel(k);
 $('pan').onclick=e=>{const b=e.target.closest('button');if(!b){if(e.target===$('pan')){const r=$('pan').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('pan').close()}return}
   const d=b.dataset;
@@ -259,6 +259,8 @@ $('copia').onclick=e=>navigator.clipboard.writeText(m).then(()=>{e.target.textCo
 /* Do menu: #tipo-ar abre um tipo de passeio e #eventos vai para a faixa de eventos */
 function rota(){const c=location.hash.slice(1),tm=c.startsWith('tipo-')?c.slice(5):'';
   if(TIPOS[tm]||c==='eventos'){S={...PADRAO(),i:S.i,ad:S.ad,q:'',tm};soSal=false;desenha();const e=$('evs');(!e.hidden&&(c==='eventos'||$('ideias').hidden||EVT[tm])?e:$('ideias')).scrollIntoView();return true}
+  /* Da barra das páginas internas (barra.js): #busca mostra a busca que já veio em pd-busca, #salvos abre os favoritos e #perto pede a localização. O endereço é limpo para não repetir ao recarregar */
+  if(c==='busca'||c==='salvos'||c==='perto'){history.replaceState(null,'',location.pathname+location.search);soSal=c==='salvos';desenha();if(c==='perto'){painel('onde');perto()}else volta(true);return true}
   if(CATS[c]){S={...PADRAO(),i:S.i,ad:S.ad,q:'',cat:c};soSal=false;desenha();$('ideias').scrollIntoView();return true}
   const m=location.hash.match(/^#(todas|norte|sul|leste|oeste|centro|arredores)-(\d+)-(\d+|livre)$/);if(!m)return false;
   S={...PADRAO(),q:'',z:m[1],i:S.i,ad:S.ad,r:m[3]==='livre'?null:+m[3]};soSal=false;desenha();$('ideias').scrollIntoView();return true}

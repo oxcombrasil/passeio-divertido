@@ -1,4 +1,5 @@
 // Monta a página de cada livraria, restaurante e loja de brinquedos. Quem chama é scripts/gerar.mjs, que grava em lugares/<slug>/index.html.
+import {topo} from './topo.mjs';
 import {ic, esc, sobre, linhas, fora, num, ponto, e, ZONA, SEMANA, curta, vizinhos, idade} from './pagina.mjs';
 
 // Um lugar por tipo: nomes, endereço da lista na home, filtros e o desenho da capa quando não há foto
@@ -39,17 +40,16 @@ export function paginaLugar(v, c, tipo, fotos, todos, capa, SITE, hoje) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(v.n)} com crianças"><meta property="og:description" content="${esc(desc)}">${n ? `<meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">` : ''}
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=5">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=6">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body>
-<header class="w topo"><a href="${R}"><img src="${R}img/logo.svg" alt="Passeio Divertido, página inicial"></a>
-<a class="bt" href="https://wa.me/?text=${encodeURIComponent(`Que tal este lugar? ${v.n} ${url}`)}" ${fora}>${ic('envia')}<span>Mandar no WhatsApp</span></a><button type="button" class="bt" data-menu aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></header>
+${topo(R, T.chave)}
 <main><div class="w">
 ${n ? `<div class="gal"><div id="fotos" class="f${Math.min(n, 5)}">${fotos.map((f, i) => `<button type="button" data-i="${i}" aria-label="Ampliar foto: ${alt(f)}"><img src="${R}img/${esc(f.src)}" alt="${alt(f)}"${i > 4 ? ' loading="lazy"' : ''}></button>`).join('')}</div>${n > 1 ? `<button class="bt todas" id="abre" type="button">${ic('foto')}Ver as ${n} fotos</button><div id="cont" aria-hidden="true">1 de ${n}</div>` : ''}</div>`
     : v.mc ? `<div class="dese" style="background:${v.mc[2]}"><img src="${R}img/${esc(v.mc[1])}" alt="" style="max-width:min(62%,360px);max-height:170px"></div>`
     : `<div class="dese" style="background:${co[0]};color:${co[1]}"><svg viewBox="0 0 100 100" aria-hidden="true">${DESENHOS[v.m]}</svg></div>`}
 <div class="cab"><div class="c1">
-<p class="mig"><a href="${R}">Passeios</a> / <a href="${R}#${T.chave}">${T.nome}</a> / ${ZONA[v.z]}</p>
+<div class="mgl"><p class="mig"><a href="${R}">Passeios</a> / <a href="${R}#${T.chave}">${T.nome}</a> / ${ZONA[v.z]}</p><a class="bt" href="https://wa.me/?text=${encodeURIComponent(`Que tal este lugar? ${v.n} ${url}`)}" ${fora}>${ic('envia')}<span>Mandar no WhatsApp</span></a></div>
 <h1>${esc(v.n)}</h1>
 <p class="sub">${esc(v.x)}</p>
 <ul class="fat">${v.tg.map(g => `<li>${ic(T.ico[g])}${T.tg[g]}</li>`).join('')}${v.sn ? `<li>${ic('lua')}Só à noite</li>` : v.nt ? `<li>${ic('lua')}Abre também à noite</li>` : ''}<li>${ic('pin')}${esc(v.b)}</li></ul>
@@ -68,7 +68,7 @@ ${perto.length ? `<div class="pto"><div class="w"><h2>${longe ? 'Passeios fora d
 <footer class="w"><p>Informações consultadas em ${esc(c.fonte_consultada || 'dez/2026')}. Os horários podem mudar, então confirme antes de sair.</p>${n ? `<details><summary>Créditos das fotos</summary><ul>${fotos.map(f => `<li>${[f.titulo, f.autor, f.lic].filter(Boolean).map(esc).join(', ')}</li>`).join('')}</ul></details>` : ''}</footer>
 <div class="fixa">${bt(rota, 'pin', 'Como chegar', !reserva)}${reserva ? bt(esc(reserva), 'calendario', 'Reservar', 1) : zap ? bt(zap, 'zap', 'WhatsApp') : ''}</div>
 ${n ? `<dialog id="dlg" aria-label="Fotos"><span id="fn"></span><button id="fx" type="button" aria-label="Fechar">${ic('x')}</button><button id="fa" type="button" aria-label="Foto anterior">${ic('esq')}</button><button id="fp" type="button" aria-label="Próxima foto">${ic('dir')}</button><div id="rolo" tabindex="0">${fotos.map(f => `<figure><img src="${R}img/${esc(f.src)}" alt="${alt(f)}" loading="lazy"><figcaption>${alt(f)}</figcaption></figure>`).join('')}</div></dialog>` : ''}
-<script src="${R}pagina.js?v=3"></script><script src="${R}menu.js?v=2"></script>
+<script src="${R}pagina.js?v=4"></script><script src="${R}barra.js?v=1"></script><script src="${R}menu.js?v=2"></script>
 </body></html>
 `;
 }

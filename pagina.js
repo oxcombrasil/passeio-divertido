@@ -20,7 +20,7 @@ if(P){
   // Salvos: a mesma lista do coração dos cartões, só neste navegador
   const le=()=>{try{return JSON.parse(localStorage.getItem('cp-salvos'))||[]}catch{return[]}};
   const pinta=s=>{$('sal').setAttribute('aria-pressed',s);$('sal').querySelector('span').textContent=s?'Salvo neste aparelho':'Salvar neste aparelho'};pinta(le().includes(P.n));
-  $('sal').onclick=()=>{const l=le(),s=!l.includes(P.n);try{localStorage.setItem('cp-salvos',JSON.stringify(s?[...l,P.n]:l.filter(x=>x!==P.n)));pinta(s)}catch{}};
+  $('sal').onclick=()=>{const l=le(),s=!l.includes(P.n);try{localStorage.setItem('cp-salvos',JSON.stringify(s?[...l,P.n]:l.filter(x=>x!==P.n)));pinta(s);dispatchEvent(new Event('salvos'))}catch{}};
 
   // Conta da família. P já vem com o preço de hoje (passeios.js)
   const rs=v=>'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2}),cada=v=>v?rs(v)+' cada':'Grátis';

@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<!-- Página feita à mão: scripts/gerar.mjs não mexe na pasta sobre/. -->
+<!-- Página feita à mão: scripts/gerar.mjs só troca o topo, entre as marcas. -->
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sobre nós | Passeio Divertido</title>
 <meta name="description" content="O Passeio Divertido está em desenvolvimento. O objetivo é ser um jeito rápido de achar o que há de melhor na cidade de São Paulo.">
 <link rel="canonical" href="https://passeiodivertido.com.br/sobre/">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="https://passeiodivertido.com.br/sobre/"><meta property="og:title" content="Sobre nós | Passeio Divertido"><meta property="og:description" content="Estamos em obras. Pode entrar, só não repare na bagunça.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="../pagina.css?v=3">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="../pagina.css?v=6">
 <style>
 .obra{background:var(--azul);border-bottom:16px solid #ffb400;color:#fff;overflow:hidden}.obra .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,60px);align-items:end}
 .obra .tx{align-self:center;padding-block:clamp(36px,5vw,72px)}.obra h1{margin:0 0 20px;font-size:clamp(30.6px,3.6vw,48.6px)}.obra p{font-size:19px;line-height:1.5;max-width:46ch}.obra p+p{margin-top:14px}
@@ -14,8 +14,9 @@
 @media(max-width:800px){.obra .w,.txt{grid-template-columns:minmax(0,1fr)}.obra .w{gap:0}.obra .tx{padding-bottom:8px}.obra p{font-size:18px}}
 @media(max-width:700px){.bts .bt{width:100%}}
 </style></head><body>
-<header class="w topo"><a href="../"><img src="../img/logo.svg" alt="Passeio Divertido, página inicial"></a>
-<button type="button" class="bt" data-menu aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></header>
+<!-- topo --><header class="w topo"><a href="../"><img src="../img/logo.svg" alt="Passeio Divertido, página inicial"></a>
+<a class="bt" id="favs" href="../#salvos" aria-label="Passeios salvos"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500 4 12.600A5 5 0 0 1 12 6.600a5 5 0 0 1 8 6z"/></svg><b>0</b></a><a class="bt so nig" href="https://www.instagram.com/passeiodivertido/" target="_blank" rel="noopener" aria-label="Instagram @passeiodivertido"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M16.800 7.200v.01"/></svg></a><button type="button" class="bt so" data-menu aria-haspopup="dialog" aria-label="Abrir o menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></header>
+<div class="bar" id="bar" role="group" aria-label="Encontre um passeio"><a class="bl" href="../" aria-label="Página inicial"><img src="../img/logo.svg" alt=""></a><div class="cps"><button type="button" class="cp" data-k="tipo" aria-haspopup="dialog" aria-expanded="false"><span>Tipo</span><b>Passeios</b></button><button type="button" class="cp" data-k="onde" aria-haspopup="dialog" aria-expanded="false"><span>Onde</span><b>Todo lugar</b></button><button type="button" class="cp" data-k="quando" aria-haspopup="dialog" aria-expanded="false"><span>Quando</span><b>Hoje</b></button><button type="button" class="cp" data-k="idade" aria-haspopup="dialog" aria-expanded="false"><span>Idade</span><b>Todas</b></button><button type="button" class="cp" data-k="valor" aria-haspopup="dialog" aria-expanded="false"><span>Valor</span><b>Qualquer</b></button><button type="button" class="cp" data-k="periodo" aria-haspopup="dialog" aria-expanded="false"><span>Período</span><b>Dia e noite</b></button><button type="button" class="cp" data-k="ambiente" aria-haspopup="dialog" aria-expanded="false"><span>Ambiente</span><b>Todos</b></button></div><button type="button" class="bm" data-menu aria-haspopup="dialog" aria-label="Abrir o menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div><!-- /topo -->
 <main><div class="obra"><div class="w"><div class="tx">
 <h1>Estamos em obras. Pode entrar, só não repare na bagunça.</h1>
 <p>O Passeio Divertido ainda está em desenvolvimento. Já dá para usar, mas pode ser que você encontre um botão com a tinta fresca ou uma página que mudou de lugar.</p>
@@ -43,5 +44,5 @@
 <p>E confirme preço e horário com o lugar antes de sair, porque eles adoram mudar sem avisar.</p>
 <div class="bts"><a class="bt" href="mailto:agenda@passeiodivertido.com.br?subject=Recado%20para%20o%20Passeio%20Divertido">Mandar um e-mail</a><a class="bt" href="https://www.instagram.com/passeiodivertido/" target="_blank" rel="noopener">Falar no Instagram</a></div></section>
 </div></main>
-<script src="../menu.js?v=2"></script>
+<script src="../barra.js?v=1"></script><script src="../menu.js?v=2"></script>
 </body></html>

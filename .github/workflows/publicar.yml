@@ -23,7 +23,7 @@ jobs:
           for tentativa in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
             node scripts/gerar.mjs
-            git add -A passeios lugares passeios.js fotos.js lugares.js conteudo/avaliacoes-nomes.json
+            git add -A passeios lugares sobre passeios.js fotos.js lugares.js conteudo/avaliacoes-nomes.json
             if git diff --cached --quiet; then echo 'Nada mudou.'; exit 0; fi
             git commit -qm 'Atualiza o site com o conteúdo do painel'
             if git push -q origin HEAD:main; then

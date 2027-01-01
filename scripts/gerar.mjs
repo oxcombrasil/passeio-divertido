@@ -2,6 +2,7 @@
 // Roda sozinho no GitHub a cada mudança em conteudo/. Para rodar à mão: node scripts/gerar.mjs
 import {readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, rmSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
+import {topo} from './topo.mjs';
 import {pagina} from './pagina.mjs';
 import {paginaLugar, LISTAS, CORES, DESENHOS, desenho} from './lugar.mjs';
 
@@ -177,3 +178,7 @@ for (const {v, p} of paginasLugar) if (!v.jaNoSite) {
   writeFileSync(`${RAIZ}lugares/${v.sl}/index.html`, paginaLugar(v, p, p.tipo, album, passeios, capa, SITE, HOJE));
 }
 console.log(`${passeios.filter(p => !p.ev).length} passeios e ${passeios.filter(p => p.ev).length} eventos publicados, ${lista.length - visiveis.length} escondidos, ${destaques.length} destaques, ${Object.values(lugares).flat().length} livrarias, restaurantes e lojas.`);
+
+// Sobre nós é feita à mão; só o topo, igual ao das outras páginas internas, entra aqui
+const SOBRE = RAIZ + 'sobre/index.html';
+writeFileSync(SOBRE, readFileSync(SOBRE, 'utf8').replace(/<!-- topo -->[\s\S]*<!-- \/topo -->/, () => `<!-- topo -->${topo('../')}<!-- /topo -->`));
