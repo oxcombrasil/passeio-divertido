@@ -27,7 +27,7 @@ const FOTOS={
 "mundo-do-circo-sp":{"titulo":"Untitled","autor":"sunshinecity","url":"https://www.flickr.com/photos/sunshinecity/4938971257","lic":"CC BY 2.0"},
 "biblioteca-de-sao-paulo":{"titulo":"14","autor":"Cofrin Library","url":"https://www.flickr.com/photos/cofrin_library/4093454459","lic":"CC BY 2.0"},
 "pico-do-jaragua":{"titulo":"Mount Snowdon","autor":"Terry Madeley","url":"https://www.flickr.com/photos/terry/20249485269","lic":"CC BY 2.0"},
-"sesc-itaquera":{"titulo":"Playground","autor":"Hobbies on a Budget","url":"https://www.flickr.com/photos/62030038@N02/8400425275","lic":"CC BY 2.0"},
+"sesc-itaquera":{"arq":"sesc-itaquera-piscinas.jpg","titulo":"Parque aquático do Sesc Itaquera visto do alto","autor":"Divulgação Sesc - Gustavo Basso","url":"","lic":""},
 "parque-do-carmo":{"titulo":"TSUTSUZI fest. at NEZU Shrine","autor":"kobakou","url":"https://www.flickr.com/photos/kobakou/4579759931","lic":"CC BY 2.0"},
 "planetario-do-carmo":{"titulo":"Galaxy Photographer","autor":"Robert Pernett","url":"https://www.flickr.com/photos/pernett/14978363150","lic":"CC BY 2.0"},
 "ceret":{"titulo":"100_0032","autor":"Joe King","url":"https://www.flickr.com/photos/jking89/5774032629","lic":"CC BY 2.0"},

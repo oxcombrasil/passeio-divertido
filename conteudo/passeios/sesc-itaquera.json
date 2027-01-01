@@ -6,11 +6,10 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/sesc-itaquera.jpg",
-      "titulo": "Playground",
-      "autor": "Hobbies on a Budget",
-      "licenca": "CC BY 2.0",
-      "link": "https://www.flickr.com/photos/62030038@N02/8400425275"
+      "arquivo": "/img/sesc-itaquera-piscinas.jpg",
+      "legenda": "Parque aquático do Sesc Itaquera visto do alto",
+      "do_lugar": true,
+      "autor": "Divulgação Sesc - Gustavo Basso"
     }
   ],
   "zona": "leste",
