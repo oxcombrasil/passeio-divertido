@@ -247,7 +247,8 @@ $('cg').onkeydown=e=>{const n={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7}
 $('cq0').onclick=()=>{$('cal').close();muda({q:''});volta()};$('cf').onclick=()=>$('cal').close();
 $('cal').onclick=e=>{if(e.target!==$('cal'))return;const r=$('cal').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('cal').close()};
 $('total').textContent=PASSEIOS.length;$('notafoto').textContent=NOTA_FOTOS;
-$('cred').innerHTML=[...new Map(Object.values(FOTOS).filter(f=>f.url).map(f=>[f.url,f])).values()].map(f=>`<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)}</a>, ${esc(f.autor)}, ${esc(f.lic)}</li>`).join('');
+const licenca=l=>String(l||'').replace(/^CC (BY(?:-SA)?) (\d\.\d)/,(t,k,v)=>`<a href="https://creativecommons.org/licenses/${k.toLowerCase()}/${v}/">${t}</a>`);
+$('cred').innerHTML=[...new Map(Object.values(FOTOS).filter(f=>f.url).map(f=>[f.url,f])).values()].map(f=>`<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)}</a>, ${esc(f.autor)}, ${licenca(esc(f.lic))}</li>`).join('');
 // O contorno azul de foco aparece só para quem usa o teclado
 addEventListener('pointerdown',()=>document.documentElement.classList.add('toque'),true);addEventListener('keydown',e=>/^(Tab|Arrow|Enter|Esc| )/.test(e.key)&&document.documentElement.classList.remove('toque'),true);
 /* Divulgue seu evento: abre o e-mail com os campos para preencher */

@@ -6,11 +6,12 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/museu-do-ipiranga.jpg",
-      "titulo": "Villa Vizcaya, Miami FL 2013",
-      "autor": "Jorge Elías",
-      "licenca": "CC BY 2.0",
-      "link": "https://www.flickr.com/photos/italintheheart/11658289473"
+      "arquivo": "/img/museu-do-ipiranga-aerea.jpg",
+      "titulo": "Vista aérea do Museu Paulista",
+      "autor": "ProtoplasmaKid",
+      "licenca": "CC BY 4.0, cortada",
+      "link": "https://commons.wikimedia.org/wiki/File:Museo_Paulista_desde_el_aire_01_(cropped).jpg",
+      "do_lugar": true
     }
   ],
   "zona": "sul",

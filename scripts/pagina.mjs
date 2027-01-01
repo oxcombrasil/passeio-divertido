@@ -121,7 +121,8 @@ export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
     Object.assign(ld, {'@type': 'Event', startDate: p.de, endDate: p.ate, eventStatus: 'https://schema.org/EventScheduled', location: {'@type': 'Place', name: p.lo, address: ld.address}});
     delete ld.address; delete ld.telephone;
   }
-  const credito = f => [f.titulo && esc(f.titulo), esc(f.autor), f.url ? `<a href="${esc(f.url)}">origem</a>` : '', esc(f.lic)].filter(Boolean).join(', ');
+  const licenca = l => String(l||'').replace(/^CC (BY(?:-SA)?) (\d\.\d)/,(t,k,v)=>`<a href="https://creativecommons.org/licenses/${k.toLowerCase()}/${v}/">${t}</a>`);
+  const credito = f => [f.titulo && esc(f.titulo), esc(f.autor), f.url ? `<a href="${esc(f.url)}">origem</a>` : '', licenca(esc(f.lic))].filter(Boolean).join(', ');
   return `<!DOCTYPE html>
 <!-- Gerado por scripts/gerar.mjs a partir de conteudo/${p.ev ? 'eventos' : 'passeios'}/${p.im}.json. Não edite aqui. -->
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

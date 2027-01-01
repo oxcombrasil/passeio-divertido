@@ -47,7 +47,7 @@ const FOTOS={
 "pavilhao-japones#3":{"arq":"parque-ibirapuera-6.jpg","titulo":"A ponte sobre o lago do Parque Ibirapuera","autor":"danilo.alvesd","url":"https://unsplash.com/photos/Hkmnur6K530","lic":"licença Unsplash"},
 "planetario-do-ibirapuera":{"titulo":"Milky Way's Galactic Core - Cayo District, Belize - August 2015","autor":"Thomas Shahan","url":"https://www.flickr.com/photos/49580580@N02/19935074914","lic":"CC BY 2.0"},
 "ferias-no-mam":{"titulo":"Crianças mostrando peças feitas com palitos coloridos","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
-"museu-do-ipiranga":{"titulo":"Villa Vizcaya, Miami FL 2013","autor":"Jorge Elías","url":"https://www.flickr.com/photos/italintheheart/11658289473","lic":"CC BY 2.0"},
+"museu-do-ipiranga":{"arq":"museu-do-ipiranga-aerea.jpg","titulo":"Vista aérea do Museu Paulista","autor":"ProtoplasmaKid","url":"https://commons.wikimedia.org/wiki/File:Museo_Paulista_desde_el_aire_01_(cropped).jpg","lic":"CC BY 4.0, cortada"},
 "museu-de-zoologia-da-usp":{"titulo":"DSC00047.JPG","autor":"Brood_wich","url":"https://www.flickr.com/photos/brood_wich/1865098861","lic":"CC BY 2.0"},
 "parque-cientec":{"titulo":"Velocaraptor","autor":"Iain A Wanless","url":"https://www.flickr.com/photos/reemul/5676236319","lic":"CC BY 2.0"},
 "jardim-botanico":{"titulo":"Untitled","autor":"Jeremy Rebelka","url":"https://www.flickr.com/photos/jeremyrebelka/3560237873/","lic":"CC BY 2.0"},
@@ -122,7 +122,7 @@ const FOTOS={
 "3-palavrinhas-3pe10":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "hero-parque-ibirapuera":{"arq":"hero-ibirapuera-lago.jpg","titulo":"O lago do Ibirapuera com o Obelisco ao fundo","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "hero-museu-catavento":{"arq":"hero-catavento-fachada.jpg","titulo":"Museu Catavento visto do jardim","autor":"Divulgação Museu Catavento","url":"","lic":""},
-"hero-museu-do-ipiranga":{"titulo":"Villa Vizcaya, Miami FL 2013","autor":"Jorge Elías","url":"https://www.flickr.com/photos/italintheheart/11658289473","lic":"CC BY 2.0"},
+"hero-museu-do-ipiranga":{"arq":"hero-ipiranga-aerea.jpg","titulo":"Vista aérea do Museu Paulista","autor":"ProtoplasmaKid","url":"https://commons.wikimedia.org/wiki/File:Museo_Paulista_desde_el_aire_01_(cropped).jpg","lic":"CC BY 4.0, reduzida"},
 "hero-jardim-botanico":{"titulo":"TSUTSUZI fest. at NEZU Shrine","autor":"kobakou","url":"https://www.flickr.com/photos/kobakou/4579759931","lic":"CC BY 2.0"},
 "hero-museu-do-futebol":{"titulo":"Football","autor":"Tyler Yeo","url":"https://www.flickr.com/photos/tylermyeo/5199176410","lic":"CC BY 2.0"}
 };
