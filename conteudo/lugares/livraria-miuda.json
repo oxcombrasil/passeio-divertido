@@ -8,6 +8,11 @@
     "inf",
     "his"
   ],
+  "capa_marca": {
+    "fachada": "/img/livraria-miuda-fachada.jpg",
+    "logo": "/img/livraria-miuda-logo.png",
+    "cor": "#d43c5d"
+  },
   "desenho": "balao",
   "zona": "oeste",
   "bairro": "Pompeia",
