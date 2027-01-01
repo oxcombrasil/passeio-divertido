@@ -266,6 +266,10 @@ function rota(){const c=location.hash.slice(1),tm=c.startsWith('tipo-')?c.slice(
   S={...PADRAO(),q:'',z:m[1],i:S.i,ad:S.ad,r:m[3]==='livre'?null:+m[3]};soSal=false;desenha();$('ideias').scrollIntoView();return true}
 addEventListener('hashchange',rota);document.addEventListener('avaliacoes',desenha);
 sal=pega('cp-salvos')||[];
+/* Recarregar a página começa uma busca nova, sem filtro nenhum, nem o que vem no endereço. Voltar de um passeio mantém a busca. barra.js faz o mesmo nas páginas internas */
+if(performance.getEntriesByType('navigation')[0]?.type==='reload'){
+  try{sessionStorage.removeItem('pd-busca');localStorage.removeItem('pd-familia')}catch{}
+  const h=location.hash.slice(1);if(/^(tipo-|eventos$)|-\d+-/.test(h)||CATS[h])history.replaceState(null,'',location.pathname+location.search)}
 {const f=pega('pd-familia');if(Array.isArray(f?.i))S={...S,i:f.i.filter(i=>i>=0&&i<15),ad:f.ad||1};
 let b=null;try{b=JSON.parse(sessionStorage.getItem('pd-busca'))}catch{}
 if(b&&Array.isArray(b.i)){S={...S,...b,de:'',cat:CATS[b.cat]?b.cat:''};if(/^2/.test(S.q)&&S.q<mais(0))S.q=BASE()}}
