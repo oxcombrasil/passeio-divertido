@@ -8,7 +8,10 @@ const TEMAS=[['ar','Parques e natureza','Gramado, parquinho, trilha e água. Lev
 const TIPOS={ar:'Parques e natureza',bicho:'Bichos',diversao:'Diversão e aventura',ciencia:'Ciência e descobertas',museu:'Museus e arte',show:'Circo, teatro e histórias',cidade:'Descobrir a cidade',bate:'Bate e volta',musica:'Música',oficina:'Oficinas',ferias:'Só nestas férias'};
 /* Lugares e programações de outro tema que também têm música ou oficina */
 const EVT={musica:1,oficina:1},ehTipo=(p,t)=>p.tm===t||!!p.tx?.includes(t);
-const DEST=DESTAQUES,DIA=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+/* Os destaques entram em ordem sorteada a cada visita, e o primeiro nunca é o mesmo da visita anterior */
+const DEST=[...DESTAQUES];for(let i=DEST.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[DEST[i],DEST[j]]=[DEST[j],DEST[i]]}
+try{if(DEST.length>1&&DEST[0][0]===localStorage.getItem('cp-destaque'))DEST.push(DEST.shift());localStorage.setItem('cp-destaque',DEST[0][0])}catch{}
+const DIA=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
 
 /* Centro aproximado de cada bairro, para ordenar o "Perto de mim". Bairro que não estiver aqui vai para o fim da lista. */
 const GEO={'Pacaembu':[-23.543,-46.665],'Butantã':[-23.567,-46.719],'Alto de Pinheiros':[-23.546,-46.724],'Barra Funda':[-23.53,-46.67],'Parque Dom Pedro II':[-23.544,-46.628],'Luz':[-23.535,-46.635],'Avenida Paulista':[-23.563,-46.655],'Aclimação':[-23.573,-46.631],'Horto Florestal':[-23.46,-46.636],'Carandiru':[-23.508,-46.625],'Jaraguá':[-23.457,-46.766],'Itaquera':[-23.573,-46.465],'Tatuapé':[-23.556,-46.562],'Mooca':[-23.549,-46.613],'Vila Mariana':[-23.587,-46.65],'Ipiranga':[-23.586,-46.61],'Água Funda':[-23.645,-46.625],'Jurubatuba':[-23.678,-46.699],'Parque Colonial':[-23.713,-46.68],'Água Branca':[-23.525,-46.685],'Pinheiros':[-23.565,-46.693],'Vila Madalena':[-23.555,-46.688],'Jardim Europa':[-23.573,-46.677],'Liberdade':[-23.557,-46.635],'Centro Histórico':[-23.546,-46.633],'Vila Prudente':[-23.584,-46.582],'São Miguel Paulista':[-23.495,-46.444],'Morumbi':[-23.62,-46.7],'Vila Olímpia':[-23.595,-46.686],'Moema':[-23.601,-46.665],'Panamby':[-23.632,-46.722],'Embu das Artes':[-23.649,-46.852],'São Roque':[-23.529,-47.135],'Guararema':[-23.415,-46.035],'Jundiaí':[-23.186,-46.884],'Itu':[-23.264,-47.299],'Santos':[-23.96,-46.33],'Vinhedo':[-23.098,-47.01],'Cotia':[-23.6,-46.88],'São Bernardo do Campo':[-23.77,-46.52],'Atibaia':[-23.117,-46.55],'Holambra':[-22.633,-47.056],'Santana de Parnaíba':[-23.444,-46.918],'Campinas':[-22.89,-47.05],'Santo André':[-23.66,-46.53],'Pompeia':[-23.533,-46.685],'Vila Clementino':[-23.598,-46.645],'Chácara Santo Antônio':[-23.631,-46.703],'Bixiga':[-23.559,-46.646],'Higienópolis':[-23.545,-46.656],'Vila Leopoldina':[-23.528,-46.733],'Jardim Anália Franco':[-23.558,-46.556],'Perdizes':[-23.537,-46.672],'Bela Vista':[-23.559,-46.65],'Bom Retiro':[-23.528,-46.638],'República':[-23.546,-46.644],'Consolação':[-23.549,-46.647],'Guarulhos':[-23.45,-46.53],'Barueri':[-23.5,-46.85],'Santana':[-23.502,-46.625],'Santo Amaro':[-23.652,-46.71],'Itaim Bibi':[-23.584,-46.678],'Interlagos':[-23.69,-46.695],'Vila das Mercês':[-23.615,-46.605],'Tucuruvi':[-23.48,-46.605],'Vila Guilherme':[-23.513,-46.612],'Parque São Jorge':[-23.535,-46.565],'Vila Formosa':[-23.565,-46.545],'Vila Maria':[-23.513,-46.585],'Cambuci':[-23.568,-46.62],'Vila Nova Conceição':[-23.595,-46.672],'Vila Cordeiro':[-23.62,-46.698],'Alto da Boa Vista':[-23.645,-46.695],'Jardim Íris':[-23.505,-46.72],'Centro':[-23.545,-46.63],'Jardim Paulista':[-23.57,-46.66],'Lauzane Paulista':[-23.475,-46.645],'Jardins':[-23.565,-46.67],'Aricanduva':[-23.566,-46.505],'Indianópolis':[-23.61,-46.655]};
@@ -226,9 +229,20 @@ function tom(){if(cab.classList.contains('fixo'))return;const s=$('slides'),l=do
 function troca(){const s=$('slides'),l=document.querySelector('.logo').getBoundingClientRect(),k=Math.floor((s.scrollLeft+l.left-s.getBoundingClientRect().left+l.width/2)/s.clientWidth);
   $('inicio').classList.toggle('claro',!!s.children[k]?.classList.contains('lc'))}
 $('slides').addEventListener('load',tom,true);$('slides').addEventListener('scroll',troca,{passive:true});addEventListener('resize',tom);
-const vai=k=>{cur=(k+DEST.length)%DEST.length;$('slides').scrollTo({left:cur*$('slides').clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});marca()},marca=()=>$('pos').textContent=`${cur+1} de ${DEST.length}`;
+/* Depois do último vem uma cópia do primeiro, para a volta ao começo andar para a frente */
+const sl=$('slides'),ND=DEST.length,onde=()=>Math.round(sl.scrollLeft/sl.clientWidth),marca=()=>$('pos').textContent=`${cur+1} de ${ND}`;
+if(ND>1){const c=sl.children[0].cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelector('a').tabIndex=-1;sl.append(c)}
+const recua=()=>{if(onde()>=ND)sl.scrollTo({left:0,behavior:'instant'})};
+const vai=k=>{recua();cur=(k+ND)%ND;sl.scrollTo({left:(k===ND&&ND>1?ND:cur)*sl.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});marca()};
 $('ant').onclick=()=>vai(cur-1);$('seg').onclick=()=>vai(cur+1);marca();
-$('slides').addEventListener('scrollend',()=>{cur=Math.round($('slides').scrollLeft/$('slides').clientWidth);marca()});
+sl.addEventListener('scrollend',()=>{recua();cur=onde()%ND;marca()});
+/* Com a tela parada por 5 segundos, passa para o próximo. Qualquer toque, rolagem, tecla ou movimento do mouse recomeça a contagem.
+   Não passa com a aba escondida, com uma janela aberta, com o destaque fora da tela ou com o teclado dentro dele. */
+let relogio;const espera=()=>{clearTimeout(relogio);if(ND>1&&!document.hidden)relogio=setTimeout(()=>{
+  if(!document.querySelector('dialog[open]')&&sl.getBoundingClientRect().bottom>innerHeight*.3&&!sl.matches(':focus-visible,:has(:focus-visible)'))vai(onde()%ND+1);espera()},5000);
+  const m=sl.children[onde()+1]?.querySelector('img');if(m&&document.readyState==='complete')m.loading='eager'};
+for(const e of ['pointerdown','pointermove','touchmove','wheel','keydown','scroll','load'])addEventListener(e,espera,{passive:true});
+document.addEventListener('visibilitychange',espera);espera();
 $('slides').addEventListener('keydown',e=>{if(e.target===$('slides')&&/Arrow(Left|Right)/.test(e.key)){e.preventDefault();vai(cur+(e.key==='ArrowRight'?1:-1))}});
 /* No celular a faixa presa vira uma linha só, que anda para o lado. A margem guarda a altura que sobrou, para a página não pular */
 const grud=()=>{const b=$('bar'),f=b.getBoundingClientRect().top<=9;if(f===b.classList.contains('fixo'))return;const a=b.offsetHeight;if(f){b.classList.add('fixo');b.style.marginBottom=a-b.offsetHeight+'px'}else{b.classList.remove('fixo');b.style.marginBottom='';b.scrollLeft=0}};addEventListener('scroll',grud,{passive:true});addEventListener('resize',()=>{$('bar').classList.remove('fixo');$('bar').style.marginBottom='';grud()});grud();
