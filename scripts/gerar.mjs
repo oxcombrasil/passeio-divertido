@@ -26,7 +26,7 @@ function foto(f, padrao, onde) {
   const nome = arquivo(f.arquivo);
   if (!existsSync(RAIZ + 'img/' + nome)) erros.push(`${onde}: a foto img/${nome} não existe`);
   if (nome.startsWith('capa-')) return {arq: nome, titulo: 'Ilustração', autor: 'Passeio Divertido', url: '', lic: ''};
-  return {arq: nome === padrao ? undefined : nome, titulo: f.titulo || f.legenda || 'Foto', autor: f.autor || 'autor não informado', url: f.link || '', lic: f.licenca || ''};
+  return {arq: nome === padrao ? undefined : nome, titulo: f.titulo || f.legenda || 'Foto', autor: f.autor || 'autor não informado', url: f.link || '', lic: f.licenca || '', real: f.do_lugar ? 1 : undefined};
 }
 
 const NOMES = 'conteudo/avaliacoes-nomes.json';

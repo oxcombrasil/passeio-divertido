@@ -57,6 +57,14 @@ const FERIADO=/12-(24|25|31)|01-(01|25)$/;
 const duvida=(p,q)=>p.conf||FERIADO.test(q.slice(5));
 function abre(p,q){const d=dt(q).getDay();if((p.de&&q<p.de)||(p.ate&&q>p.ate)||(p.d&&!p.d.includes(d))||(p.dl&&!p.dl.includes(q))||(p.fecha||[]).includes(q.slice(5)))return false;
   if(q===mais(0)){const h=horas(p,d);if(h&&agora()>=Math.min(h.u,h.z-.5))return false}return true}
+/* Sugestão do dia: a mesma para todo mundo, sem sorteio. Entre os que abrem no dia, com horário certo e foto do próprio lugar, vai o que está há mais tempo sem aparecer.
+   Como no resto do site, a partir das 17h (em São Paulo, UTC-3) já vale o dia seguinte: somar 4 horas ao UTC vira a data nessa hora */
+function sugestao(){const fim=new Date(Date.now()+144e5).toISOString().slice(0,10),vez=new Map();let r=null;
+  const vale=(p,q)=>{const d=dt(q).getDay();return!!p.d&&!p.conf&&!p.sn&&p.d.includes(d)&&!(p.de&&q<p.de)&&!(p.ate&&q>p.ate)&&!(p.dl&&!p.dl.includes(q))&&!(p.fecha||[]).includes(q.slice(5))};
+  const l=PASSEIOS.filter(p=>FOTOS[p.im]?.real);
+  for(let d=new Date(2027,0,1),n=1;iso(d)<=fim;d.setDate(d.getDate()+1),n++){const q=iso(d);let a=l.filter(p=>vale(p,q));if(!a.length)a=PASSEIOS.filter(p=>vale(p,q));
+    r=a.reduce((x,p)=>!x||(vez.get(p)||0)<(vez.get(x)||0)?p:x,null);if(r)vez.set(r,n)}
+  return r}
 const datas=q=>{if(!q)return[];if(q!=='fds')return[q];const w=new Date().getDay();return w===0?[mais(0)]:[mais(6-w),mais(7-w)]};
 
 const rs=v=>v===0?'Grátis':'R$\u00a0'+v.toLocaleString('pt-BR',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2});
@@ -253,6 +261,7 @@ $('cg').onclick=e=>{const b=e.target.closest('[data-q]');if(b){$('cal').close();
 $('cg').onkeydown=e=>{const n={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7}[e.key],p={PageUp:-1,PageDown:1}[e.key];if(!n&&!p)return;e.preventDefault();if(n){const d=dt(foco);d.setDate(d.getDate()+n);foco=limita(d)}else foco=pulaMes(foco,p);calendario();focaDia()};
 $('cq0').onclick=()=>{$('cal').close();muda({q:''});volta()};$('cf').onclick=()=>$('cal').close();
 $('cal').onclick=e=>{if(e.target!==$('cal'))return;const r=$('cal').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('cal').close()};
+{const p=sugestao();if(p){$('sugestao').href=url(p.im);$('sugestao').setAttribute('aria-label','Sugestão do dia: '+p.n)}}
 $('total').textContent=PASSEIOS.length;$('notafoto').textContent=NOTA_FOTOS;
 const licenca=l=>String(l||'').replace(/^CC (BY(?:-SA)?) (\d\.\d)/,(t,k,v)=>`<a href="https://creativecommons.org/licenses/${k.toLowerCase()}/${v}/">${t}</a>`);
 $('cred').innerHTML=[...new Map(Object.values(FOTOS).filter(f=>f.url).map(f=>[f.url,f])).values()].map(f=>`<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)}</a>, ${esc(f.autor)}, ${licenca(esc(f.lic))}</li>`).join('');
