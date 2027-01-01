@@ -46,11 +46,8 @@
       "passeio": "museu-do-futebol",
       "titulo": "Para quem vive com a bola",
       "foto": {
-        "arquivo": "/img/hero-museu-do-futebol.jpg",
-        "titulo": "Football",
-        "autor": "Tyler Yeo",
-        "licenca": "CC BY 2.0",
-        "link": "https://www.flickr.com/photos/tylermyeo/5199176410"
+        "arquivo": "/img/museu-do-futebol-fachada.jpg",
+        "titulo": "Fachada do Estádio do Pacaembu, onde fica o Museu do Futebol"
       }
     }
   ]
