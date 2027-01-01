@@ -6,12 +6,10 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/museu-catavento-1.jpg",
-      "legenda": "Fachada do Palácio das Indústrias, onde fica o museu",
+      "arquivo": "/img/museu-catavento-fachada.jpg",
+      "legenda": "O Palácio das Indústrias, sede do museu, visto do jardim",
       "do_lugar": true,
-      "autor": "Mike Peel (mikepeel.net)",
-      "licenca": "CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:At_Catavento%2C_S%C3%A3o_Paulo_2019_113.jpg"
+      "autor": "Divulgação Museu Catavento"
     },
     {
       "arquivo": "/img/museu-catavento-2.jpg",
@@ -68,6 +66,14 @@
       "autor": "Mike Peel (mikepeel.net)",
       "licenca": "CC BY-SA 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:At_Catavento%2C_S%C3%A3o_Paulo_2019_255.jpg"
+    },
+    {
+      "arquivo": "/img/museu-catavento-1.jpg",
+      "legenda": "Fachada do Palácio das Indústrias, onde fica o museu",
+      "do_lugar": true,
+      "autor": "Mike Peel (mikepeel.net)",
+      "licenca": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:At_Catavento%2C_S%C3%A3o_Paulo_2019_113.jpg"
     }
   ],
   "zona": "centro",
