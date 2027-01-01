@@ -5,7 +5,13 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/capa-musica-3.jpg"
+      "arquivo": "/img/karaoke-do-mam.jpg",
+      "legenda": "Foto ilustrativa: menina com óculos gigantes estendendo um microfone",
+      "mostrar_topo": true,
+      "titulo": "Menina com óculos gigantes estendendo um microfone",
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
     }
   ],
   "comeca_em": "2027-01-09",

@@ -106,7 +106,7 @@ const FOTOS={
 "brincando-com-argila":{"titulo":"Duas crianças modelando argila à mesa","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "bombeiro-mirim":{"titulo":"Menino com roupa e capacete de bombeiro","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "brinquedos-opticos":{"titulo":"Flipbook com uma bola quicando e disco de papel com coelhos pulando","autor":"Gui Rocha","url":"","lic":""},
-"karaoke-do-mam":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
+"karaoke-do-mam":{"titulo":"Menina com óculos gigantes estendendo um microfone","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "mascaras-de-papel":{"titulo":"Criança decorando uma máscara de papel","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "tecelagem-com-papel":{"titulo":"Crianças recortando papel","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "argila-para-brincar-e-modelar":{"titulo":"Crianças modelando argila em um ateliê","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
