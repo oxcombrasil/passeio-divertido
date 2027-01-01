@@ -143,7 +143,9 @@ header{padding:12px}.gr.ig{display:none}.lg{height:44px}.logo small{display:none
 /* Divulgue seu evento */
 .div{padding:56px 24px 16px}.div .w{display:flex;align-items:center;gap:16px 40px;max-width:920px;background:#ffeee6;color:#141d2e;border-radius:20px;padding:26px 32px}.div .w>div:first-child{flex:1}.div h2{font-size:19.8px}.div p{margin-top:6px;max-width:48ch;font-size:15px}
 .dvb{flex:none}.dvb .ok{display:inline-flex;align-items:center;min-height:46px;background:none;border:1px solid #141d2e66;color:#141d2e;text-decoration:none;font-size:13.5px}.dvb .ok:hover{background:#ffdccd}.div .dvb p{font-size:14px}.dvb b{font-weight:600;font-size:13px}.dvb button{border:0;background:none;padding:10px 4px;text-decoration:underline;font-weight:600;font-size:13px}a.lk{text-decoration:none;color:var(--ink)}
-@media(max-width:860px){.div{padding:40px 16px 0}.div .w{flex-direction:column;align-items:stretch;padding:22px 20px}.dvb .ok{width:100%;justify-content:center}}
+/* No celular o box é uma faixa baixa, com o botão ao lado. O e-mail fica só no computador e na página Sobre nós */
+@media(max-width:860px){.div{padding:28px 16px 0}.div .w{gap:14px;padding:14px 16px;border-radius:16px}.div h2{font-size:16.5px}.div p{margin-top:3px;font-size:13.5px;line-height:1.35}.dvb p{display:none}.dvb .ok{min-height:44px;padding:0 18px}}
+@media(max-width:600px){.dvb .ok span{display:none}}
 /* Livrarias, restaurantes e lojas */
 .lv .st::before{background:currentColor}.lv .st.du::before{background:none;border:2px solid currentColor}.lv .st.no::before{opacity:.5}
 .cp:disabled{opacity:.5;cursor:default}
