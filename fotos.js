@@ -112,7 +112,7 @@ const FOTOS={
 "argila-para-brincar-e-modelar":{"titulo":"Crianças modelando argila em um ateliê","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "agua-primeiro-brinquedo-sonoro":{"arq":"capa-musica-4.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "ferias-na-casa":{"titulo":"Crianças fazendo trabalhos manuais","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
-"chaveiro-em-pixel-art":{"arq":"capa-oficina-5.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
+"chaveiro-em-pixel-art":{"titulo":"Chaveiros de miçangas em formato de coração e de arco-íris","autor":"Imagem gerada por IA","url":"","lic":""},
 "grupo-triii-dia-de-festa":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "invente-seu-pokemon":{"arq":"capa-oficina-1.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "cantinho-do-joe":{"arq":"capa-musica-2.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
