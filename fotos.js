@@ -119,7 +119,7 @@ const FOTOS={
 "bloco-sainha-de-chita":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "folia-passarinheira":{"arq":"capa-musica-1.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "3-palavrinhas-3pe10":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
-"hero-parque-ibirapuera":{"arq":"hero-ibirapuera-obelisco.jpg","titulo":"O lago do Ibirapuera com o Obelisco ao fundo","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
+"hero-parque-ibirapuera":{"arq":"hero-ibirapuera-lago.jpg","titulo":"O lago do Ibirapuera com o Obelisco ao fundo","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "hero-museu-catavento":{"titulo":"Canadian Museum of Nature, McLeod St, Ottawa (492037)","autor":"Robert Linsdell","url":"https://www.flickr.com/photos/boblinsdell/9447770293","lic":"CC BY 2.0"},
 "hero-museu-do-ipiranga":{"titulo":"Villa Vizcaya, Miami FL 2013","autor":"Jorge Elías","url":"https://www.flickr.com/photos/italintheheart/11658289473","lic":"CC BY 2.0"},
 "hero-jardim-botanico":{"titulo":"TSUTSUZI fest. at NEZU Shrine","autor":"kobakou","url":"https://www.flickr.com/photos/kobakou/4579759931","lic":"CC BY 2.0"},
