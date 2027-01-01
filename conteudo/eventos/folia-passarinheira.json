@@ -5,7 +5,13 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/capa-musica-1.jpg"
+      "arquivo": "/img/folia-passarinheira.jpg",
+      "legenda": "Foto ilustrativa: menina sorrindo no meio de confetes coloridos",
+      "mostrar_topo": true,
+      "titulo": "Menina sorrindo no meio de confetes coloridos",
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
     }
   ],
   "comeca_em": "2027-01-30",

@@ -119,7 +119,7 @@ const FOTOS={
 "encanto-musica-e-circo":{"arq":"capa-musica-1.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "roda-de-samba-da-palhaca-rubra":{"arq":"capa-musica-2.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "bloco-sainha-de-chita":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
-"folia-passarinheira":{"arq":"capa-musica-1.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
+"folia-passarinheira":{"titulo":"Menina sorrindo no meio de confetes coloridos","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "3-palavrinhas-3pe10":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "hero-parque-ibirapuera":{"arq":"hero-ibirapuera-lago.jpg","titulo":"O lago do Ibirapuera com o Obelisco ao fundo","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "hero-museu-catavento":{"arq":"hero-catavento-fachada.jpg","titulo":"Museu Catavento visto do jardim","autor":"Divulgação Museu Catavento","url":"","lic":""},
