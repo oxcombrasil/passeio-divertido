@@ -104,7 +104,7 @@ const FOTOS={
 "ferias-no-catavento":{"titulo":"Criança plantando sementes em um vaso","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "musica-para-pequenos":{"arq":"capa-musica-4.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "brincando-com-argila":{"titulo":"Duas crianças modelando argila à mesa","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
-"bombeiro-mirim":{"arq":"capa-oficina-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
+"bombeiro-mirim":{"titulo":"Menino com roupa e capacete de bombeiro","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "brinquedos-opticos":{"arq":"capa-oficina-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "karaoke-do-mam":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "mascaras-de-papel":{"titulo":"Criança decorando uma máscara de papel","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},

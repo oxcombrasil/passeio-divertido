@@ -166,7 +166,7 @@ const capa = slug => fotos[slug].arq || slug + '.jpg';
 rmSync(RAIZ + 'passeios', {recursive: true, force: true});
 for (const p of passeios) {
   const c = visiveis.find(x => x.slug === p.im);
-  const album = c.fotos.map(f => ({src: arquivo(f.arquivo), legenda: texto(f.legenda), titulo: texto(f.titulo), autor: f.autor || (arquivo(f.arquivo).startsWith('capa-') ? 'Ilustração do Passeio Divertido' : 'autor não informado'), lic: f.licenca || '', url: f.link || '', real: !!f.do_lugar, capa: arquivo(f.arquivo).startsWith('capa-')}));
+  const album = c.fotos.map(f => ({src: arquivo(f.arquivo), legenda: texto(f.legenda), titulo: texto(f.titulo), autor: f.autor || (arquivo(f.arquivo).startsWith('capa-') ? 'Ilustração do Passeio Divertido' : 'autor não informado'), lic: f.licenca || '', url: f.link || '', real: !!f.do_lugar, topo: !!f.mostrar_topo, capa: arquivo(f.arquivo).startsWith('capa-')}));
   mkdirSync(`${RAIZ}passeios/${p.im}`, {recursive: true});
   writeFileSync(`${RAIZ}passeios/${p.im}/index.html`, pagina(p, c, album, passeios, capa, SITE, HOJE));
 }

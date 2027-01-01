@@ -5,7 +5,13 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/capa-oficina-3.jpg"
+      "arquivo": "/img/bombeiro-mirim.jpg",
+      "legenda": "Foto ilustrativa: menino com roupa e capacete de bombeiro",
+      "mostrar_topo": true,
+      "titulo": "Menino com roupa e capacete de bombeiro",
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
     }
   ],
   "comeca_em": "2027-01-09",
