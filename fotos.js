@@ -1,7 +1,7 @@
 /* Arquivo gerado por scripts/gerar.mjs. Não edite aqui: mude em conteudo/ ou no painel em /admin/. */
 const NOTA_FOTOS="Quase todas as fotos são ilustrativas e não mostram os lugares citados.";
 const FOTOS={
-"museu-do-futebol":{"arq":"museu-do-futebol-fachada.jpg","titulo":"Fachada do Estádio do Pacaembu, onde fica o Museu do Futebol","autor":"autor não informado","url":"","lic":""},
+"museu-do-futebol":{"arq":"museu-do-futebol-pacaembu.jpg","titulo":"Fachada do Estádio do Pacaembu, onde fica o Museu do Futebol","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "parque-da-ciencia-butantan":{"titulo":"snake","autor":"LongitudeLatitude","url":"https://www.flickr.com/photos/longitudelatitude/3819075931","lic":"CC BY 2.0"},
 "parque-villa-lobos":{"titulo":"IMG_9122","autor":"Christos Loufopoulos","url":"https://www.flickr.com/photos/ophilos/7164954462","lic":"CC BY 2.0"},
 "familia-no-parque":{"titulo":"ボールプール1","autor":"wtnb75t","url":"https://www.flickr.com/photos/15155041@N05/2700326161","lic":"CC BY 2.0"},
@@ -125,5 +125,5 @@ const FOTOS={
 "hero-museu-catavento":{"arq":"hero-catavento-fachada.jpg","titulo":"Museu Catavento visto do jardim","autor":"Divulgação Museu Catavento","url":"","lic":""},
 "hero-museu-do-ipiranga":{"arq":"hero-ipiranga-aerea.jpg","titulo":"Vista aérea do Museu Paulista","autor":"ProtoplasmaKid","url":"https://commons.wikimedia.org/wiki/File:Museo_Paulista_desde_el_aire_01_(cropped).jpg","lic":"CC BY 4.0, reduzida"},
 "hero-jardim-botanico":{"arq":"hero-jardim-botanico-estufas.jpg","titulo":"As estufas e o espelho d'água do Jardim Botânico de São Paulo","autor":"Andre Machado","url":"https://unsplash.com/photos/oc9RipEQDZU","lic":"licença Unsplash"},
-"hero-museu-do-futebol":{"arq":"museu-do-futebol-fachada.jpg","titulo":"Fachada do Estádio do Pacaembu, onde fica o Museu do Futebol","autor":"autor não informado","url":"","lic":""}
+"hero-museu-do-futebol":{"arq":"hero-museu-do-futebol-pacaembu.jpg","titulo":"Fachada do Estádio do Pacaembu, onde fica o Museu do Futebol","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"}
 };

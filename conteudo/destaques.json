@@ -46,8 +46,11 @@
       "passeio": "museu-do-futebol",
       "titulo": "Para quem vive com a bola",
       "foto": {
-        "arquivo": "/img/museu-do-futebol-fachada.jpg",
-        "titulo": "Fachada do Estádio do Pacaembu, onde fica o Museu do Futebol"
+        "arquivo": "/img/hero-museu-do-futebol-pacaembu.jpg",
+        "titulo": "Fachada do Estádio do Pacaembu, onde fica o Museu do Futebol",
+        "autor": "Magnific",
+        "licenca": "licença do banco de imagens Magnific",
+        "link": "https://www.magnific.com"
       }
     }
   ]
