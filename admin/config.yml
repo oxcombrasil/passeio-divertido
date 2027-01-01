@@ -525,7 +525,7 @@ collections:
             widget: object
             required: false
             condition: { field: tipo, value: livraria }
-            hint: 'Preencha os três para a capa nova aparecer na lista de livrarias. Enquanto faltar um, o site usa o desenho.'
+            hint: 'Com logo e cor, a capa nova já aparece. A foto da fachada pode entrar depois.'
             fields:
               - { name: fachada, label: Foto da fachada, widget: image, choose_url: false, required: false, hint: 'Deitada, com pelo menos 900 pixels de largura. O site mostra na proporção 5 por 3.' }
               - { name: logo, label: Logo, widget: image, choose_url: false, required: false, hint: 'PNG ou SVG com fundo transparente, na versão que aparece bem sobre a cor.' }

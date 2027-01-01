@@ -100,12 +100,12 @@ for (const p of pasta('conteudo/lugares').filter(p => !p.oculto).sort((a, b) => 
   if (!ZONAS.includes(p.zona) || !TIPOS[p.tipo]) { erros.push(`${p.slug}: zona ou tipo desconhecido`); continue; }
   const f = vazio(p.fotos) ? undefined : p.fotos.map(f => foto(f, '', p.slug));
   const tg = p['filtros_' + p.tipo] ?? [];
-  // Capa com a marca da livraria: só vale com fachada, logo e cor. Enquanto faltar algo, fica o desenho
-  const m = p.tipo === 'livraria' && p.capa_marca || {}, marca = ['fachada', 'logo', 'cor'].filter(k => vazio(m[k]));
-  if (marca.length && marca.length < 3) esperando.push(`${p.nome} (${marca.join(', ')})`);
+  // Capa com a marca da livraria: vale com logo e cor, e a fachada pode entrar depois. Sem logo ou sem cor, fica o desenho
+  const m = p.tipo === 'livraria' && p.capa_marca || {}, marca = ['logo', 'cor'].filter(k => vazio(m[k]));
+  if (!marca.length && vazio(m.fachada)) esperando.push(p.nome);
   if (!marca.length) {
     if (!/^#[0-9a-f]{6}$/i.test(m.cor)) erros.push(`${p.slug}: a cor da capa precisa ser como #522c85`);
-    for (const k of ['fachada', 'logo']) if (!existsSync(RAIZ + 'img/' + arquivo(m[k]))) erros.push(`${p.slug}: a imagem img/${arquivo(m[k])} não existe`);
+    for (const k of ['fachada', 'logo']) if (!vazio(m[k]) && !existsSync(RAIZ + 'img/' + arquivo(m[k]))) erros.push(`${p.slug}: a imagem img/${arquivo(m[k])} não existe`);
   }
   const v = {
     sl: p.slug, n: p.nome.trim(), z: p.zona, b: p.bairro, e: p.endereco, x: p.frase, tg, m: desenho(p.tipo, tg, p.desenho), co: paginasLugar.length % CORES.length,
@@ -113,13 +113,13 @@ for (const p of pasta('conteudo/lugares').filter(p => !p.oculto).sort((a, b) => 
     d: dias(p.dias), h: texto(p.horario), conf: p.horario && p.confirmar_horario ? 1 : undefined,
     nt: p.noite === 'dia_e_noite' ? dias(p.noite_dias) ?? 1 : undefined, sn: p.noite === 'so_noite' ? 1 : undefined,
     fecha: vazio(p.datas_fechado) ? undefined : p.datas_fechado.map(diaMes), k: texto(p.observacao),
-    im: f?.[0].arq, mc: marca.length ? undefined : [arquivo(m.fachada), arquivo(m.logo), m.cor, letra(m.cor), `${comprido(arquivo(m.logo)) ? ' lc' : ''}${m.mostrar_nome ? ' nm' : ''}` || undefined].filter(Boolean), jaNoSite: passeios.some(q => q.im === p.ja_no_site) ? p.ja_no_site : undefined,
+    im: f?.[0].arq, mc: marca.length ? undefined : [vazio(m.fachada) ? '' : arquivo(m.fachada), arquivo(m.logo), m.cor, letra(m.cor), `${comprido(arquivo(m.logo)) ? ' lc' : ''}${m.mostrar_nome ? ' nm' : ''}` || undefined].filter(x => x !== undefined), jaNoSite: passeios.some(q => q.im === p.ja_no_site) ? p.ja_no_site : undefined,
   };
   lugares[TIPOS[p.tipo]].push(v);
   paginasLugar.push({v, p});
 }
 
-if (esperando.length) console.log(`Capas com a marca que ainda esperam algo: ${esperando.join('; ')}`);
+if (esperando.length) console.log(`Capas ainda sem a foto da fachada: ${esperando.join('; ')}`);
 if (erros.length) {
   for (const e of erros) console.error(`${process.env.GITHUB_ACTIONS ? '::error::' : 'Erro: '}${e}`);
   process.exit(1);
@@ -144,7 +144,7 @@ const IDEIAS=${JSON.stringify(ideias)};
 for(const p of PASSEIOS)for(const f of p.pf||[])if(f.de<=hoje){p.a=f.a;if(f.c)p.c=f.c;if(f.gp)p.gp=f.gp}}
 `);
 writeFileSync(RAIZ + 'lugares.js', `/* Arquivo gerado por scripts/gerar.mjs. Não edite aqui: mude em conteudo/lugares/ ou no painel em /admin/.
-   Mesmos campos de passeios.js, mais sl: página em lugares/ | tg: filtros | m e co: desenho e cor da capa quando não há foto | im: primeira foto | mc: capa com a marca [fachada, logo, cor, cor da letra, ajustes] | jaNoSite: endereço do passeio que já fala deste lugar */
+   Mesmos campos de passeios.js, mais sl: página em lugares/ | tg: filtros | m e co: desenho e cor da capa quando não há foto | im: primeira foto | mc: capa com a marca [fachada ou vazio, logo, cor, cor da letra, ajustes] | jaNoSite: endereço do passeio que já fala deste lugar */
 ${Object.entries(lugares).map(([k, l]) => `const ${k}=[\n${linhas(l)}\n];`).join('\n')}
 const FILTROS=${JSON.stringify(Object.fromEntries(Object.values(LISTAS).map(t => [t.chave, t.tg])))};
 const CORES=${JSON.stringify(CORES)};
