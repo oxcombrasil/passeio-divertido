@@ -48,6 +48,7 @@ const FOTOS={
 "planetario-do-ibirapuera":{"titulo":"Milky Way's Galactic Core - Cayo District, Belize - August 2015","autor":"Thomas Shahan","url":"https://www.flickr.com/photos/49580580@N02/19935074914","lic":"CC BY 2.0"},
 "ferias-no-mam":{"titulo":"Crianças mostrando peças feitas com palitos coloridos","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "museu-do-ipiranga":{"arq":"museu-do-ipiranga-aerea.jpg","titulo":"Vista aérea do Museu Paulista","autor":"ProtoplasmaKid","url":"https://commons.wikimedia.org/wiki/File:Museo_Paulista_desde_el_aire_01_(cropped).jpg","lic":"CC BY 4.0, cortada"},
+"museu-do-ipiranga#2":{"arq":"museu-do-ipiranga-2.jpg","titulo":"O Museu do Ipiranga visto do jardim","autor":"Guilherme Bellotti","url":"https://unsplash.com/photos/LEah4c0QyV4","lic":"licença Unsplash"},
 "museu-de-zoologia-da-usp":{"titulo":"DSC00047.JPG","autor":"Brood_wich","url":"https://www.flickr.com/photos/brood_wich/1865098861","lic":"CC BY 2.0"},
 "parque-cientec":{"titulo":"Velocaraptor","autor":"Iain A Wanless","url":"https://www.flickr.com/photos/reemul/5676236319","lic":"CC BY 2.0"},
 "jardim-botanico":{"arq":"jardim-botanico-estufas.jpg","titulo":"As estufas e o espelho d'água do Jardim Botânico de São Paulo","autor":"Andre Machado","url":"https://unsplash.com/photos/oc9RipEQDZU","lic":"licença Unsplash"},

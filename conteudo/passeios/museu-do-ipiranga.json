@@ -12,6 +12,15 @@
       "licenca": "CC BY 4.0, cortada",
       "link": "https://commons.wikimedia.org/wiki/File:Museo_Paulista_desde_el_aire_01_(cropped).jpg",
       "do_lugar": true
+    },
+    {
+      "arquivo": "/img/museu-do-ipiranga-2.jpg",
+      "titulo": "O Museu do Ipiranga visto do jardim",
+      "legenda": "O museu visto do jardim",
+      "autor": "Guilherme Bellotti",
+      "licenca": "licença Unsplash",
+      "link": "https://unsplash.com/photos/LEah4c0QyV4",
+      "do_lugar": true
     }
   ],
   "zona": "sul",
