@@ -6,6 +6,8 @@ const PINO=ic('<path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/>
 const ZN={norte:'Zona Norte',sul:'Zona Sul',leste:'Zona Leste',oeste:'Zona Oeste',centro:'Centro',arredores:'Arredores'};
 const TEMAS=[['ar','Parques e natureza','Gramado, parquinho, trilha e água. Leve lanche, protetor e uma troca de roupa.'],['bicho','Bichos de perto','De cobras a tubarões, para quem adora perguntar o nome de tudo.'],['diversao','Diversão e aventura','Montanha-russa, kart, cama elástica e muita energia para gastar.'],['ciencia','Ciência e descobertas','Planetas, experiências e salas para mexer em tudo.'],['museu','Museus e arte','Futebol, palavras, história e exposições. Boa parte tem um dia de entrada grátis.'],['show','Circo, teatro e histórias','Para dar risada, ver um espetáculo e ouvir uma boa história.'],['cidade','Descobrir a cidade','São Paulo vista do alto, do trem e a pé.'],['bate','Bate e volta','Cidades perto da capital para passar o dia fora.']];
 const TIPOS={ar:'Parques e natureza',bicho:'Bichos',diversao:'Diversão e aventura',ciencia:'Ciência e descobertas',museu:'Museus e arte',show:'Circo, teatro e histórias',cidade:'Descobrir a cidade',bate:'Bate e volta',musica:'Música',oficina:'Oficinas',ferias:'Só nestas férias'};
+/* No celular o campo Tipo é estreito e mostra o nome curto */
+const CURTO={ar:'Parques',bicho:'Bichos',diversao:'Diversão',ciencia:'Ciência',museu:'Museus',show:'Circo e teatro',cidade:'A cidade',ferias:'Férias',brinquedos:'Brinquedos'};
 /* Lugares e programações de outro tema que também têm música ou oficina */
 const EVT={musica:1,oficina:1},ehTipo=(p,t)=>p.tm===t||!!p.tx?.includes(t);
 /* Os destaques entram em ordem sorteada a cada visita, e o primeiro nunca é o mesmo da visita anterior */
@@ -146,7 +148,7 @@ const zero=()=>({...PADRAO(),cat:S.cat});
 function desenha(){
   const f=document.activeElement?.dataset?.f;document.body.classList.toggle('noite',S.t==='noite');
   $('vq').textContent=S.q==='fds'?'Fim de semana':Mai(quando(S.q));$('vo').textContent=S.de?'Perto de mim':(S.z==='todas'?'Todo lugar':ZN[S.z]);
-  $('vt').textContent=CATS[S.cat]||TIPOS[S.tm]||'Passeios';
+  $('vt').textContent=(matchMedia('(max-width:980px)').matches&&CURTO[S.cat||S.tm])||CATS[S.cat]||TIPOS[S.tm]||'Passeios';
   $('vi').textContent=!S.i.length?'Todas':S.i.length===1?Mai(anos(S.i[0])):S.i.length===2?S.i.map(i=>i||'bebê').join(' e ')+' anos':S.i.length+' crianças';
   $('vv').textContent=S.r===null?'Qualquer':S.r==='mais'?'R$\u00a0200 ou +':VAL.find(v=>v[0]===S.r)[1];
   const lj=!!S.cat&&!soSal;$('vn').textContent={dia:'Dia',noite:'Noite'}[S.t]||'Dia e noite';$('rl').textContent=lj?'O que tem':'Ambiente';
