@@ -50,7 +50,7 @@ const FOTOS={
 "museu-do-ipiranga":{"arq":"museu-do-ipiranga-aerea.jpg","titulo":"Vista aérea do Museu Paulista","autor":"ProtoplasmaKid","url":"https://commons.wikimedia.org/wiki/File:Museo_Paulista_desde_el_aire_01_(cropped).jpg","lic":"CC BY 4.0, cortada"},
 "museu-de-zoologia-da-usp":{"titulo":"DSC00047.JPG","autor":"Brood_wich","url":"https://www.flickr.com/photos/brood_wich/1865098861","lic":"CC BY 2.0"},
 "parque-cientec":{"titulo":"Velocaraptor","autor":"Iain A Wanless","url":"https://www.flickr.com/photos/reemul/5676236319","lic":"CC BY 2.0"},
-"jardim-botanico":{"titulo":"Untitled","autor":"Jeremy Rebelka","url":"https://www.flickr.com/photos/jeremyrebelka/3560237873/","lic":"CC BY 2.0"},
+"jardim-botanico":{"arq":"jardim-botanico-estufas.jpg","titulo":"As estufas e o espelho d'água do Jardim Botânico de São Paulo","autor":"Andre Machado","url":"https://unsplash.com/photos/oc9RipEQDZU","lic":"licença Unsplash"},
 "zoologico-de-sao-paulo":{"titulo":"P9270583 Oakland Zoo 20130927","autor":"Sarah Sammis","url":"https://www.flickr.com/photos/pussreboots/15552974345","lic":"CC BY 2.0"},
 "aquario-de-sao-paulo":{"titulo":"Chicago: September 2014: Shedd Aquarium","autor":"adam w","url":"https://www.flickr.com/photos/asw909/15260830600/","lic":"CC BY 2.0"},
 "parque-da-monica":{"titulo":"Untitled","autor":"Andréia Bohner","url":"https://www.flickr.com/photos/deia/2182770941","lic":"CC BY 2.0"},
