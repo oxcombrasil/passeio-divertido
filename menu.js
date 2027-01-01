@@ -1,7 +1,7 @@
 /* Menu do site: Sobre nós em cima, as categorias no meio e o contato embaixo. Um arquivo só para a home e as páginas internas.
    As categorias abrem a home já filtrada: quem lê o endereço (#tipo-ar, #eventos, #livrarias) é a função rota(), em home.js. */
 {
-const raiz=new URL('.',document.currentScript.src).href,EMAIL='passeiodivertidoadm@gmail.com';
+const raiz=new URL('.',document.currentScript.src).href,EMAIL='agenda@passeiodivertido.com.br';
 const GRUPOS=[
   ['Passeios',[['tipo-ar','Parques e natureza'],['tipo-bicho','Bichos'],['tipo-diversao','Diversão e aventura'],['tipo-ciencia','Ciência e descobertas'],['tipo-museu','Museus e arte'],['tipo-show','Circo, teatro e histórias'],['tipo-cidade','Descobrir a cidade'],['tipo-bate','Bate e volta']]],
   ['Eventos',[['eventos','Todos os eventos'],['tipo-musica','Música'],['tipo-oficina','Oficinas'],['tipo-ferias','Só nestas férias']]],
