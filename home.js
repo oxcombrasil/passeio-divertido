@@ -212,7 +212,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-sal],[data
   else{sal=sal.includes(d.sal)?sal.filter(n=>n!==d.sal):[...sal,d.sal];guarda('cp-salvos',sal);if(soSal)desenha();else{a.setAttribute('aria-pressed',sal.includes(d.sal));$('salvos').innerHTML=CORA+sal.length}}});
 $('limpar').onclick=()=>muda(zero());$('salvos').onclick=()=>{soSal=!soSal;desenha();if(soSal)$('ideias').scrollIntoView()};
 
-$('slides').innerHTML=DEST.map(([n,t],k)=>{const p=PASSEIOS.find(x=>x.n===n);return `<div class="sl"><img src="img/${FOTOS['hero-'+p.im]?.arq||'hero-'+p.im+'.jpg'}" alt="" ${k?'loading="lazy"':''}><a href="${url(p.im)}"><p>Destaque em ${esc(p.b)}</p><h2>${t}</h2><p class="fr">${esc(p.x)}</p><span class="vj">Ver o passeio ${SETA}</span></a></div>`}).join('');
+$('slides').innerHTML=DEST.map(([n,t],k)=>{const p=PASSEIOS.find(x=>x.n===n);return `<div class="sl"><img src="img/${FOTOS['hero-'+p.im]?.arq||'hero-'+p.im+'.jpg'}" alt="" ${k?'loading="lazy"':''}><a href="${url(p.im)}"><p class="lugar-sl">${esc(n)}</p><h2>${t}</h2><p class="fr">${esc(p.x)}</p><span class="vj">Ver o passeio ${SETA}</span></a></div>`}).join('');
 const cab=document.querySelector('.topo header');
 const linear=v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4,tela=document.createElement('canvas').getContext('2d',{willReadFrequently:true});
 function fotoClara(img){const c=img.getBoundingClientRect(),l=document.querySelector('.logo').getBoundingClientRect(),t=$('slides').getBoundingClientRect();

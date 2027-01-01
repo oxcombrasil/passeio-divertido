@@ -641,7 +641,7 @@ singletons:
         hint: 'As fotos grandes que passam no alto do site.'
         fields:
           - { name: passeio, label: Passeio, widget: relation, collection: passeios, value_field: '{{slug}}', display_fields: [nome], search_fields: [nome] }
-          - { name: titulo, label: Frase grande, widget: string }
+          - { name: titulo, label: Frase grande, widget: string, hint: 'O nome do lugar já aparece sozinho em cima dela.' }
           - { name: foto, label: Foto grande, widget: object, fields: [{ include: foto }] }
   - name: ideias
     label: Boas ideias da home
