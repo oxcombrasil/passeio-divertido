@@ -11,6 +11,8 @@ const EVT={musica:1,oficina:1},ehTipo=(p,t)=>p.tm===t||!!p.tx?.includes(t);
 /* Os destaques entram em ordem sorteada a cada visita, e o primeiro nunca é o mesmo da visita anterior */
 const DEST=[...DESTAQUES];for(let i=DEST.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[DEST[i],DEST[j]]=[DEST[j],DEST[i]]}
 try{if(DEST.length>1&&DEST[0][0]===localStorage.getItem('cp-destaque'))DEST.push(DEST.shift());localStorage.setItem('cp-destaque',DEST[0][0])}catch{}
+/* Os eventos também: cada um ganha um número sorteado a cada visita, e o que abre a faixa vai para o fim na visita seguinte */
+const SORTE=new Map(PASSEIOS.map(p=>[p.im,Math.random()]));try{const u=localStorage.getItem('cp-evento');if(SORTE.has(u))SORTE.set(u,1)}catch{}
 const DIA=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
 
 /* Centro aproximado de cada bairro, para ordenar o "Perto de mim". Bairro que não estiver aqui vai para o fim da lista. */
@@ -83,7 +85,8 @@ const ehEv=p=>!!p.ev||p.tm==='ferias';
 const acha=s=>PASSEIOS.filter(p=>!ehEv(p)&&serve(p,s));
 /* Primeiro dia em que o evento acontece, a partir da data escolhida; o que já passou dela vai para o fim */
 const proxima=(p,q)=>{const a=datas(q)[0]||mais(0),d=dt(a);for(let k=0;k<120;k++){const x=iso(d);if(abre(p,x))return x;d.setDate(d.getDate()+1)}return'9'+(p.de||'')};
-const eventos=s=>PASSEIOS.filter(p=>ehEv(p)&&serve(p,s,true)).map(p=>[proxima(p,s.q),p]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0).map(x=>x[1]);
+/* Na data em que o site abre, ou em qualquer dia, a ordem é a sorteada. Quem escolhe outra data vê primeiro o que acontece nela, com sorteio só entre os do mesmo dia */
+const eventos=s=>{const livre=!s.q||s.q===BASE(),x=(a,b)=>a<b?-1:a>b?1:0;return PASSEIOS.filter(p=>ehEv(p)&&serve(p,s,true)).map(p=>{const d=proxima(p,s.q);return[livre&&d<'9'?'':d,SORTE.get(p.im),p]}).sort((a,b)=>x(a[0],b[0])||a[1]-b[1]).map(x=>x[2])};
 /* Seis ideias variadas: no máximo duas do mesmo tipo e duas da mesma zona, enquanto der */
 function ideias(l){const o=ordena(l),r=[],n=(k,v)=>r.filter(p=>p[k]===v).length;
   if(!S.de)for(const p of o)if(r.length<6&&n('tm',p.tm)<2&&(S.z!=='todas'||n('z',p.z)<2))r.push(p);
@@ -141,7 +144,7 @@ const VAL=[[null,'Qualquer valor'],[0,'Grátis'],[50,'Até R$\u00a050'],[100,'At
 const zero=()=>({...PADRAO(),cat:S.cat});
 
 function desenha(){
-  const f=document.activeElement?.dataset?.f;document.body.classList.toggle('noite',S.t==='noite');tom();
+  const f=document.activeElement?.dataset?.f;document.body.classList.toggle('noite',S.t==='noite');
   $('vq').textContent=S.q==='fds'?'Fim de semana':Mai(quando(S.q));$('vo').textContent=S.de?'Perto de mim':(S.z==='todas'?'Todo lugar':ZN[S.z]);
   $('vt').textContent=CATS[S.cat]||TIPOS[S.tm]||'Passeios';
   $('vi').textContent=!S.i.length?'Todas':S.i.length===1?Mai(anos(S.i[0])):S.i.length===2?S.i.map(i=>i||'bebê').join(' e ')+' anos':S.i.length+' crianças';
@@ -217,18 +220,6 @@ $('limpar').onclick=()=>muda(zero());$('salvos').onclick=()=>{soSal=!soSal;desen
 
 $('slides').innerHTML=DEST.map(([n,t],k)=>{const p=PASSEIOS.find(x=>x.n===n);return `<div class="sl"><img src="img/${FOTOS['hero-'+p.im]?.arq||'hero-'+p.im+'.jpg'}" alt="" ${k?'loading="lazy"':''}><a href="${url(p.im)}"><p class="lugar-sl">${esc(n)}</p><h2>${t}</h2><p class="fr">${esc(p.x)}</p><span class="vj">Ver o passeio ${SETA}</span></a></div>`}).join('');
 const cab=document.querySelector('.topo header');
-const linear=v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4,tela=document.createElement('canvas').getContext('2d',{willReadFrequently:true});
-function fotoClara(img){const c=img.getBoundingClientRect(),l=document.querySelector('.logo').getBoundingClientRect(),t=$('slides').getBoundingClientRect();
-  const e=Math.max(c.width/img.naturalWidth,c.height/img.naturalHeight),x=(l.left-t.left-(c.width-img.naturalWidth*e)/2)/e,y=(l.top-t.top-(c.height-img.naturalHeight*e)/2)/e;
-  const W=48,H=20,luz=document.body.classList.contains('noite')?.6:1;tela.canvas.width=W;tela.canvas.height=H;
-  try{tela.drawImage(img,x,y,(Math.max(...[...document.querySelectorAll('.logo>*')].map(n=>n.getBoundingClientRect().right))-l.left)/e,l.height/e,0,0,W,H);
-    const d=tela.getImageData(0,0,W,H).data,lum=f=>{const a=[];for(let i=0;i<d.length;i+=4)a.push(.2126*linear(f(d[i]))+.7152*linear(f(d[i+1]))+.0722*linear(f(d[i+2])));return a.sort((p,q)=>p-q)};
-    const L=lum(v=>v*luz),meio=L[W*H/2]+.05;return meio/.05>1.05/meio&&(L[Math.floor(W*H*.15)]+.05)/.05>=3}catch{return false}}
-function tom(){if(cab.classList.contains('fixo'))return;const s=$('slides'),l=document.querySelector('.logo').getBoundingClientRect();s.style.setProperty('--alto',document.querySelector('.logo').offsetTop+l.height+'px');
-  for(const q of s.children){const m=q.querySelector('img');if(m.complete&&m.naturalWidth)q.classList.toggle('lc',fotoClara(m))}troca()}
-function troca(){const s=$('slides'),l=document.querySelector('.logo').getBoundingClientRect(),k=Math.floor((s.scrollLeft+l.left-s.getBoundingClientRect().left+l.width/2)/s.clientWidth);
-  $('inicio').classList.toggle('claro',!!s.children[k]?.classList.contains('lc'))}
-$('slides').addEventListener('load',tom,true);$('slides').addEventListener('scroll',troca,{passive:true});addEventListener('resize',tom);
 /* Depois do último vem uma cópia do primeiro, para a volta ao começo andar para a frente */
 const sl=$('slides'),ND=DEST.length,onde=()=>Math.round(sl.scrollLeft/sl.clientWidth),marca=()=>$('pos').textContent=`${cur+1} de ${ND}`;
 if(ND>1){const c=sl.children[0].cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelector('a').tabIndex=-1;sl.append(c)}
@@ -289,4 +280,5 @@ sal=pega('cp-salvos')||[];
 let b=null;try{b=JSON.parse(sessionStorage.getItem('pd-busca'))}catch{}
 if(b&&Array.isArray(b.i)){S={...S,...b,de:'',cat:CATS[b.cat]?b.cat:''};if(/^2/.test(S.q)&&S.q<mais(0))S.q=BASE()}}
 if(!rota())desenha();
+{const e=eventos(PADRAO())[0];if(e)try{localStorage.setItem('cp-evento',e.im)}catch{}}
 }
