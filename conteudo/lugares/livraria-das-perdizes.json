@@ -7,6 +7,11 @@
   "filtros_livraria": [
     "can"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-perdizes.png",
+    "cor": "#c9bdf2",
+    "mostrar_nome": true
+  },
   "desenho": "livro",
   "zona": "oeste",
   "bairro": "Perdizes",

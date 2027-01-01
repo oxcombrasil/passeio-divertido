@@ -7,6 +7,10 @@
   "filtros_livraria": [
     "inf"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-casa-de-livros.png",
+    "cor": "#1c6fae"
+  },
   "desenho": "livro",
   "zona": "sul",
   "bairro": "Chácara Santo Antônio",

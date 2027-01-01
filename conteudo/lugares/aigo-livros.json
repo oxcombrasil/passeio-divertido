@@ -4,6 +4,10 @@
   "frase": "Literatura de vários países, com seleção de livros para crianças.",
   "ordem": 16,
   "oculto": false,
+  "capa_marca": {
+    "logo": "/img/logo-livraria-aigo.png",
+    "cor": "#fbbfbf"
+  },
   "desenho": "livro",
   "zona": "centro",
   "bairro": "Bom Retiro",

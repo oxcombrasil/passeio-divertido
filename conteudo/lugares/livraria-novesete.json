@@ -9,6 +9,10 @@
     "his",
     "qui"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-novesete.png",
+    "cor": "#ee2326"
+  },
   "desenho": "balao",
   "zona": "sul",
   "bairro": "Vila Mariana",

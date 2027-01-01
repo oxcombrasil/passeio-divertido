@@ -7,6 +7,10 @@
   "filtros_livraria": [
     "his"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-simples.png",
+    "cor": "#b0202b"
+  },
   "desenho": "balao",
   "zona": "centro",
   "bairro": "Bela Vista",

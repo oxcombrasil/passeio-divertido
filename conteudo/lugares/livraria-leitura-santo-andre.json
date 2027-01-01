@@ -4,6 +4,10 @@
   "frase": "Livros infantis, quadrinhos, literatura juvenil e papelaria.",
   "ordem": 25,
   "oculto": false,
+  "capa_marca": {
+    "logo": "/img/logo-livraria-leitura.png",
+    "cor": "#0232a0"
+  },
   "desenho": "balao",
   "zona": "arredores",
   "bairro": "Santo André",

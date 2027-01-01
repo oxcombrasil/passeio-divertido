@@ -9,6 +9,10 @@
     "can",
     "qui"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-sebo-nonada.png",
+    "cor": "#4e1f1a"
+  },
   "desenho": "arvore",
   "zona": "oeste",
   "bairro": "Butantã",

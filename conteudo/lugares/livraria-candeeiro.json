@@ -8,6 +8,10 @@
     "his",
     "caf"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-candeeiro.png",
+    "cor": "#38234e"
+  },
   "desenho": "xicara",
   "zona": "arredores",
   "bairro": "Campinas",

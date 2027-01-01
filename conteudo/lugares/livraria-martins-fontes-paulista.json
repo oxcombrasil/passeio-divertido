@@ -7,6 +7,10 @@
   "filtros_livraria": [
     "caf"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-martins.png",
+    "cor": "#141414"
+  },
   "desenho": "xicara",
   "ja_no_site": "livraria-martins-fontes",
   "zona": "centro",

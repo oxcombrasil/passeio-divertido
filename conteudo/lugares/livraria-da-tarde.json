@@ -8,6 +8,10 @@
     "caf",
     "can"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-tarde.png",
+    "cor": "#b9333c"
+  },
   "desenho": "xicara",
   "zona": "oeste",
   "bairro": "Pinheiros",

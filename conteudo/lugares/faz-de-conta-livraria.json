@@ -9,6 +9,10 @@
     "caf",
     "can"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-faz-de-conta.png",
+    "cor": "#25317a"
+  },
   "desenho": "xicara",
   "zona": "centro",
   "bairro": "Bixiga",

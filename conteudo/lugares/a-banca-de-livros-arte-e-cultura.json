@@ -7,6 +7,10 @@
   "filtros_livraria": [
     "inf"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-a-banca.png",
+    "cor": "#045189"
+  },
   "desenho": "livro",
   "zona": "centro",
   "bairro": "Higienópolis",

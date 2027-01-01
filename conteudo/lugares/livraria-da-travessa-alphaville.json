@@ -4,6 +4,10 @@
   "frase": "Acervo variado, com livros para crianças e adolescentes.",
   "ordem": 24,
   "oculto": false,
+  "capa_marca": {
+    "logo": "/img/logo-livraria-travessa.png",
+    "cor": "#ee1f23"
+  },
   "desenho": "livro",
   "zona": "arredores",
   "bairro": "Barueri",

@@ -90,6 +90,9 @@ const ideias = ler('conteudo/ideias.json').ideias.filter(s => passeios.some(p =>
 const TIPOS = {livraria: 'LIVRARIAS', restaurante: 'RESTAURANTES', brinquedo: 'BRINQUEDOS'};
 // Letra branca ou escura, a que tiver mais contraste com a cor da capa
 const letra = cor => { const [r, g, b] = [1, 3, 5].map(i => parseInt(cor.slice(i, i + 2), 16) / 255).map(c => c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4), l = .2126 * r + .7152 * g + .0722 * b; return 1.05 / (l + .05) >= (l + .05) / .062 ? '#fff' : '#141d2e'; };
+// Logo bem comprido (4 vezes mais largo que alto) ocupa mais da capa. A medida vem do cabeçalho do PNG
+const comprido = nome => { const b = existsSync(RAIZ + 'img/' + nome) && /\.png$/i.test(nome) && readFileSync(RAIZ + 'img/' + nome); return b && b.readUInt32BE(16) >= 4 * b.readUInt32BE(20); };
+const esperando = [];
 const lugares = Object.fromEntries(Object.values(TIPOS).map(t => [t, []])), paginasLugar = [];
 for (const p of pasta('conteudo/lugares').filter(p => !p.oculto).sort((a, b) => (a.ordem ?? 1e9) - (b.ordem ?? 1e9) || a.slug.localeCompare(b.slug))) {
   const falta = ['nome', 'tipo', 'frase', 'zona', 'bairro', 'endereco', ...(vazio(p.horario) ? [] : ['dias'])].filter(k => vazio(p[k]));
@@ -99,7 +102,7 @@ for (const p of pasta('conteudo/lugares').filter(p => !p.oculto).sort((a, b) => 
   const tg = p['filtros_' + p.tipo] ?? [];
   // Capa com a marca da livraria: só vale com fachada, logo e cor. Enquanto faltar algo, fica o desenho
   const m = p.tipo === 'livraria' && p.capa_marca || {}, marca = ['fachada', 'logo', 'cor'].filter(k => vazio(m[k]));
-  if (marca.length && marca.length < 3) console.warn(`${p.slug}: a capa com a marca ainda não aparece, falta ${marca.join(', ')}`);
+  if (marca.length && marca.length < 3) esperando.push(`${p.nome} (${marca.join(', ')})`);
   if (!marca.length) {
     if (!/^#[0-9a-f]{6}$/i.test(m.cor)) erros.push(`${p.slug}: a cor da capa precisa ser como #522c85`);
     for (const k of ['fachada', 'logo']) if (!existsSync(RAIZ + 'img/' + arquivo(m[k]))) erros.push(`${p.slug}: a imagem img/${arquivo(m[k])} não existe`);
@@ -110,12 +113,13 @@ for (const p of pasta('conteudo/lugares').filter(p => !p.oculto).sort((a, b) => 
     d: dias(p.dias), h: texto(p.horario), conf: p.horario && p.confirmar_horario ? 1 : undefined,
     nt: p.noite === 'dia_e_noite' ? dias(p.noite_dias) ?? 1 : undefined, sn: p.noite === 'so_noite' ? 1 : undefined,
     fecha: vazio(p.datas_fechado) ? undefined : p.datas_fechado.map(diaMes), k: texto(p.observacao),
-    im: f?.[0].arq, mc: marca.length ? undefined : [arquivo(m.fachada), arquivo(m.logo), m.cor, letra(m.cor)], jaNoSite: passeios.some(q => q.im === p.ja_no_site) ? p.ja_no_site : undefined,
+    im: f?.[0].arq, mc: marca.length ? undefined : [arquivo(m.fachada), arquivo(m.logo), m.cor, letra(m.cor), `${comprido(arquivo(m.logo)) ? ' lc' : ''}${m.mostrar_nome ? ' nm' : ''}` || undefined].filter(Boolean), jaNoSite: passeios.some(q => q.im === p.ja_no_site) ? p.ja_no_site : undefined,
   };
   lugares[TIPOS[p.tipo]].push(v);
   paginasLugar.push({v, p});
 }
 
+if (esperando.length) console.log(`Capas com a marca que ainda esperam algo: ${esperando.join('; ')}`);
 if (erros.length) {
   for (const e of erros) console.error(`${process.env.GITHUB_ACTIONS ? '::error::' : 'Erro: '}${e}`);
   process.exit(1);
@@ -140,7 +144,7 @@ const IDEIAS=${JSON.stringify(ideias)};
 for(const p of PASSEIOS)for(const f of p.pf||[])if(f.de<=hoje){p.a=f.a;if(f.c)p.c=f.c;if(f.gp)p.gp=f.gp}}
 `);
 writeFileSync(RAIZ + 'lugares.js', `/* Arquivo gerado por scripts/gerar.mjs. Não edite aqui: mude em conteudo/lugares/ ou no painel em /admin/.
-   Mesmos campos de passeios.js, mais sl: página em lugares/ | tg: filtros | m e co: desenho e cor da capa quando não há foto | im: primeira foto | mc: capa com a marca [fachada, logo, cor, cor da letra] | jaNoSite: endereço do passeio que já fala deste lugar */
+   Mesmos campos de passeios.js, mais sl: página em lugares/ | tg: filtros | m e co: desenho e cor da capa quando não há foto | im: primeira foto | mc: capa com a marca [fachada, logo, cor, cor da letra, ajustes] | jaNoSite: endereço do passeio que já fala deste lugar */
 ${Object.entries(lugares).map(([k, l]) => `const ${k}=[\n${linhas(l)}\n];`).join('\n')}
 const FILTROS=${JSON.stringify(Object.fromEntries(Object.values(LISTAS).map(t => [t.chave, t.tg])))};
 const CORES=${JSON.stringify(CORES)};

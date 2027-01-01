@@ -9,6 +9,10 @@
     "his",
     "bri"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-panapana.png",
+    "cor": "#3b8536"
+  },
   "desenho": "bloco",
   "zona": "sul",
   "bairro": "Vila Clementino",

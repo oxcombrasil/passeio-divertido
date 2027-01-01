@@ -8,6 +8,10 @@
     "inf",
     "can"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-tutear.png",
+    "cor": "#4f7f7b"
+  },
   "desenho": "livro",
   "zona": "oeste",
   "bairro": "Vila Leopoldina",

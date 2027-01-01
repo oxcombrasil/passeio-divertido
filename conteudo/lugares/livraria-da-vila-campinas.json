@@ -4,6 +4,10 @@
   "frase": "Para toda a família, com literatura infantil e juvenil.",
   "ordem": 28,
   "oculto": false,
+  "capa_marca": {
+    "logo": "/img/logo-livraria-vila.png",
+    "cor": "#00005a"
+  },
   "desenho": "livro",
   "zona": "arredores",
   "bairro": "Campinas",

@@ -530,6 +530,7 @@ collections:
               - { name: fachada, label: Foto da fachada, widget: image, choose_url: false, required: false, hint: 'Deitada, com pelo menos 900 pixels de largura. O site mostra na proporção 5 por 3.' }
               - { name: logo, label: Logo, widget: image, choose_url: false, required: false, hint: 'PNG ou SVG com fundo transparente, na versão que aparece bem sobre a cor.' }
               - { name: cor, label: Cor da marca, widget: color, allow_input: true, required: false, hint: 'Ex.: #522c85. A letra fica branca ou escura sozinha, conforme a cor.' }
+              - { name: mostrar_nome, label: Escrever o nome embaixo do logo, widget: boolean, required: false, default: false, hint: 'Ligue quando o logo é só um desenho, sem o nome da livraria.' }
           - name: desenho
             label: Desenho da capa
             widget: select

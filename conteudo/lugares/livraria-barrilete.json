@@ -4,6 +4,10 @@
   "frase": "Livraria de futebol com seção infantil, para pequenos torcedores.",
   "ordem": 17,
   "oculto": false,
+  "capa_marca": {
+    "logo": "/img/logo-livraria-barrilete.png",
+    "cor": "#87bbea"
+  },
   "desenho": "bola",
   "zona": "centro",
   "bairro": "Bixiga",

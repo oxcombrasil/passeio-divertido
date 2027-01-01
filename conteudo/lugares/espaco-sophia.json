@@ -8,6 +8,10 @@
     "inf",
     "caf"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-sophia.png",
+    "cor": "#a5c139"
+  },
   "desenho": "xicara",
   "zona": "leste",
   "bairro": "Jardim Anália Franco",

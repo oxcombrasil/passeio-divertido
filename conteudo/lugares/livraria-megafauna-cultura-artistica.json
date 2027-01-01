@@ -7,6 +7,10 @@
   "filtros_livraria": [
     "can"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-megafauna.png",
+    "cor": "#be3f1c"
+  },
   "desenho": "livro",
   "zona": "centro",
   "bairro": "Consolação",

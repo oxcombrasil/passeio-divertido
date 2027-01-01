@@ -8,6 +8,11 @@
     "inf",
     "his"
   ],
+  "capa_marca": {
+    "logo": "/img/logo-livraria-pe-de-livro.png",
+    "cor": "#f37022",
+    "mostrar_nome": true
+  },
   "desenho": "livro",
   "zona": "oeste",
   "bairro": "Pompeia",

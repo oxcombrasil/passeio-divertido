@@ -4,6 +4,10 @@
   "frase": "Livros para todas as idades, com literatura infantil e juvenil.",
   "ordem": 23,
   "oculto": false,
+  "capa_marca": {
+    "logo": "/img/logo-livraria-vila.png",
+    "cor": "#00005a"
+  },
   "desenho": "livro",
   "zona": "arredores",
   "bairro": "Guarulhos",
