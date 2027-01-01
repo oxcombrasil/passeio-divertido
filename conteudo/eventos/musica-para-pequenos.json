@@ -5,7 +5,13 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/capa-musica-4.jpg"
+      "arquivo": "/img/musica-para-pequenos.jpg",
+      "legenda": "Foto ilustrativa: menina tocando violão ao lado de outras crianças com instrumentos",
+      "mostrar_topo": true,
+      "titulo": "Menina tocando violão ao lado de outras crianças com instrumentos",
+      "autor": "Magnific",
+      "licenca": "licença do banco de imagens Magnific",
+      "link": "https://www.magnific.com"
     }
   ],
   "comeca_em": "2027-01-06",

@@ -102,7 +102,7 @@ const FOTOS={
 "fabrica-de-engenhocas":{"titulo":"Criança montando blocos de madeira","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "cria-atelie-para-criancas":{"titulo":"Criança pintando com tinta","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "ferias-no-catavento":{"titulo":"Criança plantando sementes em um vaso","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
-"musica-para-pequenos":{"arq":"capa-musica-4.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
+"musica-para-pequenos":{"titulo":"Menina tocando violão ao lado de outras crianças com instrumentos","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "brincando-com-argila":{"titulo":"Duas crianças modelando argila à mesa","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "bombeiro-mirim":{"titulo":"Menino com roupa e capacete de bombeiro","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "brinquedos-opticos":{"arq":"capa-oficina-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
