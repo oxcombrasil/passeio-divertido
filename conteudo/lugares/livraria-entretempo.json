@@ -1,0 +1,61 @@
+{
+  "nome": "Livraria Entretempo",
+  "tipo": "livraria",
+  "frase": "Livros infantis e juvenis e jogos de mesa escolhidos a dedo.",
+  "ordem": 29,
+  "oculto": false,
+  "filtros_livraria": [
+    "bri"
+  ],
+  "capa_marca": {
+    "fachada": "/img/livraria-entretempo-fachada.jpg",
+    "logo": "/img/logo-livraria-entretempo.png",
+    "cor": "#8dbdab",
+    "mostrar_nome": true
+  },
+  "desenho": "livro",
+  "zona": "oeste",
+  "bairro": "Butantã",
+  "endereco": "Rua Major Rubens Florentino Vaz, 19",
+  "horario": "Terça a sábado, 9h às 19h",
+  "confirmar_horario": false,
+  "dias": [
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "noite": "dia",
+  "datas_fechado": [
+    "01/01",
+    "02/01",
+    "03/01",
+    "04/01",
+    "05/01"
+  ],
+  "instagram": "livrariaentretempo",
+  "fonte_link": "https://www.instagram.com/livrariaentretempo/",
+  "fonte_consultada": "jan/2027",
+  "sobre": "A Entretempo é uma livraria de bairro no Butantã, com livros para crianças e jovens.\nTambém vende jogos de mesa, para continuar a brincadeira em casa.",
+  "atracoes": [
+    {
+      "titulo": "Livros infantis e juvenis",
+      "texto": "Para crianças e adolescentes.",
+      "icone": "crianca"
+    },
+    {
+      "titulo": "Jogos de mesa",
+      "texto": "Para jogar em família.",
+      "icone": "ingresso"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "De férias até 5 de janeiro",
+      "texto": "A loja reabre na quarta, 6 de janeiro de 2027.",
+      "icone": "calendario",
+      "link": "https://www.instagram.com/livrariaentretempo/p/DhV7pLPOr-E/"
+    }
+  ]
+}
