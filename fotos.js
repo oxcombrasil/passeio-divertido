@@ -110,7 +110,7 @@ const FOTOS={
 "mascaras-de-papel":{"titulo":"Criança decorando uma máscara de papel","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "tecelagem-com-papel":{"titulo":"Crianças recortando papel","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "argila-para-brincar-e-modelar":{"titulo":"Crianças modelando argila em um ateliê","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
-"agua-primeiro-brinquedo-sonoro":{"arq":"capa-musica-4.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
+"agua-primeiro-brinquedo-sonoro":{"titulo":"Crianças brincando com água em uma bacia e instrumentos de cabaça","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "ferias-na-casa":{"titulo":"Crianças fazendo trabalhos manuais","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "chaveiro-em-pixel-art":{"titulo":"Chaveiros de miçangas em formato de coração e de arco-íris","autor":"Gui Rocha","url":"","lic":""},
 "grupo-triii-dia-de-festa":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
