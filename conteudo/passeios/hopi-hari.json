@@ -21,7 +21,6 @@
   "endereco": "Rod. dos Bandeirantes, km 72, Vinhedo",
   "lugar": "ar",
   "idade_min": 3,
-  "idade_max": 14,
   "horario": "Nas férias, de quarta a domingo, 11h às 19h30. Veja o calendário do parque",
   "confirmar_horario": true,
   "dias": [

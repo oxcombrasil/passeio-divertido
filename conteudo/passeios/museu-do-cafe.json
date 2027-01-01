@@ -21,7 +21,6 @@
   "endereco": "Rua XV de Novembro, 95, Centro, Santos",
   "lugar": "coberto",
   "idade_min": 5,
-  "idade_max": 14,
   "horario": "Terça a sábado, 9h às 18h. Domingo, 10h às 18h. Bilheteria até 17h",
   "confirmar_horario": true,
   "dias": [

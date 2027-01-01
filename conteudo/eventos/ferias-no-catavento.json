@@ -32,7 +32,6 @@
   "endereco": "Palácio das Indústrias, Av. Mercúrio, s/n",
   "lugar": "misto",
   "idade_min": 0,
-  "idade_max": 14,
   "preco_adulto": 24,
   "precos_crianca": [
     {

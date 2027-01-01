@@ -19,7 +19,6 @@
   "endereco": "Estação Vila Prudente, Av. Prof. Luiz Ignácio de Anhaia Mello, 1359",
   "lugar": "coberto",
   "idade_min": 2,
-  "idade_max": 14,
   "horario": "Todos os dias, 4h40 à meia-noite",
   "confirmar_horario": false,
   "dias": [

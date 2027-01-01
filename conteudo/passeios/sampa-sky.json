@@ -18,7 +18,6 @@
   "endereco": "Praça Pedro Lessa, 110, 42º andar",
   "lugar": "coberto",
   "idade_min": 4,
-  "idade_max": 14,
   "horario": "Terça a sexta, 11h às 18h30. Sábado e feriado, 9h às 19h. Domingo, 9h às 17h",
   "confirmar_horario": false,
   "dias": [

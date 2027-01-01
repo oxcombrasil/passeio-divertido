@@ -18,7 +18,6 @@
   "endereco": "Praça 9 de Julho, Centro, Guararema",
   "lugar": "ar",
   "idade_min": 0,
-  "idade_max": 14,
   "horario": "Recanto do Américo todos os dias, 9h às 17h30. Ilha Grande de terça a domingo, 7h às 21h",
   "confirmar_horario": false,
   "dias": [

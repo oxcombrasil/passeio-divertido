@@ -18,7 +18,6 @@
   "endereco": "Rua José Maria dos Passos, 200, Itu",
   "lugar": "ar",
   "idade_min": 2,
-  "idade_max": 14,
   "horario": "Terça a domingo, 8h às 16h45",
   "confirmar_horario": false,
   "dias": [

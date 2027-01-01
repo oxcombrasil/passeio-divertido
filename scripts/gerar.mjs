@@ -48,7 +48,7 @@ const visiveis = lista.filter(p => !p.oculto);
 const fotos = {};
 
 const passeios = visiveis.map(p => {
-  const falta = ['nome', 'tema', 'zona', 'bairro', 'endereco', 'idade_min', 'idade_max', 'preco_adulto', 'lugar', 'horario', 'frase', 'fonte_nome', 'fonte_link', 'fotos', ...(p.evento ? ['local', 'comeca_em'] : [])].filter(k => vazio(p[k]));
+  const falta = ['nome', 'tema', 'zona', 'bairro', 'endereco', 'idade_min', 'preco_adulto', 'lugar', 'horario', 'frase', 'fonte_nome', 'fonte_link', 'fotos', ...(p.evento ? ['local', 'comeca_em'] : [])].filter(k => vazio(p[k]));
   if (falta.length) { erros.push(`${p.slug}: falta preencher ${falta.join(', ')}`); return null; }
   if (!ZONAS.includes(p.zona) || !TEMAS.includes(p.tema) || (p.tambem || []).some(t => !TEMAS.includes(t))) erros.push(`${p.slug}: zona ou tema desconhecido`);
   if (p.evento && p.termina_em < p.comeca_em) erros.push(`${p.slug}: o último dia vem antes do primeiro`);
@@ -58,7 +58,7 @@ const passeios = visiveis.map(p => {
   return {
     n: p.nome.trim(), av: nomes[p.slug] === p.nome.trim() ? undefined : nomes[p.slug],
     ev: p.evento ? 1 : undefined, lo: p.evento ? texto(p.local) : undefined, dl: p.datas,
-    tm: p.tema, tx: vazio(p.tambem) ? undefined : p.tambem, im: p.slug, z: p.zona, b: p.bairro, e: p.endereco, id: [p.idade_min, p.idade_max],
+    tm: p.tema, tx: vazio(p.tambem) ? undefined : p.tambem, im: p.slug, z: p.zona, b: p.bairro, e: p.endereco, id: vazio(p.idade_max) ? [p.idade_min] : [p.idade_min, p.idade_max],
     a: p.preco_adulto, ap: p.preco_a_partir ? 1 : undefined, c: faixas(p.precos_crianca), gp: p.preco_grupo || undefined,
     pf: vazio(p.precos_futuros) ? undefined : [...p.precos_futuros].sort((a, b) => a.a_partir.localeCompare(b.a_partir))
       .map(f => ({de: f.a_partir, a: f.preco_adulto, c: faixas(f.precos_crianca), gp: f.preco_grupo || undefined})),
@@ -128,7 +128,7 @@ if (erros.length) {
 
 const linhas = l => l.map(x => JSON.stringify(x)).join(',\n');
 writeFileSync(RAIZ + 'passeios.js', `/* Arquivo gerado por scripts/gerar.mjs. Não edite aqui: mude em conteudo/passeios/, conteudo/eventos/ ou no painel em /admin/.
-   z: zona | id: [idade mín, máx] sugerida | a: preço adulto | c: faixas da criança [idade até, preço] | pf: preços que mudam em uma data
+   z: zona | id: [idade mín, máx] sugerida, sem máx quando não há limite | a: preço adulto | c: faixas da criança [idade até, preço] | pf: preços que mudam em uma data
    d: dias que abre (0=dom) | g: dias grátis | g1: grátis no 1º domingo do mês | de/ate: período | t: ar, coberto ou misto
    u: mês em que a fonte foi atualizada | tm: divisão da página | nt: aberto depois das 19h (ou os dias em que fica), vale para dia e noite | sn: só à noite | im: foto em img/
    v: mês em que consultamos o site oficial | nc: o site oficial não publica todos os dados

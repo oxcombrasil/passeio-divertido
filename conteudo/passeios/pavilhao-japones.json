@@ -38,7 +38,6 @@
   "endereco": "Parque Ibirapuera, portão 10, Av. Pedro Álvares Cabral, s/n",
   "lugar": "misto",
   "idade_min": 0,
-  "idade_max": 14,
   "horario": "Quinta a domingo e feriados, 10h às 17h",
   "confirmar_horario": false,
   "dias": [

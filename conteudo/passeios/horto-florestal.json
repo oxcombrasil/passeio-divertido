@@ -18,7 +18,6 @@
   "endereco": "Rua do Horto, 931",
   "lugar": "ar",
   "idade_min": 0,
-  "idade_max": 14,
   "horario": "Todos os dias, 5h30 às 18h",
   "confirmar_horario": false,
   "dias": [

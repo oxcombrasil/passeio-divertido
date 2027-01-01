@@ -18,7 +18,6 @@
   "endereco": "Estação Morumbi, Av. das Nações Unidas",
   "lugar": "coberto",
   "idade_min": 2,
-  "idade_max": 14,
   "horario": "Segunda a sábado, 6h às 22h. Não abre aos domingos",
   "confirmar_horario": false,
   "dias": [

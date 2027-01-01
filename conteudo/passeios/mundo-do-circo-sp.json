@@ -21,7 +21,6 @@
   "endereco": "Parque da Juventude, Av. Cruzeiro do Sul, 2630",
   "lugar": "coberto",
   "idade_min": 3,
-  "idade_max": 14,
   "horario": "Quarta a sexta, 10h às 17h. Sábado e domingo, 11h às 18h",
   "confirmar_horario": true,
   "dias": [

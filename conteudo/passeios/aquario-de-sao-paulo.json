@@ -18,7 +18,6 @@
   "endereco": "Rua Huet Bacelar, 407",
   "lugar": "coberto",
   "idade_min": 2,
-  "idade_max": 14,
   "horario": "Todos os dias, 9h às 17h",
   "confirmar_horario": true,
   "dias": [

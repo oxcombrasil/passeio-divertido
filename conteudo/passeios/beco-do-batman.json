@@ -19,7 +19,6 @@
   "endereco": "Rua Gonçalo Afonso",
   "lugar": "ar",
   "idade_min": 3,
-  "idade_max": 14,
   "horario": "Rua aberta o dia todo. As galerias e os cafés têm horário próprio",
   "confirmar_horario": false,
   "dias": [

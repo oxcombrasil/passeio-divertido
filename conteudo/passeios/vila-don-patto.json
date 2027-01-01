@@ -18,7 +18,6 @@
   "endereco": "Estrada do Vinho, km 2,5, São Roque",
   "lugar": "misto",
   "idade_min": 0,
-  "idade_max": 14,
   "horario": "Todos os dias, 10h às 18h. Os restaurantes têm horário próprio",
   "confirmar_horario": true,
   "dias": [

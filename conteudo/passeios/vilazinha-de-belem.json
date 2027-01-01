@@ -18,7 +18,6 @@
   "endereco": "Av. Prof. Francisco Morato, 2430",
   "lugar": "misto",
   "idade_min": 3,
-  "idade_max": 14,
   "horario": "Presépios das 10h às 22h, encenações das 18h às 22h",
   "confirmar_horario": true,
   "noite": "dia_e_noite",

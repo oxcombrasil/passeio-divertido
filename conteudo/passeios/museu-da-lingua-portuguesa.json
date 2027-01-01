@@ -18,7 +18,6 @@
   "endereco": "Praça da Luz, s/n",
   "lugar": "coberto",
   "idade_min": 7,
-  "idade_max": 14,
   "horario": "Terça a domingo, 9h às 16h30, com permanência até 18h",
   "confirmar_horario": false,
   "dias": [

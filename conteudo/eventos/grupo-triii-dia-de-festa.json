@@ -25,7 +25,6 @@
   "endereco": "Rua Palestra Itália, 500, 3º piso, Bourbon Shopping",
   "lugar": "coberto",
   "idade_min": 0,
-  "idade_max": 14,
   "preco_adulto": 50,
   "precos_crianca": [
     {

@@ -81,7 +81,6 @@
   "endereco": "Palácio das Indústrias, Av. Mercúrio, s/n",
   "lugar": "coberto",
   "idade_min": 6,
-  "idade_max": 14,
   "horario": "Terça a domingo, 9h às 17h, entrada até 16h",
   "confirmar_horario": false,
   "dias": [

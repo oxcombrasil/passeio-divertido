@@ -18,7 +18,6 @@
   "endereco": "Av. do Cursino, 6338",
   "lugar": "ar",
   "idade_min": 2,
-  "idade_max": 14,
   "horario": "Segunda a sexta, 9h às 17h, entrada até 16h. Fim de semana e feriado, 8h30 às 18h, entrada até 17h",
   "confirmar_horario": false,
   "dias": [

@@ -18,7 +18,6 @@
   "endereco": "Av. dos Bandeirantes, 5000",
   "lugar": "coberto",
   "idade_min": 2,
-  "idade_max": 14,
   "horario": "Segunda a quinta, 13h às 21h. Sexta, sábado e feriado, 10h às 22h. Domingo, 10h às 21h",
   "confirmar_horario": false,
   "dias": [

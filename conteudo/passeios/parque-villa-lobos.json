@@ -18,7 +18,6 @@
   "endereco": "Av. Prof. Fonseca Rodrigues, 2001",
   "lugar": "ar",
   "idade_min": 0,
-  "idade_max": 14,
   "horario": "Todos os dias, 5h30 às 19h",
   "confirmar_horario": false,
   "dias": [

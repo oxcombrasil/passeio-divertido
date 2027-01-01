@@ -21,7 +21,6 @@
   "endereco": "Av. Vital Brazil, 1500",
   "lugar": "misto",
   "idade_min": 3,
-  "idade_max": 14,
   "horario": "Museus de terça a domingo, 9h às 16h45, com ingresso até 16h. O parque abre todos os dias, 7h às 18h",
   "confirmar_horario": false,
   "dias": [

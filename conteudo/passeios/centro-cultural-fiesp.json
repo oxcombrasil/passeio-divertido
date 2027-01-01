@@ -18,7 +18,6 @@
   "endereco": "Av. Paulista, 1313",
   "lugar": "coberto",
   "idade_min": 4,
-  "idade_max": 14,
   "horario": "Terça a domingo, 10h às 20h",
   "confirmar_horario": false,
   "dias": [

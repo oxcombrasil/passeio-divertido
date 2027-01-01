@@ -64,7 +64,7 @@ const km=(b,im)=>{const o=S.de&&aqui,g=POS[im]||GEO[b];if(!o||!g)return 999;cons
 
 function serve(p,s,semData){
   if(s.z!=='todas'&&p.z!=='todas'&&p.z!==s.z)return false;
-  if(!s.i.every(i=>i>=p.id[0]&&i<=p.id[1]))return false;
+  if(!s.i.every(i=>i>=p.id[0]&&i<=(p.id[1]??99)))return false;
   if(s.tm&&!ehTipo(p,s.tm))return false;
   if(s.l&&p.t!==s.l&&!(s.l==='ar'&&p.t==='misto'))return false;
   if(s.t==='dia'&&p.sn)return false;
@@ -90,7 +90,7 @@ const anos=i=>i===0?'bebê':i+(i===1?' ano':' anos');
 const curta=q=>dt(q).toLocaleDateString('pt-BR',{day:'numeric',month:'numeric'});
 const quando=q=>!q?'qualquer dia':q==='fds'?'o fim de semana':q===mais(0)?'hoje':q===mais(1)?'amanhã':DIA[dt(q).getDay()]+', '+curta(q);
 const Mai=t=>t.replace(/^./,c=>c.toUpperCase());
-const idade=p=>(p.id[0]===0?'Até '+p.id[1]:p.id[0]+' a '+p.id[1])+' anos';
+const idade=p=>p.id[1]===undefined?(p.id[0]?`A partir de ${p.id[0]} ${p.id[0]===1?'ano':'anos'}`:'Livre'):(p.id[0]===0?'Até '+p.id[1]:p.id[0]+' a '+p.id[1])+' anos';
 const longa=s=>dt(s).toLocaleDateString('pt-BR',{day:'numeric',month:'long'});
 /* Datas soltas que ainda não passaram: "16, 23 e 30 de janeiro" */
 const soltas=p=>{const l=p.dl.filter(q=>q>=mais(0)),n=l.map(q=>dt(q).getDate());return l.length?`${n.length>1?n.slice(0,-1).join(', ')+' e ':''}${longa(l.at(-1))}`:'Até '+longa(p.ate)};

@@ -43,7 +43,8 @@ const NOS = ['aos domingos', 'às segundas', 'às terças', 'às quartas', 'às 
 export const ZONA = {norte: 'Zona Norte', sul: 'Zona Sul', leste: 'Zona Leste', oeste: 'Zona Oeste', centro: 'Centro', arredores: 'Arredores', todas: 'Várias zonas'};
 const LUGAR = {coberto: ['casa', 'Lugar coberto'], ar: ['sol', 'Ao ar livre'], misto: ['sol', 'Parte coberta, parte ao ar livre']};
 export const SEMANA = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
-export const idade = p => (p.id[0] === 0 ? 'Até ' + p.id[1] : p.id[0] + ' a ' + p.id[1]) + ' anos';
+// Sem idade_max o passeio não tem limite: "Livre" ou "A partir de X anos".
+export const idade = p => p.id[1] === undefined ? (p.id[0] ? `A partir de ${p.id[0]} ${p.id[0] === 1 ? 'ano' : 'anos'}` : 'Livre') : (p.id[0] === 0 ? 'Até ' + p.id[1] : p.id[0] + ' a ' + p.id[1]) + ' anos';
 export const curta = (s, n) => s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…';
 
 // Preço que vale em uma data (AAAA-MM-DD), com as mudanças marcadas no painel
@@ -66,7 +67,7 @@ function perguntasPadrao(p, v) {
   const l = [['Quanto custa a entrada?', [respostaPreco(p, v), p.k].filter(Boolean).map(ponto).join(' ')]];
   if (v.a > 0 && (p.g || p.g1)) l.push(['Tem dia grátis?', `Sim, ${e([...(p.g || []).map(d => NOS[d]), ...(p.g1 ? ['no primeiro domingo do mês'] : [])])}.`]);
   l.push(['Qual é o horário?', ponto(p.h) + (p.conf ? ' Confirme com o lugar antes de ir.' : '')]);
-  l.push(['Para que idade é indicado?', `${idade(p)}. É uma sugestão para escolher o passeio, e o lugar pode ter regras próprias.`]);
+  l.push(['Para que idade é indicado?', `${idade(p) === 'Livre' ? 'É livre para todas as idades, de bebês a adultos. O lugar pode ter regras próprias.' : `${idade(p)}. É uma sugestão para escolher o passeio, e o lugar pode ter regras próprias.`}`]);
   l.push(['Dá para ir em dia de chuva?', p.t === 'coberto' ? 'Sim, o lugar é coberto.' : p.t === 'ar' ? 'O passeio é ao ar livre, então prefira um dia sem chuva.' : 'Uma parte é coberta e outra fica ao ar livre. Com chuva, o passeio pode ficar mais curto.']);
   return l.map(([pergunta, resposta]) => ({pergunta, resposta}));
 }
@@ -136,10 +137,10 @@ ${topo(R)}
 <div class="gal"><div id="fotos" class="f${Math.min(n, 5)}">${fotos.map((f, i) => `<button type="button" data-i="${i}" aria-label="Ampliar foto: ${alt(f)}"><img src="${R}img/${esc(f.src)}" alt="${alt(f)}"${i > 4 ? ' loading="lazy"' : ''}></button>`).join('')}</div>${ilustra && !fotos.every(f => f.capa) ? '<span class="ilu">Foto ilustrativa</span>' : ''}${n > 1 ? `<button class="bt todas" id="abre" type="button">${ic('foto')}Ver as ${n} fotos</button><div id="cont" aria-hidden="true">1 de ${n}</div>` : ''}</div>
 <p class="fim" id="fim" data-ate="${p.ate || ''}" hidden>Esta programação já terminou. <a href="${R}">Ver outros passeios</a></p>
 <div class="cab"><div class="c1">
-<div class="mgl"><p class="mig"><a href="${R}">Passeios</a> / <a href="${R}#${p.z}-${Math.max(p.id[0], Math.min(p.id[1], 7))}-livre">${ZONA[p.z]}</a></p><button class="bt" id="sal" type="button" aria-pressed="false">${ic('coracao')}<span>Salvar neste aparelho</span></button><a class="bt" href="https://wa.me/?text=${encodeURIComponent(`Que tal este passeio? ${p.n} ${url}`)}" ${fora}>${ic('envia')}<span>Mandar no WhatsApp</span></a></div>
+<div class="mgl"><p class="mig"><a href="${R}">Passeios</a> / <a href="${R}#${p.z}-${Math.max(p.id[0], Math.min(p.id[1] ?? 7, 7))}-livre">${ZONA[p.z]}</a></p><button class="bt" id="sal" type="button" aria-pressed="false">${ic('coracao')}<span>Salvar neste aparelho</span></button><a class="bt" href="https://wa.me/?text=${encodeURIComponent(`Que tal este passeio? ${p.n} ${url}`)}" ${fora}>${ic('envia')}<span>Mandar no WhatsApp</span></a></div>
 <h1>${esc(p.n)}</h1>
 <p class="sub">${esc(p.x)}</p>
-<ul class="fat">${p.ev ? `<li>${ic('calendario')}${periodo(p)}</li>` : ''}<li>${ic('crianca')}${idade(p)}</li>${c.ultima_entrada ? `<li>${ic('relogio')}${esc(c.ultima_entrada)}</li>` : ''}<li>${ic(LUGAR[p.t][0])}${LUGAR[p.t][1]}</li>${p.sn ? `<li>${ic('lua')}Só à noite</li>` : p.nt ? `<li>${ic('lua')}Abre também à noite</li>` : ''}<li>${ic('pin')}${esc(p.ev ? `${p.lo}, ${p.b}` : p.b)}</li></ul>
+<ul class="fat">${p.ev ? `<li>${ic('calendario')}${periodo(p)}</li>` : ''}<li>${ic('crianca')}${idade(p) === 'Livre' ? 'Livre para todas as idades' : idade(p)}</li>${c.ultima_entrada ? `<li>${ic('relogio')}${esc(c.ultima_entrada)}</li>` : ''}<li>${ic(LUGAR[p.t][0])}${LUGAR[p.t][1]}</li>${p.sn ? `<li>${ic('lua')}Só à noite</li>` : p.nt ? `<li>${ic('lua')}Abre também à noite</li>` : ''}<li>${ic('pin')}${esc(p.ev ? `${p.lo}, ${p.b}` : p.b)}</li></ul>
 <nav class="lks" aria-label="Endereço, redes e contato">${links.map(([h, i, t]) => `<a class="${i}" href="${h}"${/^http/.test(h) ? ' ' + fora : ''}><span>${ic(i)}</span>${esc(t)}</a>`).join('\n')}</nav></div>
 <div class="c2">${sobre(c.sobre, p.ev ? 'Sobre o evento' : 'Sobre o passeio')}${atracoes.length ? `<section><h2>O que as crianças vão encontrar</h2><div class="alas">${atracoes.map(a => `<div>${ic(a.icone || 'estrela')}<h3>${esc(a.titulo)}</h3><p>${linhas(a.texto)}</p></div>`).join('')}</div></section>` : ''}
 ${dicas.length ? `<section><h2>Bom saber antes de ir</h2><ul class="dic">${lista(dicas, 'estrela')}</ul></section>` : ''}
@@ -154,7 +155,7 @@ ${gratisTxt ? `<p class="leg">${gratisTxt}</p>` : ''}
 ${p.k ? `<p class="leg obs">${esc(p.k)}</p>` : ''}
 ${ingresso ? `<a class="bt p" href="${esc(ingresso)}" ${fora}>${ic('ingresso')}Comprar ingresso</a>` : ''}<a class="bt${ingresso ? '' : ' p'}" href="${rota}" ${fora}>${ic('pin')}Como chegar</a></aside>
 </div></div>
-${juntar.length ? `<div class="pto"><div class="w"><h2>${perto.length ? 'Dá para juntar no mesmo dia' : p.z === 'arredores' ? 'Outros passeios fora da capital' : 'Mais passeios na mesma região'}</h2><div class="gd">${juntar.map(q => `<a class="cd" href="${R}passeios/${q.im}/"><img src="${R}img/${esc(capa(q.im))}" alt="" loading="lazy"><h3>${esc(q.n)}</h3><span>${esc(q.b)}, ${idade(q).replace('Até', 'até')}</span></a>`).join('')}</div></div></div>` : ''}</main>
+${juntar.length ? `<div class="pto"><div class="w"><h2>${perto.length ? 'Dá para juntar no mesmo dia' : p.z === 'arredores' ? 'Outros passeios fora da capital' : 'Mais passeios na mesma região'}</h2><div class="gd">${juntar.map(q => `<a class="cd" href="${R}passeios/${q.im}/"><img src="${R}img/${esc(capa(q.im))}" alt="" loading="lazy"><h3>${esc(q.n)}</h3><span>${esc(q.b)}, ${idade(q).replace(/^./, c => c.toLowerCase())}</span></a>`).join('')}</div></div></div>` : ''}</main>
 <footer class="w"><p>Informações: <a href="${esc(p.l)}">${esc(p.f)}</a>${p.v ? `, consultado em ${esc(p.v)}` : p.u && p.u !== 'sem data' ? `, atualizado em ${esc(p.u)}` : ''}. Preços e horários podem mudar, então confirme antes de sair.</p><details><summary>Créditos das fotos</summary><ul>${fotos.map(f => `<li>${credito(f)}</li>`).join('')}</ul></details></footer>
 <div class="fixa"><a class="bt${ingresso ? '' : ' p'}" href="${rota}" ${fora}>${ic('pin')}Como chegar</a>${ingresso ? `<a class="bt p" href="${esc(ingresso)}" ${fora}>${ic('ingresso')}Ingresso</a>` : ''}</div>
 <dialog id="dlg" aria-label="Fotos"><span id="fn"></span><button id="fx" type="button" aria-label="Fechar">${ic('x')}</button><button id="fa" type="button" aria-label="Foto anterior">${ic('esq')}</button><button id="fp" type="button" aria-label="Próxima foto">${ic('dir')}</button><div id="rolo" tabindex="0">${fotos.map(f => `<figure><img src="${R}img/${esc(f.src)}" alt="${alt(f)}" loading="lazy"><figcaption>${alt(f)}</figcaption></figure>`).join('')}</div></dialog>

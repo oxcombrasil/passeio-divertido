@@ -18,7 +18,6 @@
   "endereco": "Parque Villa-Lobos, Av. Prof. Fonseca Rodrigues, 2001",
   "lugar": "coberto",
   "idade_min": 4,
-  "idade_max": 14,
   "horario": "Quarta a domingo, 10h às 18h",
   "confirmar_horario": false,
   "dias": [

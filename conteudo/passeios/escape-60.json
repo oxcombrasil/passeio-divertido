@@ -18,7 +18,6 @@
   "endereco": "Rua Baluarte, 18",
   "lugar": "coberto",
   "idade_min": 7,
-  "idade_max": 14,
   "horario": "Todos os dias, 10h às 22h",
   "confirmar_horario": false,
   "dias": [

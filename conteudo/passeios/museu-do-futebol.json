@@ -18,7 +18,6 @@
   "endereco": "Praça Charles Miller, s/n",
   "lugar": "coberto",
   "idade_min": 5,
-  "idade_max": 14,
   "horario": "Terça a domingo, 9h às 18h, última entrada às 17h",
   "confirmar_horario": false,
   "dias": [

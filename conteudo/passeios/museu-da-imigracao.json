@@ -18,7 +18,6 @@
   "endereco": "Rua Visconde de Parnaíba, 1316",
   "lugar": "misto",
   "idade_min": 6,
-  "idade_max": 14,
   "horario": "Terça a sábado, 9h às 18h. Domingo, 10h às 18h",
   "confirmar_horario": false,
   "dias": [

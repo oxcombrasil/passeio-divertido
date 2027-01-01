@@ -18,7 +18,6 @@
   "endereco": "Rua dos Patriotas, 100",
   "lugar": "coberto",
   "idade_min": 5,
-  "idade_max": 14,
   "horario": "Terça a domingo, 10h às 17h, última entrada às 16h",
   "confirmar_horario": false,
   "dias": [

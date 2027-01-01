@@ -18,7 +18,6 @@
   "endereco": "Av. Paulista, 52",
   "lugar": "coberto",
   "idade_min": 5,
-  "idade_max": 14,
   "horario": "Terça a sexta, 10h às 18h. Sábado, domingo e feriado, 10h às 19h",
   "confirmar_horario": false,
   "dias": [

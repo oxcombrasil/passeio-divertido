@@ -18,7 +18,6 @@
   "endereco": "Av. Miguel Estefano, 4241",
   "lugar": "ar",
   "idade_min": 2,
-  "idade_max": 14,
   "horario": "Segunda a sexta, 9h às 17h. Fim de semana, 8h30 às 18h",
   "confirmar_horario": false,
   "dias": [

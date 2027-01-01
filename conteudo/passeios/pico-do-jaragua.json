@@ -18,7 +18,6 @@
   "endereco": "Rua Antônio Cardoso Nogueira, 539",
   "lugar": "ar",
   "idade_min": 8,
-  "idade_max": 14,
   "horario": "Terça a domingo, 7h às 17h",
   "confirmar_horario": false,
   "dias": [

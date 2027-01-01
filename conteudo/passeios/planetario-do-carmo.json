@@ -18,7 +18,6 @@
   "endereco": "Parque do Carmo, Rua John Speers, 137",
   "lugar": "coberto",
   "idade_min": 5,
-  "idade_max": 14,
   "horario": "Sessões divulgadas pelo planetário",
   "confirmar_horario": true,
   "noite": "dia",

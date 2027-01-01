@@ -17,7 +17,6 @@
   "endereco": "Av. Fernando do Espírito Santo Alves de Mattos, 1000",
   "lugar": "misto",
   "idade_min": 0,
-  "idade_max": 14,
   "horario": "Quarta a domingo, 9h às 17h",
   "confirmar_horario": false,
   "dias": [

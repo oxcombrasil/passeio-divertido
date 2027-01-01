@@ -21,7 +21,6 @@
   "endereco": "Estrada Furquim, 1490, Cotia",
   "lugar": "misto",
   "idade_min": 2,
-  "idade_max": 14,
   "horario": "Quinta a domingo e feriados, com entrada das 9h às 15h. Os bichos até 17h e os brinquedos a partir das 12h",
   "confirmar_horario": false,
   "dias": [

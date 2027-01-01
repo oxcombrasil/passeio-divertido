@@ -21,7 +21,6 @@
   "endereco": "Shopping SP Market, Av. das Nações Unidas, 22540",
   "lugar": "coberto",
   "idade_min": 4,
-  "idade_max": 14,
   "horario": "Segunda a sábado, 10h às 22h. Domingo e feriado, 12h às 20h. Às segundas, só até 31 de janeiro",
   "confirmar_horario": false,
   "dias": [

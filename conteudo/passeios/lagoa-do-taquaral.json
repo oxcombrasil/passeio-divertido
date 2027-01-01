@@ -22,7 +22,6 @@
   "endereco": "Av. Heitor Penteado, 1671, Campinas",
   "lugar": "ar",
   "idade_min": 0,
-  "idade_max": 14,
   "horario": "Todos os dias, 6h às 21h",
   "confirmar_horario": false,
   "dias": [

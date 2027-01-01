@@ -21,7 +21,6 @@
   "endereco": "Av. Horácio Neto, 1030, Atibaia",
   "lugar": "ar",
   "idade_min": 0,
-  "idade_max": 14,
   "horario": "Todos os dias, 8h às 18h",
   "confirmar_horario": false,
   "dias": [

@@ -19,7 +19,6 @@
   "endereco": "Rua Dr. Vila Nova, 245",
   "lugar": "coberto",
   "idade_min": 0,
-  "idade_max": 14,
   "preco_adulto": 0,
   "preco_a_partir": false,
   "observacao": "Sem retirada de ingresso.",

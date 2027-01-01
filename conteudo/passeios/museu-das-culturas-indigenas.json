@@ -18,7 +18,6 @@
   "endereco": "Rua Dona Germaine Burchard, 451",
   "lugar": "coberto",
   "idade_min": 4,
-  "idade_max": 14,
   "horario": "Terça a domingo, 9h às 18h. Quinta, até 20h",
   "confirmar_horario": false,
   "dias": [

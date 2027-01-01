@@ -21,7 +21,6 @@
   "endereco": "Praça Padre Aleixo Monteiro Mafra (Praça do Forró)",
   "lugar": "ar",
   "idade_min": 2,
-  "idade_max": 14,
   "horario": "Até 10 de janeiro. Confirme os horários com a Subprefeitura",
   "confirmar_horario": true,
   "noite": "dia_e_noite",

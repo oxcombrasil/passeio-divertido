@@ -21,7 +21,6 @@
   "endereco": "Rua Portugal, 1100, São Bernardo do Campo",
   "lugar": "ar",
   "idade_min": 0,
-  "idade_max": 14,
   "horario": "Quarta a domingo e feriados, 9h às 17h",
   "confirmar_horario": false,
   "dias": [

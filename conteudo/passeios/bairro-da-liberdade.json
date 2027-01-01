@@ -19,7 +19,6 @@
   "endereco": "Praça da Liberdade",
   "lugar": "ar",
   "idade_min": 3,
-  "idade_max": 14,
   "horario": "Feira aos sábados e domingos, 10h às 18h. As lojas têm horário próprio",
   "confirmar_horario": true,
   "dias": [

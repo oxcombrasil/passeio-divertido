@@ -18,7 +18,6 @@
   "endereco": "Estrada do Morro Grande, 3000, Cotia",
   "lugar": "ar",
   "idade_min": 1,
-  "idade_max": 14,
   "horario": "10h às 17h, nos dias em que o parque abre",
   "confirmar_horario": true,
   "noite": "dia",

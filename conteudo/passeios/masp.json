@@ -18,7 +18,6 @@
   "endereco": "Av. Paulista, 1578",
   "lugar": "misto",
   "idade_min": 5,
-  "idade_max": 14,
   "horario": "Terça, 10h às 20h. Quarta, quinta, sábado e domingo, 10h às 18h. Sexta, 10h às 21h",
   "confirmar_horario": false,
   "dias": [

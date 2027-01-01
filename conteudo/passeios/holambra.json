@@ -18,7 +18,6 @@
   "endereco": "Alameda Maurício de Nassau, 249, Holambra",
   "lugar": "misto",
   "idade_min": 3,
-  "idade_max": 14,
   "horario": "Moinho de quarta a domingo e feriados, 10h às 17h",
   "confirmar_horario": false,
   "dias": [

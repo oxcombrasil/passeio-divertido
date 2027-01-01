@@ -19,7 +19,6 @@
   "endereco": "Largo dos Padeiros, s/n, Paranapiacaba, Santo André",
   "lugar": "misto",
   "idade_min": 5,
-  "idade_max": 14,
   "horario": "Museu aos sábados, domingos e feriados, 10h às 16h",
   "confirmar_horario": false,
   "dias": [

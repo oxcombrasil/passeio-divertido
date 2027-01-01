@@ -25,7 +25,6 @@
   "endereco": "Rua Padre Adelino, 1000",
   "lugar": "coberto",
   "idade_min": 0,
-  "idade_max": 14,
   "preco_adulto": 0,
   "preco_a_partir": false,
   "observacao": "Retire a senha no local 30 minutos antes.",

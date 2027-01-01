@@ -18,7 +18,6 @@
   "endereco": "Rua Álvares Penteado, 112",
   "lugar": "coberto",
   "idade_min": 3,
-  "idade_max": 14,
   "horario": "Todos os dias, menos terça, 9h às 20h",
   "confirmar_horario": false,
   "dias": [

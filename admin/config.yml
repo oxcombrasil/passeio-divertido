@@ -176,8 +176,8 @@ collections:
               - { label: Coberto, value: coberto }
               - { label: Ar livre, value: ar }
               - { label: Os dois, value: misto }
-          - { name: idade_min, label: A partir de que idade, widget: number, value_type: int, min: 0, max: 14, default: 0, hint: '0 é bebê.' }
-          - { name: idade_max, label: Até que idade, widget: number, value_type: int, min: 0, max: 14, default: 14 }
+          - { name: idade_min, label: A partir de que idade, widget: number, value_type: int, min: 0, max: 14, default: 0, hint: '0 é desde bebê.' }
+          - { name: idade_max, label: Até que idade, widget: number, value_type: int, min: 0, max: 17, required: false, hint: 'Deixe em branco se não há limite. O site mostra "Livre", ou "A partir de X anos".' }
           - name: como_chegar
             label: Como chegar
             widget: object
@@ -413,8 +413,8 @@ collections:
               - { label: Coberto, value: coberto }
               - { label: Ar livre, value: ar }
               - { label: Os dois, value: misto }
-          - { name: idade_min, label: A partir de que idade, widget: number, value_type: int, min: 0, max: 14, default: 0, hint: '0 é bebê.' }
-          - { name: idade_max, label: Até que idade, widget: number, value_type: int, min: 0, max: 14, default: 14 }
+          - { name: idade_min, label: A partir de que idade, widget: number, value_type: int, min: 0, max: 14, default: 0, hint: '0 é desde bebê.' }
+          - { name: idade_max, label: Até que idade, widget: number, value_type: int, min: 0, max: 17, required: false, hint: 'Deixe em branco se não há limite. O site mostra "Livre", ou "A partir de X anos".' }
       - name: precos
         label: Preço
         fields:
