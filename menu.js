@@ -2,6 +2,7 @@
    As categorias abrem a home já filtrada: quem lê o endereço (#tipo-ar, #eventos, #livrarias) é a função rota(), em home.js. */
 {
 const raiz=new URL('.',document.currentScript.src).href,EMAIL='agenda@passeiodivertido.com.br';
+{const s=document.createElement('script');s.src=raiz+'medidor.js?v=1';document.head.append(s)}
 const GRUPOS=[
   ['Passeios',[['tipo-ar','Parques e natureza'],['tipo-bicho','Bichos'],['tipo-diversao','Diversão e aventura'],['tipo-ciencia','Ciência e descobertas'],['tipo-museu','Museus e arte'],['tipo-show','Circo, teatro e histórias'],['tipo-cidade','Descobrir a cidade'],['tipo-bate','Bate e volta']]],
   ['Eventos',[['eventos','Todos os eventos'],['tipo-musica','Música'],['tipo-oficina','Oficinas'],['tipo-ferias','Só nestas férias']]],
