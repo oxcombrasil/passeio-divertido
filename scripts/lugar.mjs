@@ -40,7 +40,7 @@ export function paginaLugar(v, c, tipo, fotos, todos, capa, SITE, hoje) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(v.n)} com crianças"><meta property="og:description" content="${esc(desc)}">${n ? `<meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">` : ''}
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=6">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=7">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body>
 ${topo(R, T.chave)}
@@ -68,7 +68,7 @@ ${perto.length ? `<div class="pto"><div class="w"><h2>${longe ? 'Passeios fora d
 <footer class="w"><p>Informações consultadas em ${esc(c.fonte_consultada || 'dez/2026')}. Os horários podem mudar, então confirme antes de sair.</p>${n ? `<details><summary>Créditos das fotos</summary><ul>${fotos.map(f => `<li>${[f.titulo, f.autor, f.lic].filter(Boolean).map(esc).join(', ')}</li>`).join('')}</ul></details>` : ''}</footer>
 <div class="fixa">${bt(rota, 'pin', 'Como chegar', !reserva)}${reserva ? bt(esc(reserva), 'calendario', 'Reservar', 1) : zap ? bt(zap, 'zap', 'WhatsApp') : ''}</div>
 ${n ? `<dialog id="dlg" aria-label="Fotos"><span id="fn"></span><button id="fx" type="button" aria-label="Fechar">${ic('x')}</button><button id="fa" type="button" aria-label="Foto anterior">${ic('esq')}</button><button id="fp" type="button" aria-label="Próxima foto">${ic('dir')}</button><div id="rolo" tabindex="0">${fotos.map(f => `<figure><img src="${R}img/${esc(f.src)}" alt="${alt(f)}" loading="lazy"><figcaption>${alt(f)}</figcaption></figure>`).join('')}</div></dialog>` : ''}
-<script src="${R}pagina.js?v=4"></script><script src="${R}barra.js?v=3"></script><script src="${R}menu.js?v=2"></script>
+<script src="${R}pagina.js?v=4"></script><script src="${R}barra.js?v=4"></script><script src="${R}menu.js?v=2"></script>
 </body></html>
 `;
 }

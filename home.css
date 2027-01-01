@@ -121,6 +121,9 @@ header{padding:12px}.gr.ig{display:none}.lg{height:44px}.logo small{display:none
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 #pan .geo{margin:14px 0 0}#pan .geo:empty{display:none}footer h3{color:var(--ink);font-size:17.1px;margin-bottom:8px}.insta{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;margin:8px 0 14px;border-radius:99px;background:var(--bt);color:var(--btx);font-weight:600;text-decoration:none;font-size:13.5px}
+/* Lista do Tipo: botões do mesmo tamanho, em colunas */
+#pan.tipo .opc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#pan.tipo .lk{min-height:44px;padding:4px 8px;justify-content:center;text-align:center;white-space:normal;font-size:13px;line-height:1.2;letter-spacing:-.02em}#pan.tipo h2{margin-bottom:10px}#pan.tipo h3{margin:12px 0 6px}#pan.tipo h2+h3{margin-top:0}
+@media(max-width:600px){#pan.tipo .opc{grid-template-columns:repeat(2,minmax(0,1fr))}#pan.tipo{padding:16px 14px}}
 /* Avaliações (avaliacoes.js) */
 #dav{padding:0;max-width:620px;width:calc(100% - 24px);margin:auto;overflow:auto}#dav::backdrop{background:#0a121cb0}#dav .dt h2{font-size:27px}
 .ch{fill:#ffb400!important;stroke:#ffb400!important}.es{display:flex;gap:2px}.es .i{width:17px;height:17px;color:var(--soft)}

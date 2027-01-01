@@ -37,8 +37,10 @@ function mostra(){
 
 const bt=(m,t,on)=>`<button type="button" class="lk" data-p='${JSON.stringify(m)}' aria-pressed="${on}">${t}</button>`;
 const opc=l=>`<div class="opc">${l.join('')}</div>`,ver='<div class="cr"><button type="button" class="ok" data-h="busca">Ver resultados</button></div>';
+/* Na lista do Tipo, os nomes vão em ordem alfabética */
+const abc=l=>l.sort((a,b)=>a[1].localeCompare(b[1],'pt-BR'));
 const PAN={
-tipo:()=>'<h2>O que vocês procuram?</h2><h3>Passeios</h3>'+opc([['','Todos os passeios'],...Object.entries(TIPOS)].map(([v,t])=>bt({cat:'',g:[],tm:v},t,!S.cat&&S.tm===v)))+'<h3>Outros lugares</h3>'+opc(Object.entries(CATS).map(([v,t])=>bt({tm:'',t:'',r:null,l:'',g:[],cat:v},t,S.cat===v))),
+tipo:()=>'<h2>O que vocês procuram?</h2><h3>Passeios</h3>'+opc([['','Todos os passeios'],...abc(Object.entries(TIPOS))].map(([v,t])=>bt({cat:'',g:[],tm:v},t,!S.cat&&S.tm===v)))+'<h3>Outros lugares</h3>'+opc(abc(Object.entries(CATS)).map(([v,t])=>bt({tm:'',t:'',r:null,l:'',g:[],cat:v},t,S.cat===v))),
 onde:()=>'<h2>Onde procurar?</h2>'+opc(['<button type="button" class="lk" data-h="perto">Perto de mim</button>',...[['todas','Todo lugar'],...Object.entries(ZN)].map(([v,t])=>bt({z:v},t,S.z===v))]),
 quando:()=>'<h2>Quando vocês vão?</h2>'+opc([[mais(0),'Hoje'],[mais(1),'Amanhã'],['fds','Fim de semana'],['','Qualquer dia']].map(([v,t])=>bt({q:v},t,S.q===v)))+`<label class="dat">Ou escolha a data<input type="date" min="${mais(0)}" max="${mais(365)}"></label>`,
 idade:()=>`<h2>Quantos anos eles têm?</h2><p>Toque na idade de cada criança.</p><div class="ids">${Array.from({length:15},(_,i)=>`<button type="button" class="lk" data-i="${i}" aria-label="${anos(i)}" aria-pressed="${S.i.includes(i)}">${i||'Bebê'}</button>`).join('')}</div><h3>Adultos</h3>${opc([1,2,3,4].map(a=>`<button type="button" class="lk" data-ad="${a}" aria-pressed="${S.ad===a}">${a}</button>`))}${ver}`,
@@ -49,7 +51,7 @@ ambiente:()=>!S.cat?'<h2>Coberto ou ao ar livre?</h2>'+opc([['','Todos'],['cober
 /* As opções de "O que tem" vêm de lugares.js, que só é baixado quando a pessoa abre esse campo */
 const filtros=()=>{if(FIL)return;const s=document.createElement('script');s.src=raiz+'lugares.js?v=7';s.onload=()=>{FIL=FILTROS;if(pan.open&&aberta==='ambiente')pinta()};document.body.append(s)};
 function pinta(){const at=document.activeElement,l=[...pan.querySelectorAll('button')],k=l.indexOf(at);pan.innerHTML=PAN[aberta]();pan.setAttribute('aria-label',pan.querySelector('h2').textContent);if(k>=0)pan.querySelectorAll('button')[k]?.focus()}
-function abre(k){aberta=k;if(k==='ambiente'&&S.cat)filtros();pinta();pan.classList.toggle('lg2',k==='tipo');campo(k).setAttribute('aria-expanded',true);pan.showModal();
+function abre(k){aberta=k;if(k==='ambiente'&&S.cat)filtros();pinta();pan.classList.toggle('lg2',k==='tipo');pan.classList.toggle('tipo',k==='tipo');campo(k).setAttribute('aria-expanded',true);pan.showModal();
   const r=campo(k).getBoundingClientRect(),L=document.documentElement.clientWidth;
   pan.style.top=Math.max(12,Math.min(r.bottom+12,innerHeight-pan.offsetHeight-12))+'px';pan.style.left=Math.max(12,Math.min(r.left,L-pan.offsetWidth-12))+'px';
   (pan.querySelector('[aria-pressed=true]')||pan.querySelector('button')).focus()}
