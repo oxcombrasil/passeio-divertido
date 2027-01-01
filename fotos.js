@@ -123,6 +123,6 @@ const FOTOS={
 "hero-parque-ibirapuera":{"arq":"hero-ibirapuera-lago.jpg","titulo":"O lago do Ibirapuera com o Obelisco ao fundo","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "hero-museu-catavento":{"arq":"hero-catavento-fachada.jpg","titulo":"Museu Catavento visto do jardim","autor":"Divulgação Museu Catavento","url":"","lic":""},
 "hero-museu-do-ipiranga":{"arq":"hero-ipiranga-aerea.jpg","titulo":"Vista aérea do Museu Paulista","autor":"ProtoplasmaKid","url":"https://commons.wikimedia.org/wiki/File:Museo_Paulista_desde_el_aire_01_(cropped).jpg","lic":"CC BY 4.0, reduzida"},
-"hero-jardim-botanico":{"titulo":"TSUTSUZI fest. at NEZU Shrine","autor":"kobakou","url":"https://www.flickr.com/photos/kobakou/4579759931","lic":"CC BY 2.0"},
+"hero-jardim-botanico":{"arq":"hero-jardim-botanico-estufas.jpg","titulo":"As estufas e o espelho d'água do Jardim Botânico de São Paulo","autor":"Andre Machado","url":"https://unsplash.com/photos/oc9RipEQDZU","lic":"licença Unsplash"},
 "hero-museu-do-futebol":{"arq":"museu-do-futebol-fachada.jpg","titulo":"Fachada do Estádio do Pacaembu, onde fica o Museu do Futebol","autor":"autor não informado","url":"","lic":""}
 };
