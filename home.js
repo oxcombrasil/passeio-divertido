@@ -173,7 +173,7 @@ function desenha(){
   $('vz').hidden=soSal||so||n>2;$('vz').innerHTML=`<h2>${n?'Quer mais opções?':'Vamos afrouxar a busca'}</h2><div>${op.map(o=>`<button class="lk" type="button" data-m='${JSON.stringify(o[1])}'>${o[0]} (${o[2]})</button>`).join('')}<button class="lk" type="button" data-limpa>Limpar filtros</button></div>`;
   $('evs').hidden=soSal||(!ev.length&&!so);$('pe').textContent=ev.length?tipoEv?'Programação com data marcada. Veja o período antes de combinar.':'Programação com data para acabar. Veja o período antes de combinar.':'Nada com esses filtros. Tente outra zona ou outra idade.';$('ge').innerHTML=ev.map(evento).join('');
   $('blocos').innerHTML=TEMAS.map(([t,a,b])=>{const c=resto.filter(p=>TEMAS.some(x=>x[0]===S.tm)?S.tm===t:p.tm===t),m=abertos.has(t)?c:c.slice(0,6);return c.length?`<section class="bl"><div class="tx"><h2>${a}</h2><p>${b}</p></div><div class="gd">${m.map(cartao).join('')}${c.length>m.length?`<button type="button" class="lk mais" data-mais="${t}">Ver mais ${c.length-m.length}</button>`:''}</div></section>`:''}).join('');
-  $('gi').classList.toggle('gl',!!S.cat&&!soSal);guarda('pd-familia',{i:S.i,ad:S.ad});try{sessionStorage.setItem('pd-busca',JSON.stringify({...S,de:''}))}catch{}
+  $('gi').classList.toggle('gl',!!S.cat&&!soSal);lembra();marcaH();
   $('cmp').hidden=!LIV.length||(!!S.cat&&!soSal);
   $('ci').disabled=$('cv').disabled=!!S.cat&&!soSal;
   if(S.cat&&!soSal){const L=lojas(S.cat,S),n=L.length,semH=S.q&&L.some(v=>!v.d);
@@ -187,7 +187,26 @@ function setas(){for(const g of document.querySelectorAll('.setas')){const f=$(g
 for(const g of document.querySelectorAll('.setas')){const f=$(g.dataset.fila);f.addEventListener('scroll',setas,{passive:true});
   [...g.children].forEach((b,k)=>b.onclick=()=>{const c=f.children[0].offsetWidth+14,n=Math.max(1,Math.floor((f.clientWidth+14)/c));f.scrollBy({left:(k?1:-1)*n*c,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})}
 addEventListener('resize',setas);
-const muda=m=>{S={...S,...m};soSal=false;abertos.clear();desenha()};
+const lembra=()=>{guarda('pd-familia',{i:S.i,ad:S.ad});try{sessionStorage.setItem('pd-busca',JSON.stringify({...S,de:''}))}catch{}};
+
+/* Botão voltar do celular: o primeiro filtro abre a "lista", um passo à frente da home no histórico. Os filtros seguintes ficam nesse mesmo passo, então voltar uma vez leva à home sem filtro.
+   Cada passo guarda a própria busca em history.state: {pd:'home' ou 'lista', S, soSal} */
+const ENDERECO=()=>location.pathname+location.search;
+const marcaH=()=>{try{history.replaceState({pd:history.state?.pd||'home',S,soSal},'')}catch{}};
+function lista(u=ENDERECO()){try{
+  if(history.state?.pd==='lista')return history.replaceState(history.state,'',u);
+  history.replaceState({pd:'home',S:{...PADRAO(),i:S.i,ad:S.ad},soSal:false},'',ENDERECO());history.pushState({pd:'lista',S,soSal},'',u)}catch{}}
+addEventListener('popstate',e=>{const h=e.state;if(!h?.pd)return;
+  for(const d of document.querySelectorAll('dialog[open]'))d.close();
+  S={...h.S};soSal=h.soSal;abertos.clear();desenha();
+  if(h.pd==='home'){const topo=()=>scrollTo({top:0,behavior:'instant'});topo();requestAnimationFrame(topo)}});
+/* A página pode voltar pronta da memória do navegador: a busca guardada volta a ser a dela */
+addEventListener('pageshow',e=>{if(e.persisted)lembra()});
+/* Menu e logo, na própria home: a categoria entra no passo da lista e o logo só sobe a página */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href*="#"]');if(!a||e.defaultPrevented||e.ctrlKey||e.metaKey||e.shiftKey||a.origin+a.pathname!==location.origin+location.pathname)return;
+  const c=a.hash.slice(1);if(c==='inicio'){e.preventDefault();scrollTo({top:0})}else if(TIPOS[c.replace(/^tipo-/,'')]||CATS[c]||c==='eventos'){e.preventDefault();lista(a.hash);rota()}});
+
+const muda=m=>{const n={...S,...m};if(soSal||JSON.stringify(n)!==JSON.stringify(S)&&JSON.stringify(n)!==JSON.stringify(zero()))lista();S=n;soSal=false;abertos.clear();desenha()};
 
 /* Perto de mim: a posição vem do aparelho, com permissão, e não sai dele */
 function perto(){if(!navigator.geolocation){avisoGeo='Este navegador não informa onde você está. Escolha uma zona.';return pinta()}
@@ -226,7 +245,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-sal],[data
   else if(d.mais){const k=a.parentElement.querySelectorAll('.cd').length;abertos.add(d.mais);const s=[...document.querySelectorAll('.bl')].indexOf(a.closest('.bl'));desenha();document.querySelectorAll('.bl')[s].querySelectorAll('.ab')[k]?.focus({preventScroll:true})}
   else if(d.cat){cat=d.cat;desenha()}
   else{sal=sal.includes(d.sal)?sal.filter(n=>n!==d.sal):[...sal,d.sal];guarda('cp-salvos',sal);if(soSal)desenha();else{a.setAttribute('aria-pressed',sal.includes(d.sal));$('salvos').innerHTML=CORA+sal.length}}});
-$('limpar').onclick=()=>muda(zero());$('salvos').onclick=()=>{soSal=!soSal;desenha();if(soSal)$('ideias').scrollIntoView()};
+$('limpar').onclick=()=>muda(zero());$('salvos').onclick=()=>{if(!soSal)lista();soSal=!soSal;desenha();if(soSal)$('ideias').scrollIntoView()};
 
 $('slides').innerHTML=DEST.map(([n,t],k)=>{const p=PASSEIOS.find(x=>x.n===n);return `<div class="sl"><img src="img/${FOTOS['hero-'+p.im]?.arq||'hero-'+p.im+'.jpg'}" alt="" ${k?'loading="lazy"':''}><a href="${url(p.im)}"><p class="lugar-sl">${esc(n)}</p><h2>${t}</h2><p class="fr">${esc(p.x)}</p><span class="vj">Ver o passeio ${SETA}</span></a></div>`}).join('');
 const cab=document.querySelector('.topo header');
@@ -289,7 +308,9 @@ sal=pega('cp-salvos')||[];
   const h=location.hash.slice(1);if(re&&(/^(tipo-|eventos$)|-\d+-/.test(h)||CATS[h]))history.replaceState(null,'',location.pathname+location.search)}
 {const f=pega('pd-familia');if(Array.isArray(f?.i))S={...S,i:f.i.filter(i=>i>=0&&i<15),ad:f.ad||1};
 let b=null;try{b=JSON.parse(sessionStorage.getItem('pd-busca'))}catch{}
-if(b&&Array.isArray(b.i)){S={...S,...b,de:'',cat:CATS[b.cat]?b.cat:''};if(/^2/.test(S.q)&&S.q<mais(0))S.q=BASE()}}
+if(b&&Array.isArray(b.i)){S={...S,...b,de:'',cat:CATS[b.cat]?b.cat:''};if(/^2/.test(S.q)&&S.q<mais(0))S.q=BASE()}
+/* Voltou de outra página: vale a busca que estava neste passo do histórico, e não a última feita no site */
+const h=history.state;if(h?.pd&&performance.getEntriesByType('navigation')[0]?.type==='back_forward'){S={...PADRAO(),...h.S,de:''};soSal=!!h.soSal;if(/^2/.test(S.q)&&S.q<mais(0))S.q=BASE()}}
 if(!rota())desenha();
 {const e=eventos(PADRAO())[0];if(e)try{localStorage.setItem('cp-evento',e.im)}catch{}}
 }
