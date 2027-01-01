@@ -50,7 +50,7 @@ ambiente:()=>!S.cat?'<h2>Coberto ou ao ar livre?</h2>'+opc([['','Todos'],['cober
 
 /* As opções de "O que tem" vêm de lugares.js, que só é baixado quando a pessoa abre esse campo */
 const filtros=()=>{if(FIL)return;const s=document.createElement('script');s.src=raiz+'lugares.js?v=7';s.onload=()=>{FIL=FILTROS;if(pan.open&&aberta==='ambiente')pinta()};document.body.append(s)};
-function pinta(){const at=document.activeElement,l=[...pan.querySelectorAll('button')],k=l.indexOf(at);pan.innerHTML=PAN[aberta]();pan.setAttribute('aria-label',pan.querySelector('h2').textContent);if(k>=0)pan.querySelectorAll('button')[k]?.focus()}
+function pinta(){const at=document.activeElement,l=[...pan.querySelectorAll('button')],k=l.indexOf(at);pan.innerHTML=PAN[aberta]();if(aberta==='tipo')for(const o of pan.querySelectorAll('.opc'))for(const c of[2,3])o.style.setProperty('--l'+c,Math.ceil(o.children.length/c));pan.setAttribute('aria-label',pan.querySelector('h2').textContent);if(k>=0)pan.querySelectorAll('button')[k]?.focus()}
 function abre(k){aberta=k;if(k==='ambiente'&&S.cat)filtros();pinta();pan.classList.toggle('lg2',k==='tipo');pan.classList.toggle('tipo',k==='tipo');campo(k).setAttribute('aria-expanded',true);pan.showModal();
   const r=campo(k).getBoundingClientRect(),L=document.documentElement.clientWidth;
   pan.style.top=Math.max(12,Math.min(r.bottom+12,innerHeight-pan.offsetHeight-12))+'px';pan.style.left=Math.max(12,Math.min(r.left,L-pan.offsetWidth-12))+'px';
