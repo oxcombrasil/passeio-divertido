@@ -18,7 +18,6 @@
   "endereco": "Av. Francisco Matarazzo, 455",
   "lugar": "ar",
   "idade_min": 0,
-  "idade_max": 8,
   "horario": "Todos os dias, 6h às 20h",
   "confirmar_horario": false,
   "dias": [
