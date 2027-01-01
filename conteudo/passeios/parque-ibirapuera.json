@@ -76,6 +76,10 @@
   "lugar": "misto",
   "idade_min": 0,
   "idade_max": 14,
+  "como_chegar": {
+    "carro": "Os estacionamentos ficam no portão 3, na Av. Pedro Álvares Cabral, e no portão 7, na Av. República do Líbano.",
+    "estacionamento": "No portão 3, de segunda a quinta, custa R$ 25 por até 3 horas. De sexta a domingo e em feriado, R$ 30 até as 19h30. No portão 7, R$ 33 por até 3 horas e R$ 50 de sexta a domingo"
+  },
   "horario": "Todos os dias, 5h à meia-noite",
   "confirmar_horario": false,
   "dias": [
@@ -154,10 +158,6 @@
       "icone": "casa"
     }
   ],
-  "como_chegar": {
-    "carro": "Os estacionamentos ficam no portão 3, na Av. Pedro Álvares Cabral, e no portão 7, na Av. República do Líbano.",
-    "estacionamento": "No portão 3, de segunda a quinta, custa R$ 25 por até 3 horas. De sexta a domingo e em feriado, R$ 30 até as 19h30. No portão 7, R$ 33 por até 3 horas e R$ 50 de sexta a domingo."
-  },
   "proximos": [
     "pavilhao-japones",
     "planetario-do-ibirapuera",
