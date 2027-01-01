@@ -71,6 +71,6 @@ pan.addEventListener('change',e=>{const i=e.target;if(i.type==='date'&&i.value&&
 /* Ao rolar, a barra fica presa no alto e ganha o logo e o menu, que saíram da tela com o cabeçalho */
 const gruda=()=>bar.classList.toggle('fixo',document.querySelector('.topo').getBoundingClientRect().bottom<8);
 /* Recarregar a página limpa os filtros, como em home.js */
-if(performance.getEntriesByType('navigation')[0]?.type==='reload')try{sessionStorage.removeItem('pd-busca');localStorage.removeItem('pd-familia')}catch{}
+{const tn=performance.getEntriesByType('navigation')[0]?.type,re=tn==='reload';try{if(re||(tn==='navigate'&&!document.referrer.startsWith(location.origin+'/')&&sessionStorage.getItem('pd-busca'))){sessionStorage.removeItem('pd-busca');localStorage.removeItem('pd-familia')}}catch{}}
 addEventListener('scroll',gruda,{passive:true});addEventListener('pageshow',()=>{if(pan.open)pan.close();carrega();gruda()});addEventListener('salvos',carrega);carrega();gruda();
 }
