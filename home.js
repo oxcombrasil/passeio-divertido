@@ -265,9 +265,8 @@ const licenca=l=>String(l||'').replace(/^CC (BY(?:-SA)?) (\d\.\d)/,(t,k,v)=>`<a 
 $('cred').innerHTML=[...new Map(Object.values(FOTOS).filter(f=>f.url).map(f=>[f.url,f])).values()].map(f=>`<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)}</a>, ${esc(f.autor)}, ${licenca(esc(f.lic))}</li>`).join('');
 // O contorno azul de foco aparece só para quem usa o teclado
 addEventListener('pointerdown',()=>document.documentElement.classList.add('toque'),true);addEventListener('keydown',e=>/^(Tab|Arrow|Enter|Esc| )/.test(e.key)&&document.documentElement.classList.remove('toque'),true);
-/* Divulgue seu evento: abre o e-mail com os campos para preencher */
-{const m=AVALIACOES_CONFIG.contato,corpo=['Olá! Quero divulgar um evento no Passeio Divertido.','','Nome do evento:','Data e horário:','Local e endereço:','Preço:','Idade indicada:','Link ou Instagram:','','Se puder, anexe uma foto do evento e diga de quem é a foto.'].join('\r\n');
-$('divulgue').hidden=!m;for(const a of document.querySelectorAll('[data-divulga]')){a.hidden=!m;a.href=`mailto:${m}?subject=${encodeURIComponent('Divulgar evento no Passeio Divertido')}&body=${encodeURIComponent(corpo)}`}
+/* Divulgue seu evento: o botão abre o formulário de sobre/#divulgar. Aqui fica só o e-mail, para quem preferir escrever */
+{const m=AVALIACOES_CONFIG.contato;$('divulgue').hidden=!m;
 document.querySelector('[data-email]').textContent=m;
 $('copia').onclick=e=>navigator.clipboard.writeText(m).then(()=>{e.target.textContent='Copiado'},()=>getSelection().selectAllChildren(document.querySelector('[data-email]')))}
 /* Vem do caminho no alto da página do passeio: #zona-idade-valor, por exemplo #sul-7-livre. Só a zona e o valor contam: a idade é a que a pessoa já escolheu */
