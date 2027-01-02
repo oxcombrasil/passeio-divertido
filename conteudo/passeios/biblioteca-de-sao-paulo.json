@@ -6,11 +6,25 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/biblioteca-de-sao-paulo.jpg",
-      "titulo": "14",
-      "autor": "Cofrin Library",
-      "licenca": "CC BY 2.0",
-      "link": "https://www.flickr.com/photos/cofrin_library/4093454459"
+      "arquivo": "/img/biblioteca-de-sao-paulo-fachada.jpg",
+      "legenda": "Fachada da Biblioteca de São Paulo e as letras BSP no piso molhado",
+      "titulo": "Fachada da Biblioteca de São Paulo e as letras BSP no piso molhado",
+      "autor": "Univers Design e Arquitetura",
+      "do_lugar": true
+    },
+    {
+      "arquivo": "/img/biblioteca-de-sao-paulo-estantes.jpg",
+      "legenda": "Estantes e mesas de leitura no andar de cima",
+      "titulo": "Estantes e mesas de leitura no andar de cima",
+      "autor": "Univers Design e Arquitetura",
+      "do_lugar": true
+    },
+    {
+      "arquivo": "/img/biblioteca-de-sao-paulo-recepcao.jpg",
+      "legenda": "Recepção da Biblioteca de São Paulo",
+      "titulo": "Recepção da Biblioteca de São Paulo",
+      "autor": "Univers Design e Arquitetura",
+      "do_lugar": true
     }
   ],
   "zona": "norte",
