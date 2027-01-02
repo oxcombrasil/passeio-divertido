@@ -5,7 +5,10 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/capa-oficina-1.jpg"
+      "arquivo": "/img/invente-seu-pokemon.jpg",
+      "legenda": "Foto ilustrativa: crianças desenhando e colorindo criaturas inventadas em uma oficina",
+      "titulo": "Crianças desenhando e colorindo criaturas inventadas em uma oficina",
+      "autor": "Gui Rocha"
     }
   ],
   "comeca_em": "2027-01-21",

@@ -114,7 +114,7 @@ const FOTOS={
 "ferias-na-casa":{"titulo":"Crianças fazendo trabalhos manuais","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "chaveiro-em-pixel-art":{"titulo":"Chaveiros de miçangas em formato de coração e de arco-íris","autor":"Gui Rocha","url":"","lic":""},
 "grupo-triii-dia-de-festa":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
-"invente-seu-pokemon":{"arq":"capa-oficina-1.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
+"invente-seu-pokemon":{"titulo":"Crianças desenhando e colorindo criaturas inventadas em uma oficina","autor":"Gui Rocha","url":"","lic":""},
 "cantinho-do-joe":{"arq":"capa-musica-2.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "encanto-musica-e-circo":{"arq":"capa-musica-1.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "roda-de-samba-da-palhaca-rubra":{"arq":"capa-musica-2.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
