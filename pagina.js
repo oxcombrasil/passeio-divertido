@@ -4,7 +4,7 @@ const $=i=>document.getElementById(i),P=typeof PASSEIOS==='undefined'?null:PASSE
 if($('fotos')){
 const F=$('fotos'),R=$('rolo'),n=F.children.length,pos=e=>Math.round(e.scrollLeft/e.clientWidth);
 const num=()=>$('fn').textContent=n>1?`${pos(R)+1} de ${n}`:'',vai=(i,b='smooth')=>R.scrollTo({left:((i+n)%n)*R.clientWidth,behavior:b});
-if($('cont'))F.addEventListener('scroll',()=>$('cont').textContent=`${pos(F)+1} de ${n}`,{passive:true});
+if($('cont'))F.addEventListener('scroll',()=>{$('cont').textContent=`${pos(F)+1} de ${n}`;if($('aut'))$('aut').textContent=F.children[pos(F)].dataset.autor},{passive:true});
 R.addEventListener('scroll',num,{passive:true});
 const abre=i=>{$('dlg').showModal();vai(i,'instant');num()};
 F.onclick=e=>{const b=e.target.closest('button');if(b)abre(+b.dataset.i)};if($('abre'))$('abre').onclick=()=>abre(0);
