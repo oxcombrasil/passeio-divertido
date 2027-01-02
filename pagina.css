@@ -111,3 +111,6 @@ html{scroll-padding-top:96px}.topo .so{width:48px;padding:0}.topo{padding-block:
 @media(min-width:981px){.topo{padding-block:35px;min-height:118px}.bar{--lat:400px;--des:-14px;margin:-94px auto 24px;max-width:calc(min(1280px,100%) - 2*clamp(16px,3.4vw,46px) - var(--lat));transform:translateX(var(--des))}.bar.fixo{max-width:min(1240px,calc(100% - 32px));transform:none}
 .cps{min-width:0}.cp{flex:0 1 auto;min-width:0;padding-inline:clamp(8px,1.15vw,18px)}.cp b{overflow:hidden;text-overflow:ellipsis}.cp span{overflow:hidden}.cp[data-k=tipo]{flex-shrink:60;min-width:78px}.cp[data-k=ambiente]{flex-shrink:.2}}
 @media(min-width:981px) and (max-width:1124px){.topo{gap:6px}.topo img{height:38px}.topo #favs{padding:0 12px}.bar{--lat:335px;--des:-16px}.cp{padding-inline:8px}}
+/* Salvar e Mandar no WhatsApp: a linha tem a largura da foto grande, e os botões terminam na borda direita dela (a conta segue as colunas de #fotos) */
+@media(min-width:981px){.mgl.m3,.mgl.m4{width:calc((100% - 10px)*2/3)}.mgl.m5{width:calc((100% - 20px)/2)}}
+@media(min-width:981px){.mgl .bt{min-height:35px;padding:0 13px;gap:7px;font-size:10.8px}.mgl svg.i{width:16px;height:16px}.lado{margin-top:12px}}
