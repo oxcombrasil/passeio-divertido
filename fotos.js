@@ -120,7 +120,7 @@ const FOTOS={
 "cantinho-do-joe":{"titulo":"Os cinco músicos do Cantinho do Joe com violão, flauta, pandeiro e cavaquinho","autor":"Instagram da banda","url":"","lic":"","real":1},
 "encanto-musica-e-circo":{"arq":"capa-musica-1.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "roda-de-samba-da-palhaca-rubra":{"titulo":"A Palhaça Rubra e os músicos da roda de samba","autor":"Divulgação","url":"","lic":"","real":1},
-"bloco-sainha-de-chita":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
+"bloco-sainha-de-chita":{"arq":"sesc-24-de-maio.jpg","titulo":"Inauguração do Sesc","autor":"Daniel Guimarães/Governo do Estado de São Paulo","url":"https://commons.wikimedia.org/wiki/File:Inaugura%C3%A7%C3%A3o_do_Sesc_(36545456302).jpg","lic":"CC BY 2.0, recortada","real":1},
 "folia-passarinheira":{"titulo":"Menina sorrindo no meio de confetes coloridos","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "3-palavrinhas-3pe10":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "hero-parque-ibirapuera":{"arq":"hero-ibirapuera-lago.jpg","titulo":"O lago do Ibirapuera com o Obelisco ao fundo","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
