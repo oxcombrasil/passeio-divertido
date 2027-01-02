@@ -40,13 +40,13 @@ export function paginaLugar(v, c, tipo, fotos, todos, capa, SITE, hoje) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(v.n)} com crianças"><meta property="og:description" content="${esc(desc)}">${n ? `<meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">` : ''}
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=23">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=24">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body>
 ${topo(R, T.chave)}
 <main><div class="w">
 ${n ? `<div class="gal"><div id="fotos" class="f${Math.min(n, 5)}">${fotos.map((f, i) => `<button type="button" data-i="${i}" data-autor="${quem(f)}" aria-label="Ampliar foto: ${alt(f)}"><img src="${R}img/${esc(f.src)}" alt="${alt(f)}"${i > 4 ? ' loading="lazy"' : ''}></button>`).join('')}</div>${n > 1 ? `<button class="bt todas" id="abre" type="button">${ic('foto')}Ver as ${n} fotos</button><div id="cont" aria-hidden="true">1 de ${n}</div>` : ''}</div>${creditoCurto(fotos)}`
-    : v.mc ? `<div class="dese" style="background:${v.mc[2]}"><img src="${R}img/${esc(v.mc[1])}" alt="" style="max-width:min(62%,360px);max-height:170px"></div>`
+    : v.mc ? `<div class="dese" style="background:${v.mc[2]}"><img class="fd" src="${v.mc[5]}" alt=""><img src="${R}img/${esc(v.mc[1])}" alt="" style="max-width:min(62%,360px);max-height:170px"></div>`
     : `<div class="dese" style="background:${co[0]};color:${co[1]}"><svg viewBox="0 0 100 100" aria-hidden="true">${DESENHOS[v.m]}</svg></div>`}
 <div class="mgl m${Math.min(n, 5)}"><p class="mig"><a href="${R}">Passeios</a> / <a href="${R}#${T.chave}">${T.nome}</a> / ${ZONA[v.z]}</p><a class="bt" href="https://wa.me/?text=${encodeURIComponent(`Que tal este lugar? ${v.n} ${url}`)}" ${fora}>${ic('envia')}<span>Mandar no WhatsApp</span></a></div>
 <div class="cab"><div class="c1">
