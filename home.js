@@ -252,11 +252,14 @@ ambiente:()=>umaCat(S)?`<h2>O que não pode faltar?</h2><div class="opc">${Objec
 const CAMPO={tipo:'ct0',quando:'cq',onde:'co',idade:'ci',valor:'cv',periodo:'cn',ambiente:'cl'};
 function pinta(){const f=document.activeElement?.dataset?.f;$('pan').innerHTML=PAN[aberta]();if(aberta==='tipo')for(const o of $('pan').querySelectorAll('.opc'))for(const c of[2,3])o.style.setProperty('--l'+c,Math.ceil(o.children.length/c));$('pan').setAttribute('aria-label',$('pan').querySelector('h2').textContent);const o=$('pan').querySelector('.ok'),n=acha(S).length+(S.tm.some(t=>EVT[t]||t==='ferias')?eventos(S).length:0);if(o&&CEL.matches){o.innerHTML='Ir'+SETA;o.setAttribute('aria-label','Ir para os resultados')}else if(o)o.textContent=umaCat(S)?'Ver '+conta(umaCat(S),lojas(umaCat(S),S).length):S.cat.length?'Ver resultados':n===1?'Ver 1 passeio':`Ver ${n} passeios`;if(f)$('pan').querySelector(`[data-f="${f}"]`)?.focus()}
 /* No celular as opções abrem num menu pequeno, logo abaixo do filtro. Se faltar espaço embaixo, a página sobe o necessário, sem prender a faixa no alto; se ainda faltar, o menu rola por dentro */
-let ancorado=0;
+/* Põe o menu embaixo do campo, com altura até o fim da tela */
+function cola(c,b){const r=b.getBoundingClientRect(),L=document.documentElement.clientWidth,y=Math.max(12,r.bottom+6);
+  c.style.top=y+'px';c.style.maxHeight=Math.max(120,innerHeight-y-10)+'px';c.style.left=Math.max(12,Math.min(r.left,L-c.offsetWidth-12))+'px'}
 function ancora(c,b){c.style.maxHeight='';const falta=b.getBoundingClientRect().bottom+6+c.offsetHeight+10-innerHeight,sobe=Math.min(falta,$('bar').getBoundingClientRect().top-24);
-  if(sobe>0)scrollBy({top:sobe,behavior:'instant'});const r=b.getBoundingClientRect(),L=document.documentElement.clientWidth,y=Math.max(12,r.bottom+6);
-  c.style.top=y+'px';c.style.maxHeight=Math.max(120,innerHeight-y-10)+'px';c.style.left=Math.max(12,Math.min(r.left,L-c.offsetWidth-12))+'px';ancorado=scrollY}
-addEventListener('scroll',()=>{if(CEL.matches&&Math.abs(scrollY-ancorado)>24)for(const c of[$('pan'),$('cal')])if(c.open)c.close()},{passive:true});
+  if(sobe>0)scrollBy({top:sobe,behavior:'instant'});cola(c,b)}
+/* Com o menu aberto a página não rola (home.css), e arrastar o dedo não fecha nada. Se a tela mudar de tamanho ou a página andar, o menu acompanha o campo */
+const acompanha=()=>{if(!CEL.matches)return;if($('pan').open)cola($('pan'),$(CAMPO[aberta]));if($('cal').open)cola($('cal'),$(CAMPO.quando))};
+addEventListener('scroll',acompanha,{passive:true});addEventListener('resize',acompanha);
 /* Com um menu aberto, tocar em outro filtro já troca de menu, e tocar em Ir já vale */
 function fora(c,e){const r=c.getBoundingClientRect(),em=x=>e.clientX>=x.left&&e.clientX<=x.right&&e.clientY>=x.top&&e.clientY<=x.bottom;if(em(r))return;
   const era=c===$('cal')?'quando':aberta;c.close();if(!CEL.matches)return;if(em($('ir').getBoundingClientRect()))return $('ir').click();
