@@ -37,6 +37,7 @@
   ],
   "extras_pagos": false,
   "primeiro_domingo_gratis": false,
+  "ingresso_link": "https://planetario.ingresse.com/",
   "site": "planetario.ingresse.com",
   "fonte_nome": "Planetário Ibirapuera",
   "fonte_link": "https://planetario.ingresse.com/",

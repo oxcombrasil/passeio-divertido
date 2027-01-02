@@ -260,7 +260,7 @@ collections:
         label: Links
         fields:
           - { name: site, label: Site oficial, widget: string, required: false }
-          - { name: ingresso_link, label: Link do ingresso, widget: string, required: false, pattern: ['^https?://', 'Comece com https://'] }
+          - { name: ingresso_link, label: Link do ingresso, widget: string, required: false, hint: 'Só o site do lugar ou a bilheteria que ele indica. Com o link, a página troca o botão Como chegar por Comprar ingresso.', pattern: ['^https?://', 'Comece com https://'] }
           - { name: instagram, label: Instagram, widget: string, required: false, hint: 'Só o @ do lugar.' }
           - { name: whatsapp, label: WhatsApp, widget: string, required: false, hint: 'Com DDD. Ex.: (11) 99999-9999' }
           - { name: whatsapp_link, label: Link do WhatsApp, widget: string, required: false, hint: 'Só quando o lugar divulga um link em vez do número.', pattern: ['^https?://', 'Comece com https://'] }
@@ -424,7 +424,7 @@ collections:
           - { name: dias_gratis, label: Dias grátis, widget: select, multiple: true, required: false, dropdown_threshold: 7, options: *dias }
           - { name: preco_a_partir, label: 'O preço é "a partir de"', widget: boolean, default: false, hint: 'Ligue quando o valor muda conforme o setor ou o lote.' }
           - { name: observacao, label: Observação sobre a entrada, widget: text, required: false, hint: 'Ex.: Retire a senha 30 minutos antes.' }
-          - { name: ingresso_link, label: Link do ingresso, widget: string, required: false, pattern: ['^https?://', 'Comece com https://'] }
+          - { name: ingresso_link, label: Link do ingresso, widget: string, required: false, hint: 'Só o site do lugar ou a bilheteria que ele indica. Com o link, a página troca o botão Como chegar por Comprar ingresso.', pattern: ['^https?://', 'Comece com https://'] }
       - name: contato
         label: Links
         fields:
