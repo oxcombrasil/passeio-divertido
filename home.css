@@ -172,3 +172,6 @@ header{padding:12px}.gr.ig{display:none}.lg{height:44px}.logo small{display:none
 .mc.lc .cap img{width:86%}.mc.nm h3{position:static;width:auto;height:auto;overflow:visible;clip-path:none;order:1;text-align:center;margin:-4px 0 8px calc(10px - 11%)}.mc.nm .ab>span:not(.cap){order:2}
 /* Ainda sem fachada: o logo cresce e fica no meio */
 .mc.sf .ab{padding-top:16px}.mc.sf .cap img{width:78%;max-height:62%}.mc.sf.lc .cap img{width:88%}.mc.sf.nm .cap{flex:0 0 46%;margin-top:auto}.mc.sf.nm h3{margin-bottom:auto;margin-top:0}
+/* Cartões com foto no celular: texto menor e linhas mais juntas, para sobrar mais foto */
+@media(max-width:600px){.cd:not(.lv) .ab{gap:1px}.cd:not(.lv) .ab h3{font-size:14.2px;line-height:1.12}.cd:not(.lv) .ab span{font-size:12.3px;line-height:1.25}.cd:not(.lv) .ab .st{font-size:12px}
+.cd:not(.lv) .ab .i{width:12.6px;height:12.6px;margin:1.4px .7px 0}.cd:not(.lv) .st::before{width:8px;height:8px;margin:4px 3px 0}}
