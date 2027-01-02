@@ -117,14 +117,20 @@ html{scroll-padding-top:84px}
 .topo{margin:8px 8px 0}.sl{height:clamp(380px,58vh,500px);padding:80px 18px 50px}.sl h2{font-size:25.2px;margin:2px 0}.sl p.fr,.nav{display:none}.sl p{font-size:15px}.sl .vj{margin-top:0}
 header{padding:12px}.gr.ig{display:none}.lg{height:44px}.logo small{display:none}.gr{min-height:44px;min-width:44px;padding:0 13px}
 .cab{padding-block:22px 14px}.gd{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gi:not(.gl) .cd,.cd{aspect-ratio:3/4.5}.ab{padding:12px}.ab h3{font-size:15.3px}.ab span{font-size:13.5px;gap:5px}.tg{font-size:12px;letter-spacing:-.02em;padding:4px 8px;left:7px;top:10px;max-width:calc(100% - 56px)}.sv{right:5px;top:5px}.gi.gl .cd{aspect-ratio:3/4.3}
-.fila>*{flex-basis:80%}.cmp .fila>*{flex-basis:44%}.lv{aspect-ratio:3/4.3}.lv .ab{padding:16px 10px 14px 22px}.lv h3{font-size:15.3px}.cmp .fila .fb{flex-basis:100%}
-#pan,#pan.lg2,#cal{inset:auto 8px 8px!important;width:auto;padding:20px 16px}#pan::backdrop,#cal::backdrop{background:#0a121c8c}}
+.fila>*{flex-basis:80%}.cmp .fila>*{flex-basis:44%}.lv{aspect-ratio:3/4.3}.lv .ab{padding:16px 10px 14px 22px}.lv h3{font-size:15.3px}.cmp .fila .fb{flex-basis:100%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 #pan .geo{margin:14px 0 0}#pan .geo:empty{display:none}footer h3{color:var(--ink);font-size:17.1px;margin-bottom:8px}.insta{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;margin:8px 0 14px;border-radius:99px;background:var(--bt);color:var(--btx);font-weight:600;text-decoration:none;font-size:13.5px}
 /* Lista do Tipo: botões do mesmo tamanho, em colunas. A ordem desce por uma coluna e continua na seguinte: --l2 e --l3 são as linhas com duas e com três colunas */
 #pan.tipo .opc{display:grid;grid-auto-flow:column;grid-template:repeat(var(--l3,4),auto)/repeat(3,minmax(0,1fr));gap:6px}#pan.tipo .lk{min-height:44px;padding:4px 6px 4px 16px;justify-content:flex-start;text-align:left;white-space:normal;font-size:13px;line-height:1.2;letter-spacing:-.02em}#pan.tipo h2{margin-bottom:10px}#pan.tipo h3{margin:12px 0 6px}#pan.tipo h2+h3{margin-top:0}
-@media(max-width:600px){#pan.tipo .opc{grid-template:repeat(var(--l2,6),auto)/repeat(2,minmax(0,1fr))}#pan.tipo{padding:16px 14px}}
+/* Celular e tablet em pé: as opções abrem num menu pequeno abaixo do filtro (função ancora, em home.js). O título fica só para leitor de tela */
+@media(max-width:980px){#pan,#pan.lg2,#cal{width:max-content;max-width:min(420px,calc(100vw - 24px));padding:6px;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 36px #0a121c52}#pan::backdrop,#cal::backdrop{background:none}
+#pan h2{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}#pan h3,#pan.tipo h3,#pan.tipo h2+h3{margin:8px 12px 2px;font-size:12.5px;color:var(--soft)}#pan p{margin:6px 12px;font-size:13px;line-height:1.35}#pan .geo{margin:6px 12px}
+#pan .opc{display:grid;gap:2px}#pan .lk,#pan.tipo .lk{min-height:42px;padding:4px 12px;border:0;border-radius:12px;justify-content:flex-start;text-align:left;font-size:13.5px;letter-spacing:-.02em}#pan.tipo .lk{font-size:13px;min-height:38px}
+#pan.tipo,#pan[data-k=idade],#pan[data-k=ambiente-lugar]{width:min(420px,calc(100vw - 24px))}#pan.tipo .opc{grid-template:repeat(var(--l2,6),auto)/repeat(2,minmax(0,1fr));gap:2px}
+#pan[data-k=quando],#pan[data-k=periodo],#pan[data-k=ambiente]{min-width:170px}#pan[data-k=onde] .opc,#pan[data-k=valor] .opc,#pan[data-k=ambiente-lugar] .opc{grid-template-columns:repeat(2,minmax(0,1fr))}#pan[data-k=onde],#pan[data-k=valor]{width:300px}
+#pan[data-k=idade] .opc{grid-template-columns:repeat(4,minmax(0,1fr))}#pan .id{gap:2px}#pan .id .lk,#pan[data-k=idade] .opc .lk{justify-content:center;padding:0}#pan .cr{margin:6px 6px 4px;padding-top:8px}#pan .ok{min-height:42px;padding:0 20px;font-size:13.5px}
+#cal{width:min(340px,calc(100vw - 24px));padding:10px}#cal .ct{margin-bottom:6px}#cal .ct h2{font-size:17px}#cal .ct button{width:42px;height:42px}#cal #cg button{height:42px;border-radius:12px;font-size:14.5px}#cal #cg{gap:2px}#cal .cr{margin-top:8px;padding-top:8px}#cal .lk{min-height:42px}}
 /* Avaliações (avaliacoes.js) */
 #dav{padding:0;max-width:620px;width:calc(100% - 24px);margin:auto;overflow:auto}#dav::backdrop{background:#0a121cb0}#dav .dt h2{font-size:27px}
 .ch{fill:#ffb400!important;stroke:#ffb400!important}.es{display:flex;gap:2px}.es .i{width:17px;height:17px;color:var(--soft)}

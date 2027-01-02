@@ -239,12 +239,22 @@ periodo:()=>`<h2>De dia ou à noite?</h2><div class="opc">${[['','Dia e noite'],
 ambiente:()=>S.cat?`<h2>O que não pode faltar?</h2><div class="opc">${Object.entries(LUG[S.cat].tg).filter(([g])=>LUG[S.cat].l.some(v=>v.tg.includes(g))).map(([g,t])=>`<button type="button" class="lk" data-f="g${g}" data-g="${g}" aria-pressed="${S.g.includes(g)}">${t}</button>`).join('')}</div><div class="cr"><button type="button" class="lk" data-p='{"g":[]}'>Limpar</button><button type="button" class="ok" data-fecha></button></div>`:`<h2>Coberto ou ao ar livre?</h2><div class="opc">${[['','Todos'],['coberto','Coberto'],['ar','Ar livre']].map(([v,t])=>bt({l:v},t,S.l===v,'l'+v)).join('')}</div>`};
 const CAMPO={tipo:'ct0',quando:'cq',onde:'co',idade:'ci',valor:'cv',periodo:'cn',ambiente:'cl'};
 function pinta(){const f=document.activeElement?.dataset?.f;$('pan').innerHTML=PAN[aberta]();if(aberta==='tipo')for(const o of $('pan').querySelectorAll('.opc'))for(const c of[2,3])o.style.setProperty('--l'+c,Math.ceil(o.children.length/c));$('pan').setAttribute('aria-label',$('pan').querySelector('h2').textContent);const o=$('pan').querySelector('.ok'),n=(S.tm==='ferias'?0:acha(S).length)+(S.tm==='ferias'||EVT[S.tm]?eventos(S).length:0);if(o)o.textContent=CEL.matches?'Pronto':S.cat?'Ver '+conta(S.cat,lojas(S.cat,S).length):n===1?'Ver 1 passeio':`Ver ${n} passeios`;if(f)$('pan').querySelector(`[data-f="${f}"]`)?.focus()}
-const posiciona=(c,b)=>{const falta=innerWidth>600?b.getBoundingClientRect().bottom+24+c.offsetHeight-innerHeight:0;if(falta>0)scrollBy({top:Math.min(falta,$('bar').getBoundingClientRect().top-8),behavior:'instant'});const r=b.getBoundingClientRect(),L=document.documentElement.clientWidth;c.style.top=Math.max(12,Math.min(r.bottom+12,innerHeight-c.offsetHeight-12))+'px';c.style.left=Math.max(12,Math.min(r.left,L-c.offsetWidth-12))+'px'};
-function painel(k){aberta=k;avisoGeo='';pinta();$('pan').classList.toggle('lg2',k==='ambiente'&&!!S.cat||k==='tipo');$('pan').classList.toggle('tipo',k==='tipo');if(!$('pan').open)$('pan').showModal();for(const c of Object.values(CAMPO))$(c).setAttribute('aria-expanded',CAMPO[k]===c);posiciona($('pan'),$(CAMPO[k]));($('pan').querySelector('[aria-pressed=true]')||$('pan').querySelector('button')).focus()}
+/* No celular as opções abrem num menu pequeno, logo abaixo do filtro. Se faltar espaço embaixo, a página sobe o necessário, sem prender a faixa no alto; se ainda faltar, o menu rola por dentro */
+let ancorado=0;
+function ancora(c,b){c.style.maxHeight='';const falta=b.getBoundingClientRect().bottom+6+c.offsetHeight+10-innerHeight,sobe=Math.min(falta,$('bar').getBoundingClientRect().top-24);
+  if(sobe>0)scrollBy({top:sobe,behavior:'instant'});const r=b.getBoundingClientRect(),L=document.documentElement.clientWidth,y=Math.max(12,r.bottom+6);
+  c.style.top=y+'px';c.style.maxHeight=Math.max(120,innerHeight-y-10)+'px';c.style.left=Math.max(12,Math.min(r.left,L-c.offsetWidth-12))+'px';ancorado=scrollY}
+addEventListener('scroll',()=>{if(CEL.matches&&Math.abs(scrollY-ancorado)>24)for(const c of[$('pan'),$('cal')])if(c.open)c.close()},{passive:true});
+/* Com um menu aberto, tocar em outro filtro já troca de menu, e tocar em Ir já vale */
+function fora(c,e){const r=c.getBoundingClientRect(),em=x=>e.clientX>=x.left&&e.clientX<=x.right&&e.clientY>=x.top&&e.clientY<=x.bottom;if(em(r))return;
+  const era=c===$('cal')?'quando':aberta;c.close();if(!CEL.matches)return;if(em($('ir').getBoundingClientRect()))return $('ir').click();
+  const k=Object.keys(CAMPO).find(k=>!$(CAMPO[k]).disabled&&em($(CAMPO[k]).getBoundingClientRect()));if(k&&k!==era)painel(k)}
+const posiciona=(c,b)=>{if(CEL.matches)return ancora(c,b);c.style.maxHeight='';const falta=b.getBoundingClientRect().bottom+24+c.offsetHeight-innerHeight;if(falta>0)scrollBy({top:Math.min(falta,$('bar').getBoundingClientRect().top-8),behavior:'instant'});const r=b.getBoundingClientRect(),L=document.documentElement.clientWidth;c.style.top=Math.max(12,Math.min(r.bottom+12,innerHeight-c.offsetHeight-12))+'px';c.style.left=Math.max(12,Math.min(r.left,L-c.offsetWidth-12))+'px'};
+function painel(k){aberta=k;avisoGeo='';$('pan').dataset.k=k+(k==='ambiente'&&S.cat?'-lugar':'');pinta();$('pan').classList.toggle('lg2',k==='ambiente'&&!!S.cat||k==='tipo');$('pan').classList.toggle('tipo',k==='tipo');if(!$('pan').open)$('pan').showModal();for(const c of Object.values(CAMPO))$(c).setAttribute('aria-expanded',CAMPO[k]===c);posiciona($('pan'),$(CAMPO[k]));($('pan').querySelector('[aria-pressed=true]')||$('pan').querySelector('button')).focus()}
 $('pan').addEventListener('close',()=>{for(const c of Object.values(CAMPO))$(c).setAttribute('aria-expanded',false)});
 const volta=ja=>{const r=$('ideias').hidden||EVT[S.tm]?$('evs'):$('ideias');if(ja===true||r.getBoundingClientRect().top<60)r.scrollIntoView()};
 for(const k of Object.keys(CAMPO))$(CAMPO[k]).onclick=()=>painel(k);
-$('pan').onclick=e=>{const b=e.target.closest('button');if(!b){if(e.target===$('pan')){const r=$('pan').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('pan').close()}return}
+$('pan').onclick=e=>{const b=e.target.closest('button');if(!b){if(e.target===$('pan'))fora($('pan'),e);return}
   const d=b.dataset;
   if('cal'in d){$('pan').close();abreCal()}else if('perto'in d)perto();else if('fecha'in d){$('pan').close();segue()}
   else if(d.i){escolhe({i:d.i==='x'?[]:S.i.includes(+d.i)?S.i.filter(i=>i!==+d.i):[...S.i,+d.i].sort((a,b)=>a-b)});pinta()}
@@ -286,12 +296,12 @@ const limita=d=>{const q=iso(d);return q<mais(0)?mais(0):q>mais(365)?mais(365):q
 const pulaMes=(q,n)=>{const d=dt(q),u=new Date(d.getFullYear(),d.getMonth()+n+1,0);u.setDate(Math.min(u.getDate(),d.getDate()));return limita(u)};
 const posCal=()=>{const b=$('cq').getBoundingClientRect(),c=$('cal'),L=document.documentElement.clientWidth;c.style.top=Math.max(12,Math.min(b.bottom+12,innerHeight-c.offsetHeight-12))+'px';c.style.left=Math.max(12,Math.min(b.left,L-c.offsetWidth-12))+'px'};
 const abreCal=()=>{foco=/^2/.test(S.q)&&S.q>=mais(0)?limita(dt(S.q)):mais(0);calendario();$('cal').showModal();posiciona($('cal'),$('cq'));focaDia()};
-addEventListener('resize',()=>{if($('cal').open)posCal()});
+addEventListener('resize',()=>{if($('cal').open&&!CEL.matches)posCal()});
 $('ca').onclick=()=>{foco=pulaMes(foco,-1);calendario();if($('ca').disabled)focaDia()};$('cp').onclick=()=>{foco=pulaMes(foco,1);calendario();if($('cp').disabled)focaDia()};
 $('cg').onclick=e=>{const b=e.target.closest('[data-q]');if(b){$('cal').close();escolhe({q:b.dataset.q});segue()}};
 $('cg').onkeydown=e=>{const n={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7}[e.key],p={PageUp:-1,PageDown:1}[e.key];if(!n&&!p)return;e.preventDefault();if(n){const d=dt(foco);d.setDate(d.getDate()+n);foco=limita(d)}else foco=pulaMes(foco,p);calendario();focaDia()};
 $('cq0').onclick=()=>{$('cal').close();escolhe({q:''});segue()};$('cf').onclick=()=>$('cal').close();
-$('cal').onclick=e=>{if(e.target!==$('cal'))return;const r=$('cal').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('cal').close()};
+$('cal').onclick=e=>{if(e.target===$('cal'))fora($('cal'),e)};
 {const p=sugestao();if(p){$('sugestao').href=url(p.im);$('sugestao').setAttribute('aria-label','Sugestão do dia: '+p.n)}}
 $('total').textContent=PASSEIOS.length;$('notafoto').textContent=NOTA_FOTOS;
 const licenca=l=>String(l||'').replace(/^CC (BY(?:-SA)?) (\d\.\d)/,(t,k,v)=>`<a href="https://creativecommons.org/licenses/${k.toLowerCase()}/${v}/">${t}</a>`);
