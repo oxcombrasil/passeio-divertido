@@ -103,3 +103,5 @@ html{scroll-padding-top:96px}.topo .so{width:48px;padding:0}.topo{padding-block:
 @media(max-width:1180px){.lks .lgo{display:none}.lks .cur{display:inline}}
 @media(max-width:700px){.lks{gap:4px;margin-top:18px;padding:10px 0}.lks a{min-width:40px;gap:5px;padding:4px 0;font-size:12px}.lks span{width:44px;height:44px}.lks .i{width:21px;height:21px}
 .lks:has(a:nth-child(6)) a{font-size:11px;letter-spacing:-.02em}.lks:has(a:nth-child(7)){gap:3px}.lks:has(a:nth-child(7)) a{min-width:36px;font-size:10.5px}.lks:has(a:nth-child(7)) span{width:36px;height:36px}.lks:has(a:nth-child(7)) .i{width:18px;height:18px}}
+/* "Como chegar": no celular fica só no rodapé fixo, além dos ícones do alto. Em tela maior, que não tem rodapé fixo, o botão fica na página */
+.end:last-child{margin-bottom:0}@media(max-width:700px){.dsk{display:none!important}}

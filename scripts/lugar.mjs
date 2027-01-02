@@ -40,7 +40,7 @@ export function paginaLugar(v, c, tipo, fotos, todos, capa, SITE, hoje) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(v.n)} com crianças"><meta property="og:description" content="${esc(desc)}">${n ? `<meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">` : ''}
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=13">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=14">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body>
 ${topo(R, T.chave)}
@@ -58,11 +58,10 @@ ${n ? `<div class="gal"><div id="fotos" class="f${Math.min(n, 5)}">${fotos.map((
 ${dicas.length ? `<section><h2>Antes de ir</h2><ul class="dic">${dicas.map(([i, t, x]) => `<li>${ic(i)}<div><b>${t}</b><p>${linhas(x)}</p></div></li>`).join('')}</ul></section>` : ''}
 ${insta ? `<section id="instagram"><h2>Veja no Instagram</h2><div class="ig"><div><p class="conta">@${esc(v.ig)}</p><p>As publicações mais recentes do perfil ${T.da}.</p><div class="bts">${bt(insta, 'insta', 'Abrir no Instagram')}</div></div>
 <div><div class="igq" id="igq" data-ig="${esc(v.ig)}"><div class="igc"><span>${ic('insta')}</span>Carregando publicações</div></div><p class="igr">O Instagram pode registrar a sua visita a esta parte da página.</p><p id="igm" role="status"></p></div></div></section>` : ''}
-<section id="chegar"><h2>Como chegar</h2><p class="end">${esc(v.e)}<br>${esc(v.b)}${longe ? '' : ', São Paulo'}</p>
-<div class="bts">${bt(rota, 'pin', 'Traçar rota no Google Maps', 1)}${bt(waze, 'rota', 'Abrir no Waze')}</div></section></div>
+<section id="chegar"><h2>Como chegar</h2><p class="end">${esc(v.e)}<br>${esc(v.b)}${longe ? '' : ', São Paulo'}</p></section></div>
 <aside class="lado"><h2>Planeje a visita</h2>${v.d ? `<ul class="sem" aria-label="Dias em que abre">${SEMANA.map((d, i) => `<li data-d="${i}"${v.d.includes(i) ? '' : ` class="f" aria-label="${d}, fechado"`}>${d}</li>`).join('')}</ul>` : ''}
 ${v.h ? `<ul class="dic hrs">${horarios(v.h).map(([d, h]) => `<li>${ic('relogio')}<div><b>${esc(d)}</b><p>${esc(h)}</p></div></li>`).join('')}</ul>${v.conf ? '<p class="leg">Confirme o horário antes de ir.</p>' : ''}` : `<p class="st">Não encontramos o horário. Confirme com ${tipo === 'restaurante' ? 'o restaurante' : tipo === 'livraria' ? 'a livraria' : 'a loja'} antes de ir.</p>`}
-${reserva ? bt(esc(reserva), 'calendario', 'Reservar mesa', 1) : zap ? bt(zap, 'zap', 'Falar no WhatsApp') : ''}${bt(rota, 'pin', 'Como chegar', !reserva)}</aside>
+${reserva ? bt(esc(reserva), 'calendario', 'Reservar mesa', 1) : zap ? bt(zap, 'zap', 'Falar no WhatsApp') : ''}${bt(rota, 'pin', 'Como chegar', !reserva).replace('class="bt', 'class="dsk bt')}</aside>
 </div></div>
 ${perto.length ? `<div class="pto"><div class="w"><h2>${longe ? 'Passeios fora da capital' : 'Passeios na mesma região'}</h2><div class="gd">${perto.map(q => `<a class="cd" href="${R}passeios/${q.im}/"><img src="${R}img/${esc(capa(q.im))}" alt="" loading="lazy"><h3>${esc(q.n)}</h3><span>${esc(q.b)}, ${idade(q).replace(/^./, c => c.toLowerCase())}</span></a>`).join('')}</div></div></div>` : ''}</main>
 <footer class="w"><p>Informações consultadas em ${esc(c.fonte_consultada || 'dez/2026')}. Os horários podem mudar, então confirme antes de sair.</p>${n ? `<details><summary>Créditos das fotos</summary><ul>${fotos.map(f => `<li>${[f.titulo, f.autor, f.lic].filter(Boolean).map(esc).join(', ')}</li>`).join('')}</ul></details>` : ''}</footer>

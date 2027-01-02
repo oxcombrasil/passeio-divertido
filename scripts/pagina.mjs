@@ -141,7 +141,7 @@ export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(p.n)} com crianças"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=13">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=14">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body data-passeio="${esc(p.im)}">
 ${topo(R)}
@@ -157,7 +157,7 @@ ${topo(R)}
 <div class="c2">${sobre(c.sobre, p.ev ? 'Sobre o evento' : 'Sobre o passeio')}${atracoes.length ? `<section><h2>O que as crianças vão encontrar</h2><div class="alas">${atracoes.map(a => `<div>${ic(a.icone || 'estrela')}<h3>${esc(a.titulo)}</h3><p>${linhas(a.texto)}</p></div>`).join('')}</div></section>` : ''}
 ${dicas.length ? `<section><h2>Bom saber antes de ir</h2><ul class="dic">${lista(dicas, 'estrela')}</ul></section>` : ''}
 <section id="chegar"><h2>Como chegar</h2><p class="end">${p.ev && !semAcento(p.e).includes(semAcento(p.lo)) ? esc(p.lo) + '<br>' : ''}${esc(p.e)}${semAcento(p.e).includes(semAcento(p.b)) ? '' : '<br>' + esc(p.b)}${p.z === 'arredores' ? '' : ', São Paulo'}</p>${trans.length ? `<ul class="dic">${lista(trans, 'pin')}</ul>` : ''}
-<div class="bts"><a class="bt p" href="${rota}" ${fora}>${ic('pin')}Traçar rota no Google Maps</a><a class="bt" href="${waze}" ${fora}>${ic('rota')}Abrir no Waze</a></div></section>
+${ingresso ? `<div class="bts dsk"><a class="bt" href="${rota}" ${fora}>${ic('pin')}Como chegar</a></div>` : ''}</section>
 <section id="avs" hidden></section>
 <section><h2>Perguntas frequentes</h2>${perguntas.map((q, i) => `<details${i ? '' : ' open'}><summary>${esc(q.pergunta)}</summary><p>${linhas(q.resposta)}</p></details>`).join('\n')}</section></div>
 <aside class="lado"><h2>${p.ev ? 'Quando' : 'Planeje a visita'}</h2>${p.ev ? `<p class="st">${periodo(p)}</p>` : ''}<p class="st">${esc(p.h)}</p>
@@ -165,7 +165,7 @@ ${p.d && !p.ev ? `<ul class="sem" aria-label="Dias em que abre">${SEMANA.map((d,
 ${gratisTxt ? `<p class="leg">${gratisTxt}</p>` : ''}
 <div id="calc">${v.a === 0 && !v.c && !v.gp ? `<p class="gratis">${p.extra ? 'Entrada grátis' : 'Grátis'}</p>` : `<p class="obs">${respostaPreco(p, v)}</p>`}</div>
 ${p.k ? `<p class="leg obs">${esc(p.k)}</p>` : ''}
-${ingresso ? `<a class="bt p" href="${esc(ingresso)}" ${fora}>${ic('ingresso')}Comprar ingresso</a><p class="leg avv">${avisoVenda(ingresso)}</p>` : `<a class="bt p" href="${rota}" ${fora}>${ic('pin')}Como chegar</a>`}</aside>
+${ingresso ? `<a class="bt p" href="${esc(ingresso)}" ${fora}>${ic('ingresso')}Comprar ingresso</a><p class="leg avv">${avisoVenda(ingresso)}</p>` : `<a class="bt p dsk" href="${rota}" ${fora}>${ic('pin')}Como chegar</a>`}</aside>
 </div></div>
 ${juntar.length ? `<div class="pto"><div class="w"><h2>${perto.length ? 'Dá para juntar no mesmo dia' : p.z === 'arredores' ? 'Outros passeios fora da capital' : 'Mais passeios na mesma região'}</h2><div class="gd">${juntar.map(q => `<a class="cd" href="${R}passeios/${q.im}/"><img src="${R}img/${esc(capa(q.im))}" alt="" loading="lazy"><h3>${esc(q.n)}</h3><span>${esc(q.b)}, ${idade(q).replace(/^./, c => c.toLowerCase())}</span></a>`).join('')}</div></div></div>` : ''}</main>
 <footer class="w"><p>Informações: <a href="${esc(p.l)}">${esc(p.f)}</a>${p.v ? `, consultado em ${esc(p.v)}` : p.u && p.u !== 'sem data' ? `, atualizado em ${esc(p.u)}` : ''}. Preços e horários podem mudar, então confirme antes de sair.</p><details><summary>Créditos das fotos</summary><ul>${fotos.map(f => `<li>${credito(f)}</li>`).join('')}</ul></details></footer>
