@@ -102,14 +102,15 @@ dialog{border:0;border-radius:24px;background:var(--bg);color:var(--ink);max-hei
 .dt{padding:20px 28px 26px}dl{margin:14px 0 0}dt{font-weight:600;font-size:14.5px}dd{margin:0 0 10px;color:var(--soft);overflow-wrap:anywhere}
 
 @media(max-width:900px){.fila>*{flex-basis:calc((100% - 14px)/2)}.cmp .fila>*{flex-basis:calc((100% - 28px)/3)}.bl{grid-template-columns:minmax(0,1fr)}.tx{position:static}.tx p{max-width:60ch;margin-top:6px}}
-/* Celular e tablet em pé: os sete campos em três linhas, em três colunas iguais. Os dois espaços que sobram no fim são dos botões Sugestão do dia e Divulgue seu evento, que só existem aqui */
+/* Celular e tablet em pé: os sete campos em três linhas, em três colunas iguais. Os dois espaços que sobram no fim são dos botões Ir e Sugestão do dia, que só existem aqui. Com a faixa presa no alto, o Ir continua à vista na ponta direita */
 .dv{display:none}
 @media(max-width:980px){.bar{width:calc(100% - 24px);margin-top:-34px;padding:5px;border-radius:20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.bar:not(.fixo){background:color-mix(in srgb,var(--bg) 90%,transparent);border-color:#ffffffbf}
 .bar:not(.fixo)::before,.bar:not(.fixo)::after{content:"";position:absolute;left:16px;right:16px;top:calc(5px + (100% - 10px)/3);height:1px;background:color-mix(in srgb,var(--vt) 13%,transparent)}.bar:not(.fixo)::after{top:calc(5px + (100% - 10px)*2/3)}
 .cp{padding:3px 2px 3px 12px;min-height:49px;border-radius:15px}#ci::before,#cl::before{display:none}
-.bar:not(.fixo) .dv{display:flex;align-items:center;text-align:left;line-height:1.25;align-self:stretch;min-height:44px;margin:3px 5px 2px 0;padding:0 4px 0 11px;border-radius:14px;border:1px solid #ffffffb3;background:#cadcff;color:#141d2e;font-size:12.5px;font-weight:600;letter-spacing:-.02em;text-decoration:none}.bar .dv.sg{background:#c3ebcb}@media(min-width:601px){.dv br{display:none}}.cp span{font-size:12.5px;opacity:.65}.cp b{font-size:13px;letter-spacing:-.025em}
+.bar:not(.fixo) .dv{display:flex;align-items:center;text-align:left;line-height:1.25;align-self:stretch;min-height:44px;margin:3px 5px 2px 0;padding:0 4px 0 11px;border-radius:14px;border:1px solid #ffffffb3;background:#cadcff;color:#141d2e;font-size:12.5px;font-weight:600;letter-spacing:-.02em;text-decoration:none}.bar .dv.ir{background:#1f7a3f;color:#fff;font-size:15px;justify-content:space-between;padding-right:12px}@media(min-width:601px){.dv br{display:none}}.cp span{font-size:12.5px;opacity:.65}.cp b{font-size:13px;letter-spacing:-.025em}
 html{scroll-padding-top:84px}
-.bar.fixo{display:flex;overflow-x:auto;scrollbar-width:none}.bar.fixo::-webkit-scrollbar{display:none}.bar.fixo .cp{flex:0 0 auto;padding-inline:12px}.bar.fixo #ci::before,.bar.fixo #cl::before{display:block}}
+.bar.fixo{display:flex;overflow-x:auto;scrollbar-width:none}.bar.fixo::-webkit-scrollbar{display:none}.bar.fixo .cp{flex:0 0 auto;padding-inline:12px}.bar.fixo #ci::before,.bar.fixo #cl::before{display:block}
+.bar.fixo{padding-right:0}.bar.fixo .dv.ir{display:flex;flex:none;align-items:center;gap:6px;position:sticky;right:0;z-index:1;align-self:stretch;margin:-5px 0;padding:0 15px 0 13px;border:0;border-radius:15px 0 0 15px;font-weight:600;box-shadow:-6px 0 12px #0a121c26}}
 @media(max-width:380px){.bar:not(.fixo) .cp{padding-left:9px}.bar:not(.fixo) .dv{padding-left:8px}.bar:not(.fixo) .cp b{letter-spacing:-.04em}}
 @media(max-width:600px){
 .setas button{width:44px;height:44px}.cab.cs2{gap:12px}
