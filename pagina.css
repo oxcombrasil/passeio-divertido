@@ -107,3 +107,7 @@ html{scroll-padding-top:96px}.topo .so{width:48px;padding:0}.topo{padding-block:
 .fixa{align-items:center}.fixa b{font-size:13.5px;line-height:1.2;width:min-content;margin-right:4px}.fixa .bt{gap:7px}.fixa .gm,.fixa .wz{color:#141d2e;border-color:transparent}.fixa .gm{background:#ffb09c;flex:1.5}.fixa .wz{background:#8fdcff}.fixa .so{flex:none;width:52px;padding:0}}
 /* "Como chegar": no celular fica só no rodapé fixo, além dos ícones do alto. Em tela maior, que não tem rodapé fixo, o botão fica na página */
 .end:last-child{margin-bottom:0}@media(max-width:700px){.dsk{display:none!important}}
+/* No computador, logo, barra e botões ficam na mesma linha: a barra sobe para o meio do cabeçalho. --lat é o espaço do logo e dos botões; --des centra a barra entre os dois. Nome comprido termina em reticências */
+@media(min-width:981px){.topo{padding-block:22px;min-height:92px}.bar{--lat:400px;--des:-14px;margin:-81px auto 11px;max-width:calc(min(1280px,100%) - 2*clamp(16px,3.4vw,46px) - var(--lat));transform:translateX(var(--des))}.bar.fixo{max-width:min(1240px,calc(100% - 32px));transform:none}
+.cps{min-width:0}.cp{flex:0 1 auto;min-width:0;padding-inline:clamp(8px,1.15vw,18px)}.cp b{overflow:hidden;text-overflow:ellipsis}.cp span{overflow:hidden}.cp[data-k=tipo]{flex-shrink:60;min-width:78px}.cp[data-k=ambiente]{flex-shrink:.2}}
+@media(min-width:981px) and (max-width:1124px){.topo{gap:6px}.topo img{height:38px}.topo #favs{padding:0 12px}.bar{--lat:335px;--des:-16px}.cp{padding-inline:8px}}
