@@ -119,7 +119,7 @@ const FOTOS={
 "invente-seu-pokemon":{"titulo":"Crianças desenhando e colorindo criaturas inventadas em uma oficina","autor":"Gui Rocha","url":"","lic":""},
 "cantinho-do-joe":{"titulo":"Os cinco músicos do Cantinho do Joe com violão, flauta, pandeiro e cavaquinho","autor":"Instagram da banda","url":"","lic":"","real":1},
 "encanto-musica-e-circo":{"arq":"capa-musica-1.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
-"roda-de-samba-da-palhaca-rubra":{"arq":"capa-musica-2.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
+"roda-de-samba-da-palhaca-rubra":{"titulo":"A Palhaça Rubra e os músicos da roda de samba","autor":"Divulgação","url":"","lic":"","real":1},
 "bloco-sainha-de-chita":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "folia-passarinheira":{"titulo":"Menina sorrindo no meio de confetes coloridos","autor":"Magnific","url":"https://www.magnific.com","lic":"licença do banco de imagens Magnific"},
 "3-palavrinhas-3pe10":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},

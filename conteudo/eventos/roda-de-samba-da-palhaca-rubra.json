@@ -5,7 +5,12 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/capa-musica-2.jpg"
+      "arquivo": "/img/roda-de-samba-da-palhaca-rubra.jpg",
+      "legenda": "A Palhaça Rubra e os músicos da roda de samba",
+      "do_lugar": true,
+      "mostrar_topo": true,
+      "titulo": "A Palhaça Rubra e os músicos da roda de samba",
+      "autor": "Divulgação"
     }
   ],
   "comeca_em": "2027-01-25",
