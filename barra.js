@@ -13,6 +13,8 @@ const le=(o,k)=>{try{return JSON.parse(window[o].getItem(k))}catch{return null}}
 const anos=i=>i===0?'bebê':i+(i===1?' ano':' anos'),Mai=t=>t.replace(/^./,c=>c.toUpperCase());
 /* Tipos e outros lugares são listas, como em home.js: dá para marcar quantos quiser */
 const varios=x=>Array.isArray(x)?x:x?[x]:[],soCat=()=>S.cat.length>0&&!S.tm.length,umaCat=()=>soCat()&&S.cat.length===1?S.cat[0]:'';
+/* Só Bate e volta marcado: a Região fica travada em Arredores, como em home.js */
+const soBate=()=>S.tm.length===1&&S.tm[0]==='bate'&&!S.cat.length;
 let S,pan,aberta='',FIL=null;
 
 function carrega(){
@@ -28,14 +30,15 @@ const guarda=()=>{try{sessionStorage.setItem('pd-busca',JSON.stringify(S));local
 const vai=h=>{guarda();location.href=raiz+'#'+h};
 
 function mostra(){
-  const q=S.q,c=!!umaCat(),tp=[...S.tm,...S.cat],n=S.i.length,v={tipo:!tp.length?'Passeios':tp.length>1?tp.length+' tipos':CATS[tp[0]]||TIPOS[tp[0]],onde:ZN[S.z]||'Todo lugar',
+  if(soBate())S.z='todas';
+  const q=S.q,c=!!umaCat(),tp=[...S.tm,...S.cat],n=S.i.length,v={tipo:!tp.length?'Passeios':tp.length>1?tp.length+' tipos':CATS[tp[0]]||TIPOS[tp[0]],onde:soBate()?ZN.arredores:ZN[S.z]||'Todo lugar',
     quando:!q?'Qualquer dia':q==='fds'?'Fim de semana':q===mais(0)?'Hoje':q===mais(1)?'Amanhã':DIA[dt(q).getDay()]+', '+dt(q).toLocaleDateString('pt-BR',{day:'numeric',month:'numeric'}),
     idade:!n?'Todas':n===1?Mai(anos(S.i[0])):n===2?S.i.map(i=>i||'bebê').join(' e ')+' anos':n+' crianças',
     valor:S.r===null?'Qualquer':S.r==='mais'?'R$\u00a0200 ou +':VAL.find(x=>x[0]===S.r)?.[1]||'Qualquer',
     periodo:{dia:'Dia',noite:'Noite'}[S.t]||'Dia e noite',
     ambiente:c?(S.g.length?S.g.length+(S.g.length>1?' escolhidos':' escolhido'):'Tudo'):{coberto:'Coberto',ar:'Ar livre'}[S.l]||'Todos'};
   for(const k in v)campo(k).querySelector('b').textContent=v[k];
-  campo('ambiente').querySelector('span').textContent=c?'O que tem':'Ambiente';campo('idade').disabled=campo('valor').disabled=soCat();campo('ambiente').disabled=soCat()&&!c}
+  campo('ambiente').querySelector('span').textContent=c?'O que tem':'Ambiente';campo('onde').disabled=soBate();campo('idade').disabled=campo('valor').disabled=soCat();campo('ambiente').disabled=soCat()&&!c}
 
 const bt=(m,t,on)=>`<button type="button" class="lk" data-p='${JSON.stringify(m)}' aria-pressed="${on}">${t}</button>`;
 const opc=l=>`<div class="opc">${l.join('')}</div>`,ver='<div class="cr"><button type="button" class="ok" data-h="busca">Ver resultados</button></div>';
@@ -71,7 +74,7 @@ pan.onclick=e=>{const b=e.target.closest('button');
   for(const k of['tm','cat'])if(d[k]){S[k]=S[k].includes(d[k])?S[k].filter(x=>x!==d[k]):[...S[k],d[k]];S.g=[]}
   if(d.ad)S.ad=+d.ad;
   if(d.g)S.g=S.g.includes(d.g)?S.g.filter(g=>g!==d.g):[...S.g,d.g];
-  guarda();mostra();pinta()};
+  mostra();guarda();pinta()};
 pan.addEventListener('change',e=>{const i=e.target;if(i.type==='date'&&i.value&&i.validity.valid){S.q=i.value;vai('busca')}});
 
 /* Ao rolar, a barra fica presa no alto e ganha o logo e o menu, que saíram da tela com o cabeçalho */

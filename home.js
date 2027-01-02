@@ -38,8 +38,10 @@ const PADRAO=()=>({z:'todas',i:[],ad:1,r:null,q:BASE(),l:'',t:'',tm:[],de:'',cat
    soCat: só outros lugares marcados. umaCat: um único deles, e aí o campo Ambiente vira "O que tem". soEvt: só tipos que são eventos */
 const varios=x=>Array.isArray(x)?x:x?[x]:[],soCat=s=>s.cat.length>0&&!s.tm.length,umaCat=s=>soCat(s)&&s.cat.length===1?s.cat[0]:'',soEvt=s=>s.tm.length>0&&s.tm.every(t=>EVT[t]);
 const junta=l=>l.length<2?l.join(''):l.slice(0,-1).join(', ')+' e '+l.at(-1);
+/* Bate e volta é sempre fora da cidade. Sozinho, ele trava a Região em Arredores. Junto com outros tipos, a zona vale só para os outros */
+const soBate=s=>s.tm.length===1&&s.tm[0]==='bate'&&!s.cat.length,semZona=s=>soBate(s)?{...s,z:'todas',de:''}:s;
 /* Busca guardada, talvez por uma versão antiga do site, em que tm e cat eram um texto só */
-const arruma=b=>({...b,tm:varios(b.tm).filter(t=>TIPOS[t]),cat:varios(b.cat).filter(c=>CATS[c])});
+const arruma=b=>semZona({...b,tm:varios(b.tm).filter(t=>TIPOS[t]),cat:varios(b.cat).filter(c=>CATS[c])});
 let aqui=null,avisoGeo='';
 let S=PADRAO(),sal=[],soSal=false,cur=0,aberta='',cat=Object.keys(CATS)[0],abertos=new Set();
 const guarda=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}},pega=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};
@@ -84,7 +86,7 @@ const abreNoite=(p,q)=>!!(p.sn||p.nt)&&!(p.nt?.includes&&q&&!p.nt.includes(dt(q)
 const km=(b,im)=>{const o=S.de&&aqui,g=POS[im]||GEO[b];if(!o||!g)return 999;const y=(g[0]-o[0])*111,x=(g[1]-o[1])*102;return Math.hypot(x,y)};
 
 function serve(p,s,semData){
-  if(s.z!=='todas'&&p.z!=='todas'&&p.z!==s.z)return false;
+  if(s.z!=='todas'&&p.z!=='todas'&&p.z!==s.z&&!(s.tm.includes('bate')&&ehTipo(p,'bate')))return false;
   if(!s.i.every(i=>i>=p.id[0]&&i<=(p.id[1]??99)))return false;
   if(s.tm.length&&!s.tm.some(t=>ehTipo(p,t)))return false;
   if(s.l&&p.t!==s.l&&!(s.l==='ar'&&p.t==='misto'))return false;
@@ -164,7 +166,7 @@ const zero=()=>({...PADRAO(),cat:soCat(V)?V.cat:[]});
 const CEL=matchMedia('(max-width:980px)');let V=S,solto=false;
 function desenha(){if(!solto)V=S;const box=S;campos();S=V;try{respostas()}finally{S=box}}
 function campos(){
-  $('vq').textContent=S.q==='fds'?'Fim de semana':Mai(quando(S.q));$('vo').textContent=S.de?'Perto de mim':(S.z==='todas'?'Todo lugar':ZN[S.z]);
+  $('vq').textContent=S.q==='fds'?'Fim de semana':Mai(quando(S.q));$('co').disabled=soBate(S);$('vo').textContent=soBate(S)?ZN.arredores:S.de?'Perto de mim':(S.z==='todas'?'Todo lugar':ZN[S.z]);
   const tp=[...S.tm,...S.cat];$('vt').textContent=!tp.length?'Passeios':tp.length>1?tp.length+' tipos':CEL.matches&&CURTO[tp[0]]||CATS[tp[0]]||TIPOS[tp[0]];
   $('vi').textContent=!S.i.length?'Todas':S.i.length===1?Mai(anos(S.i[0])):S.i.length===2?S.i.map(i=>i||'bebê').join(' e ')+' anos':S.i.length+' crianças';
   $('vv').textContent=S.r===null?'Qualquer':S.r==='mais'?'R$\u00a0200 ou +':VAL.find(v=>v[0]===S.r)[1];
@@ -175,8 +177,8 @@ function respostas(){
   const f=document.activeElement?.dataset?.f;document.body.classList.toggle('noite',S.t==='noite');
   $('salvos').innerHTML=CORA+sal.length;$('salvos').setAttribute('aria-pressed',soSal);$('salvos').setAttribute('aria-label',`Passeios salvos: ${sal.length}`);
   const tipoEv=soEvt(S)&&!soSal,so=!soSal&&S.tm.length>0&&S.tm.every(t=>EVT[t]||t==='ferias')&&!acha(S).length,nomes=junta(S.tm.map((t,i)=>i?TIPOS[t].toLowerCase():TIPOS[t])),l=soSal?PASSEIOS.filter(p=>sal.includes(p.n)):so?[]:acha(S),n=l.length,id=soSal?l:ideias(l),resto=soSal?[]:ordena(l.filter(p=>!id.includes(p))),ev=soSal?[]:eventos(S);
-  const onde=S.de?', perto de você':S.z==='todas'?'':S.z==='centro'?', no Centro':S.z==='arredores'?', nos arredores':', na '+ZN[S.z];
-  $('ideias').hidden=so;const temEv=ev.some(p=>p.ev);$('evs').classList.toggle('antes',tipoEv||temEv);$('he').textContent=tipoEv?nomes:temEv?'Eventos com data marcada':'Só nestas férias';$('hi').textContent=soSal?(n?'Seus passeios salvos':'Nada salvo ainda'):n?(tipoEv?'Lugares com '+nomes.toLowerCase()+' para ':'Boas ideias para ')+quando(S.q)+onde:'Nenhum passeio para '+quando(S.q)+onde;
+  const onde=S.de?', perto de você':S.z==='todas'?'':S.z==='centro'?', no Centro':S.z==='arredores'?', nos arredores':', na '+ZN[S.z],fora=S.tm.includes('bate')&&!['todas','arredores'].includes(S.z)&&!S.de?' e nos arredores':'';
+  $('ideias').hidden=so;const temEv=ev.some(p=>p.ev);$('evs').classList.toggle('antes',tipoEv||temEv);$('he').textContent=tipoEv?nomes:temEv?'Eventos com data marcada':'Só nestas férias';$('hi').textContent=soSal?(n?'Seus passeios salvos':'Nada salvo ainda'):n?(tipoEv?'Lugares com '+nomes.toLowerCase()+' para ':'Boas ideias para ')+quando(S.q)+onde+fora:'Nenhum passeio para '+quando(S.q)+onde;
   const fam=filhos(S);
   $('pi').textContent=soSal?(n?'':'Toque no coração de um passeio para guardar aqui.'):!n?'':`${n===1?'1 passeio encontrado':n+' passeios encontrados'}. ${fam?`Preços para ${S.ad} adulto${S.ad>1?'s':''} e ${fam.length===1?(fam[0]?'1 criança de '+anos(fam[0]):'1 bebê'):fam.length+' crianças'}.`:'Escolha a idade para ver o preço da família.'}`;
   $('limpar').hidden=soSal||JSON.stringify(S)===JSON.stringify(zero());$('gi').innerHTML=id.map(cartao).join('');
@@ -220,9 +222,9 @@ addEventListener('pageshow',e=>{if(e.persisted)lembra()});
 document.addEventListener('click',e=>{const a=e.target.closest('a[href*="#"]');if(!a||e.defaultPrevented||e.ctrlKey||e.metaKey||e.shiftKey||a.origin+a.pathname!==location.origin+location.pathname)return;
   const c=a.hash.slice(1);if(c==='inicio'){e.preventDefault();scrollTo({top:0})}else if(TIPOS[c.replace(/^tipo-/,'')]||CATS[c]||c==='eventos'){e.preventDefault();lista(a.hash);rota()}});
 
-const muda=m=>{const n={...V,...m};if(soSal||JSON.stringify(n)!==JSON.stringify(V)&&JSON.stringify(n)!==JSON.stringify(zero()))lista();S=n;solto=soSal=false;abertos.clear();desenha()};
+const muda=m=>{const n=semZona({...V,...m});if(soSal||JSON.stringify(n)!==JSON.stringify(V)&&JSON.stringify(n)!==JSON.stringify(zero()))lista();S=n;solto=soSal=false;abertos.clear();desenha()};
 /* Escolha feita nos painéis e no calendário */
-const escolhe=m=>{if(!CEL.matches)return muda(m);S={...S,...m};solto=true;campos()},segue=()=>{if(!CEL.matches)volta()};
+const escolhe=m=>{if(!CEL.matches)return muda(m);S=semZona({...S,...m});solto=true;campos()},segue=()=>{if(!CEL.matches)volta()};
 CEL.addEventListener('change',()=>{if(!CEL.matches&&solto){solto=soSal=false;abertos.clear();desenha()}else campos()});
 /* Ir vale mesmo sem mexer em nada. Ele abre o passo "lista", então a setinha de voltar leva ao alto da home */
 $('ir').onclick=()=>{lista();solto=soSal=false;abertos.clear();desenha();volta(true)};
@@ -328,7 +330,7 @@ $('copia').onclick=e=>navigator.clipboard.writeText(m).then(()=>{e.target.textCo
 function rota(){solto=false;const c=location.hash.slice(1),tm=c.startsWith('tipo-')?c.slice(5):'';
   if(TIPOS[tm]||c==='eventos'){S={...PADRAO(),i:S.i,ad:S.ad,q:'',tm:tm?[tm]:[]};soSal=false;desenha();const e=$('evs');(!e.hidden&&(c==='eventos'||$('ideias').hidden||EVT[tm])?e:$('ideias')).scrollIntoView();return true}
   /* Da barra das páginas internas (barra.js): #busca mostra a busca que já veio em pd-busca, #salvos abre os favoritos e #perto pede a localização. O endereço é limpo para não repetir ao recarregar */
-  if(c==='busca'||c==='salvos'||c==='perto'){history.replaceState(null,'',location.pathname+location.search);soSal=c==='salvos';desenha();if(c==='perto'){painel('onde');perto(true)}else volta(true);return true}
+  if(c==='busca'||c==='salvos'||c==='perto'){history.replaceState(null,'',location.pathname+location.search);soSal=c==='salvos';desenha();if(c==='perto'){if(soBate(S))S={...S,tm:[]};painel('onde');perto(true)}else volta(true);return true}
   if(CATS[c]){S={...PADRAO(),i:S.i,ad:S.ad,q:'',cat:[c]};soSal=false;desenha();$('ideias').scrollIntoView();return true}
   const m=location.hash.match(/^#(todas|norte|sul|leste|oeste|centro|arredores)-(\d+)-(\d+|livre)$/);if(!m)return false;
   S={...PADRAO(),q:'',z:m[1],i:S.i,ad:S.ad,r:m[3]==='livre'?null:+m[3]};soSal=false;desenha();$('ideias').scrollIntoView();return true}
