@@ -58,7 +58,7 @@ header:not(.fixo) .logo{filter:drop-shadow(0 1px 2px #0a121c8c) drop-shadow(0 0 
 .ab{position:absolute;inset:0;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;border-radius:var(--curva);text-decoration:none;color:inherit}.ab:focus-visible{outline-offset:-5px}
 .ab h3{font-size:18.9px;margin-bottom:2px}.ab span{display:flex;gap:7px;font-size:14.5px;line-height:1.35}.ab .i{width:16px;height:16px;margin-top:2px}
 .ab .st{font-weight:600;font-size:13px}.st::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:#5fe08c;margin:5px 4px 0 3px}.st.du::before{background:#ffb400}.st.no::before{background:#ffffff8c}
-.tg{position:absolute;left:12px;top:12px;max-width:calc(100% - 68px);background:#fff;color:#141d2e;border-radius:18px;padding:5px 12px;font-size:13.5px;font-weight:700;line-height:1.3;pointer-events:none}.tg.gt{background:#ffb400}
+.tg{position:absolute;left:12px;top:12px;max-width:calc(100% - 68px);background:#fff;color:#141d2e;border-radius:18px;padding:5px 12px;font-size:13.5px;font-weight:700;line-height:1.3;pointer-events:none}.tg.gt{background:#1f7a3f;color:#fff}
 .sv{position:absolute;top:8px;right:8px;width:44px;height:44px}.sv[aria-pressed=true] svg{fill:#ff5a4d;stroke:#ff5a4d}
 
 /* Tipo = livrarias (e, depois, restaurantes, lojas de brinquedos e teatros) */
