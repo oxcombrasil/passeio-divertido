@@ -114,6 +114,6 @@ html{scroll-padding-top:96px}.topo .so{width:48px;padding:0}.topo{padding-block:
 /* Salvar e Mandar no WhatsApp: a linha tem a largura da foto grande, e os botões terminam na borda direita dela (a conta segue as colunas de #fotos) */
 @media(min-width:981px){.mgl.m3,.mgl.m4{width:calc((100% - 10px)*2/3)}.mgl.m5{width:calc((100% - 20px)/2)}}
 @media(min-width:981px){.mgl .bt{min-height:35px;padding:0 13px;gap:7px;font-size:10.8px}.mgl svg.i{width:16px;height:16px}.lado{margin-top:12px}}
-/* Crédito pequeno embaixo das fotos (teste, ver CREDITO_EMBAIXO em scripts/pagina.mjs) */
+/* Crédito pequeno embaixo das fotos (ver creditoCurto em scripts/pagina.mjs) */
 .crd{margin:5px 0 0;font-size:10px;line-height:1.4;color:#6b7280}/* Foto ampliada: título na borda esquerda da foto e crédito na direita */
 #rolo figure:has(small){--h:calc(100vw - 2*clamp(8px,6vw,90px));grid-template:auto auto/auto;place-content:center;gap:12px}#rolo figure:has(small) img{width:auto;height:auto;max-width:var(--h);max-height:calc(100dvh - 160px)}#rolo figcaption:has(small){width:0;min-width:100%;display:flex;justify-content:space-between;align-items:baseline;gap:20px;text-align:left}#rolo small{flex:0 1 auto;max-width:55%;text-align:right;font-size:11px;opacity:.75}#rolo small a{color:inherit}

@@ -38,7 +38,7 @@ fieldsets:
     - { name: do_lugar, label: A foto é do próprio lugar, widget: boolean, required: false, default: false, hint: 'Se nenhuma foto for do lugar, a página mostra o aviso "Foto ilustrativa".' }
     - { name: mostrar_topo, label: Não cortar o alto da foto, widget: boolean, required: false, default: false, hint: 'Marque se a página do passeio estiver cortando a cabeça de alguém.' }
     - { name: titulo, label: Título original da foto, widget: string, required: false }
-    - { name: autor, label: Autor, widget: string, required: false, hint: 'Aparece nos créditos, no fim do site.' }
+    - { name: autor, label: Autor, widget: string, required: false, hint: 'Aparece pequeno embaixo da foto e na foto ampliada.' }
     - { name: licenca, label: Licença, widget: string, required: false, hint: 'Ex.: CC BY 2.0, ou "Cedida pelo lugar".' }
     - { name: link, label: Link de origem, widget: string, required: false, pattern: ['^https?://', 'Comece com https://'] }
   precos_crianca:

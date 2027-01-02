@@ -104,8 +104,11 @@ function avisoVenda(link) {
   return `${quem} por ingresso, pagamento e trocas. <b>O Passeio Divertido não vende ingressos.</b>`;
 }
 
-// Teste: nestas páginas o crédito da foto maior (no celular, da foto que está na tela) aparece bem pequeno embaixo dela, o de cada foto fica na foto ampliada, e a lista no fim da página some
-const CREDITO_EMBAIXO = ['parque-ibirapuera'];
+// Crédito das fotos: embaixo da galeria vai só o da foto maior (no celular, o da foto que está na tela), e o completo fica na foto ampliada
+const licenca = l => String(l || '').replace(/^CC (BY(?:-SA)?) (\d\.\d)/, (t, k, v) => `<a href="https://creativecommons.org/licenses/${k.toLowerCase()}/${v}/">${t}</a>`);
+export const quem = f => !f.autor ? '' : f.capa ? `Ilustração: ${esc(f.autor.replace(/^Ilustração do /, ''))}` : `Foto: ${esc(f.autor)}`;
+export const creditoCurto = fotos => fotos.some(f => f.autor) ? `<p class="crd" id="aut">${quem(fotos[0])}</p>` : '';
+export const legendaFoto = (f, alt) => `<figcaption><span>${alt}</span>${f.autor ? `<small>${[quem(f), f.url ? `<a href="${esc(f.url)}"${f.titulo ? ` title="${esc(f.titulo)}"` : ''}>origem</a>` : '', licenca(esc(f.lic || ''))].filter(Boolean).join(', ')}</small>` : ''}</figcaption>`;
 export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
   const R = '../../', url = `${SITE}/passeios/${p.im}/`, v = precoEm(p, hoje);
   const busca = encodeURIComponent(p.ev ? `${p.lo}, ${p.e}, ${p.z === 'arredores' ? p.b : 'São Paulo'}` : p.n + (p.z === 'arredores' ? ', ' + p.e + ', SP' : ' São Paulo'));
@@ -136,9 +139,6 @@ export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
     Object.assign(ld, {'@type': 'Event', startDate: p.de, endDate: p.ate, eventStatus: 'https://schema.org/EventScheduled', location: {'@type': 'Place', name: p.lo, address: ld.address}});
     delete ld.address; delete ld.telephone;
   }
-  const licenca = l => String(l||'').replace(/^CC (BY(?:-SA)?) (\d\.\d)/,(t,k,v)=>`<a href="https://creativecommons.org/licenses/${k.toLowerCase()}/${v}/">${t}</a>`);
-  const credEmbaixo = CREDITO_EMBAIXO.includes(p.im);
-  const credito = f => [f.titulo && esc(f.titulo), esc(f.autor), f.url ? `<a href="${esc(f.url)}">origem</a>` : '', licenca(esc(f.lic))].filter(Boolean).join(', ');
   return `<!DOCTYPE html>
 <!-- Gerado por scripts/gerar.mjs a partir de conteudo/${p.ev ? 'eventos' : 'passeios'}/${p.im}.json. Não edite aqui. -->
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -146,12 +146,12 @@ export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(p.n)} com crianças"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=${credEmbaixo ? 22 : 18}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=23">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body data-passeio="${esc(p.im)}">
 ${topo(R)}
 <main><div class="w">
-<div class="gal"><div id="fotos" class="f${Math.min(n, 5)}">${fotos.map((f, i) => `<button type="button" data-i="${i}"${credEmbaixo ? ` data-autor="${esc(f.autor)}"` : ''} aria-label="Ampliar foto: ${alt(f)}"><img src="${R}img/${esc(f.src)}" alt="${alt(f)}"${f.topo ? ' style="object-position:50% 0"' : ''}${i > 4 ? ' loading="lazy"' : ''}></button>`).join('')}</div>${ilustra && !fotos.every(f => f.capa) ? '<span class="ilu">Foto ilustrativa</span>' : ''}${n > 1 ? `<button class="bt todas" id="abre" type="button">${ic('foto')}Ver as ${n} fotos</button><div id="cont" aria-hidden="true">1 de ${n}</div>` : ''}</div>${credEmbaixo ? `<p class="crd">Foto: <span id="aut">${esc(fotos[0].autor)}</span></p>` : ''}
+<div class="gal"><div id="fotos" class="f${Math.min(n, 5)}">${fotos.map((f, i) => `<button type="button" data-i="${i}" data-autor="${quem(f)}" aria-label="Ampliar foto: ${alt(f)}"><img src="${R}img/${esc(f.src)}" alt="${alt(f)}"${f.topo ? ' style="object-position:50% 0"' : ''}${i > 4 ? ' loading="lazy"' : ''}></button>`).join('')}</div>${ilustra && !fotos.every(f => f.capa) ? '<span class="ilu">Foto ilustrativa</span>' : ''}${n > 1 ? `<button class="bt todas" id="abre" type="button">${ic('foto')}Ver as ${n} fotos</button><div id="cont" aria-hidden="true">1 de ${n}</div>` : ''}</div>${creditoCurto(fotos)}
 <p class="fim" id="fim" data-ate="${p.ate || ''}" hidden>Esta programação já terminou. <a href="${R}">Ver outros passeios</a></p>
 <div class="mgl m${Math.min(n, 5)}"><p class="mig"><a href="${R}">Passeios</a> / <a href="${R}#${p.z}-${Math.max(p.id[0], Math.min(p.id[1] ?? 7, 7))}-livre">${ZONA[p.z]}</a></p><button class="bt" id="sal" type="button" aria-pressed="false">${ic('coracao')}<span>Salvar neste aparelho</span></button><a class="bt" href="https://wa.me/?text=${encodeURIComponent(`Que tal este passeio? ${p.n} ${url}`)}" ${fora}>${ic('envia')}<span>Mandar no WhatsApp</span></a></div>
 <div class="cab"><div class="c1">
@@ -173,10 +173,10 @@ ${p.k ? `<p class="leg obs">${esc(p.k)}</p>` : ''}
 ${ingresso ? `<a class="bt p" href="${esc(ingresso)}" ${fora}>${ic('ingresso')}Comprar ingresso</a><p class="leg avv">${avisoVenda(ingresso)}</p>` : `<a class="bt p dsk" href="${rota}" ${fora}>${ic('pin')}Como chegar</a>`}</aside>
 </div></div>
 ${juntar.length ? `<div class="pto"><div class="w"><h2>${perto.length ? 'Dá para juntar no mesmo dia' : p.z === 'arredores' ? 'Outros passeios fora da capital' : 'Mais passeios na mesma região'}</h2><div class="gd">${juntar.map(q => `<a class="cd" href="${R}passeios/${q.im}/"><img src="${R}img/${esc(capa(q.im))}" alt="" loading="lazy"><h3>${esc(q.n)}</h3><span>${esc(q.b)}, ${idade(q).replace(/^./, c => c.toLowerCase())}</span></a>`).join('')}</div></div></div>` : ''}</main>
-<footer class="w"><p>Informações: <a href="${esc(p.l)}">${esc(p.f)}</a>${p.v ? `, consultado em ${esc(p.v)}` : p.u && p.u !== 'sem data' ? `, atualizado em ${esc(p.u)}` : ''}. Preços e horários podem mudar, então confirme antes de sair.</p>${credEmbaixo ? '' : `<details><summary>Créditos das fotos</summary><ul>${fotos.map(f => `<li>${credito(f)}</li>`).join('')}</ul></details>`}</footer>
+<footer class="w"><p>Informações: <a href="${esc(p.l)}">${esc(p.f)}</a>${p.v ? `, consultado em ${esc(p.v)}` : p.u && p.u !== 'sem data' ? `, atualizado em ${esc(p.u)}` : ''}. Preços e horários podem mudar, então confirme antes de sair.</p></footer>
 <div class="fixa">${caminho(rota, waze, ingresso)}${ingresso ? `<a class="bt p" href="${esc(ingresso)}" ${fora}>${ic('ingresso')}Ingresso</a>` : ''}</div>
-<dialog id="dlg" aria-label="Fotos"><span id="fn"></span><button id="fx" type="button" aria-label="Fechar">${ic('x')}</button><button id="fa" type="button" aria-label="Foto anterior">${ic('esq')}</button><button id="fp" type="button" aria-label="Próxima foto">${ic('dir')}</button><div id="rolo" tabindex="0">${fotos.map(f => `<figure><img src="${R}img/${esc(f.src)}" alt="${alt(f)}" loading="lazy"><figcaption>${credEmbaixo ? `<span>${alt(f)}</span>` : alt(f)}${credEmbaixo ? `<small>Foto: ${[esc(f.autor), f.url ? `<a href="${esc(f.url)}">origem</a>` : '', licenca(esc(f.lic))].filter(Boolean).join(', ')}</small>` : ''}</figcaption></figure>`).join('')}</div></dialog>
-<script src="${R}passeios.js"></script><script src="${R}config.js"></script><script src="${R}avaliacoes.js"></script><script src="${R}pagina.js?v=${credEmbaixo ? 5 : 4}"></script><script src="${R}barra.js?v=8"></script><script src="${R}menu.js?v=2"></script>
+<dialog id="dlg" aria-label="Fotos"><span id="fn"></span><button id="fx" type="button" aria-label="Fechar">${ic('x')}</button><button id="fa" type="button" aria-label="Foto anterior">${ic('esq')}</button><button id="fp" type="button" aria-label="Próxima foto">${ic('dir')}</button><div id="rolo" tabindex="0">${fotos.map(f => `<figure><img src="${R}img/${esc(f.src)}" alt="${alt(f)}" loading="lazy">${legendaFoto(f, alt(f))}</figure>`).join('')}</div></dialog>
+<script src="${R}passeios.js"></script><script src="${R}config.js"></script><script src="${R}avaliacoes.js"></script><script src="${R}pagina.js?v=6"></script><script src="${R}barra.js?v=8"></script><script src="${R}menu.js?v=2"></script>
 </body></html>
 `;
 }
