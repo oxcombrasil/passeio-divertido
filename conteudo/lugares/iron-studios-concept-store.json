@@ -16,5 +16,9 @@
   "instagram": "ironstudiosbr",
   "telefone": "(11) 3062-3314",
   "fonte_link": "https://ironstudios.com.br/pages/nossas-lojas",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-iron-studios.png",
+    "cor": "#111111"
+  }
 }

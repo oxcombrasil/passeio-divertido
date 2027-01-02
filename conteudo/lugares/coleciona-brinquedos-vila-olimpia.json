@@ -53,5 +53,9 @@
       "icone": "ingresso",
       "link": "https://www.coleciona.com.br/lojas"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-coleciona.png",
+    "cor": "#48277c"
+  }
 }

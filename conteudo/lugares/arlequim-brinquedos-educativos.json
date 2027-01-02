@@ -51,5 +51,9 @@
       "icone": "calendario",
       "link": "https://www.arlequimbrinquedos.com.br/"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-arlequim.png",
+    "cor": "#fff0b8"
+  }
 }

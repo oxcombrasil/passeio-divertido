@@ -25,5 +25,9 @@
   "whatsapp": "(11) 2638-9400",
   "telefone": "(11) 2638-9400",
   "fonte_link": "https://www.ideiariabrinquedos.com.br/quem-somos",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-ideiaria.png",
+    "cor": "#d63f6d"
+  }
 }

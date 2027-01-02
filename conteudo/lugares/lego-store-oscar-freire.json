@@ -12,5 +12,9 @@
   "endereco": "Rua Oscar Freire, 1106",
   "confirmar_horario": false,
   "noite": "dia",
-  "site": "www.lego.com.br/lojas"
+  "site": "www.lego.com.br/lojas",
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-lego.png",
+    "cor": "#e3000b"
+  }
 }

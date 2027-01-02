@@ -50,5 +50,9 @@
       "icone": "sol"
     }
   ],
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-babatchu.png",
+    "cor": "#fff1c9"
+  }
 }

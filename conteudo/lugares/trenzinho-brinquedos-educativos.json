@@ -43,5 +43,9 @@
       "icone": "relogio",
       "link": "https://www.trenzinho.com.br/"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-trenzinho.png",
+    "cor": "#d94a20"
+  }
 }

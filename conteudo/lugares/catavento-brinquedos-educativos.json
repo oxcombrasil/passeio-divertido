@@ -55,5 +55,9 @@
       "icone": "calendario",
       "link": "https://www.cataventobrinquedos.com.br/"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-catavento.png",
+    "cor": "#dff1fb"
+  }
 }

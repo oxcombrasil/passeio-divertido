@@ -50,5 +50,9 @@
       "texto": "Para dirigir de verdade no quintal.",
       "icone": "carro"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-trends.png",
+    "cor": "#262261"
+  }
 }

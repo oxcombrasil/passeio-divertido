@@ -13,5 +13,9 @@
   "instagram": "tiobrubrinquedos.santana",
   "whatsapp": "(11) 92472-9819",
   "fonte_link": "https://www.tiobrubrinquedos.com.br/quem-somos",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-tio-bru.png",
+    "cor": "#ffe9a8"
+  }
 }

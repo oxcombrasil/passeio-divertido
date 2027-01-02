@@ -25,5 +25,9 @@
   "site": "www.lego.com.br/lojas",
   "telefone": "(11) 94173-3352",
   "fonte_link": "https://www.lego.com/pt-pt/stores/store/morumbi",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-lego.png",
+    "cor": "#e3000b"
+  }
 }

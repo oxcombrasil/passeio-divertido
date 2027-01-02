@@ -42,5 +42,9 @@
       "icone": "estrela",
       "link": "https://www.ioiodepano.com.br/pagina/sobre-nos.html"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-ioio-de-pano.png",
+    "cor": "#fdeedd"
+  }
 }

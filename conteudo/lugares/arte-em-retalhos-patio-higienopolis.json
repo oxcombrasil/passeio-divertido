@@ -43,5 +43,9 @@
       "icone": "relogio",
       "link": "https://www.arteemretalhos.com.br/unidades/"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-arte-em-retalhos.png",
+    "cor": "#9c6455"
+  }
 }

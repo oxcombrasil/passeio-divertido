@@ -30,5 +30,9 @@
   "site": "www.lego.com.br/lojas",
   "telefone": "(11) 98139-6845",
   "fonte_link": "https://www.lego.com/pt-pt/stores/store/moema",
-  "fonte_consultada": "dez/2026"
+  "fonte_consultada": "dez/2026",
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-lego.png",
+    "cor": "#e3000b"
+  }
 }

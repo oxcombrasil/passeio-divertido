@@ -57,5 +57,9 @@
       "icone": "crianca",
       "link": "https://azulerosabrinquedos.com.br/"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-azul-rosa.png",
+    "cor": "#ddd5fd"
+  }
 }

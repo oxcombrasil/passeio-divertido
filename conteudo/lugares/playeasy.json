@@ -42,5 +42,9 @@
       "icone": "relogio",
       "link": "https://www.playeasy.com.br/faq"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-playeasy.png",
+    "cor": "#ffd09b"
+  }
 }

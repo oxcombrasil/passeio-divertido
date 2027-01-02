@@ -525,7 +525,6 @@ collections:
             label: Capa com a marca
             widget: object
             required: false
-            condition: { any: [{ field: tipo, value: livraria }, { field: tipo, value: restaurante }] }
             hint: 'Com logo e cor, a capa nova já aparece. A foto da fachada pode entrar depois.'
             fields:
               - { name: fachada, label: Foto da fachada, widget: image, choose_url: false, required: false, hint: 'Deitada, com pelo menos 900 pixels de largura. O site mostra na proporção 5 por 3.' }

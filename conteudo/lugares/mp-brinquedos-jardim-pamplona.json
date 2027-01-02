@@ -50,5 +50,9 @@
       "texto": "E miniveículos elétricos.",
       "icone": "carro"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-mp.png",
+    "cor": "#4d7a1b"
+  }
 }

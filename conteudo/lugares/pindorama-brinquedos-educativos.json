@@ -57,5 +57,9 @@
       "icone": "calendario",
       "link": "https://pindoramabrinquedos.com.br/"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-pindorama.png",
+    "cor": "#ffecc2"
+  }
 }

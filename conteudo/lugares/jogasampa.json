@@ -59,5 +59,9 @@
       "texto": "Facilita achar o jogo certo.",
       "icone": "crianca"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-jogasampa.png",
+    "cor": "#f6dfe0"
+  }
 }

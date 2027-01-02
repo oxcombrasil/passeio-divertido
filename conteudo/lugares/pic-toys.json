@@ -47,5 +47,9 @@
       "icone": "calendario",
       "link": "https://www.pictoys.com.br/quem-somos"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-pic-toys.png",
+    "cor": "#ffd02e"
+  }
 }

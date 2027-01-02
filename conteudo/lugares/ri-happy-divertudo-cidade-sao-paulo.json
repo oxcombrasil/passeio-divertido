@@ -47,5 +47,9 @@
       "texto": "É preciso ter mais de 18 anos e ficar perto do espaço.",
       "icone": "crianca"
     }
-  ]
+  ],
+  "capa_marca": {
+    "logo": "/img/logo-brinquedo-ri-happy-divertudo.png",
+    "cor": "#ffc400"
+  }
 }
