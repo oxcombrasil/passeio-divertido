@@ -2,7 +2,7 @@
 // Os valores e as opções da barra são preenchidos por barra.js. Vale para passeios, eventos, lugares e Sobre nós.
 const i = d => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 const MENU = i('<path d="M4 7h16M4 12h16M4 17h16"/>');
-const CAMPOS = [['tipo', 'Tipo', 'Passeios'], ['onde', 'Onde', 'Todo lugar'], ['quando', 'Quando', 'Hoje'], ['idade', 'Idade', 'Todas'], ['valor', 'Valor', 'Qualquer'], ['periodo', 'Período', 'Dia e noite'], ['ambiente', 'Ambiente', 'Todos']];
+const CAMPOS = [['tipo', 'Tipo', 'Passeios'], ['onde', 'Região', 'Todo lugar'], ['quando', 'Quando', 'Hoje'], ['idade', 'Idade', 'Todas'], ['valor', 'Valor', 'Qualquer'], ['periodo', 'Período', 'Dia e noite'], ['ambiente', 'Ambiente', 'Todos']];
 // R: caminho até a raiz | cat: lista a que a página pertence (livrarias, restaurantes ou brinquedos)
 export const topo = (R, cat = '') => `<header class="w topo"><a href="${R}"><img src="${R}img/logo.svg" alt="Passeio Divertido, página inicial"></a>
 <a class="bt" id="favs" href="${R}#salvos" aria-label="Passeios salvos">${i('<path d="M12 20.500 4 12.600A5 5 0 0 1 12 6.600a5 5 0 0 1 8 6z"/>')}<b>0</b></a><a class="bt so nig" href="https://www.instagram.com/passeiodivertido/" target="_blank" rel="noopener" aria-label="Instagram @passeiodivertido">${i('<rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M16.800 7.200v.01"/>')}</a><button type="button" class="bt so" data-menu aria-haspopup="dialog" aria-label="Abrir o menu">${MENU}</button></header>
