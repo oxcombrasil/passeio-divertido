@@ -1,6 +1,6 @@
 // Monta a página de cada livraria, restaurante e loja de brinquedos. Quem chama é scripts/gerar.mjs, que grava em lugares/<slug>/index.html.
 import {topo} from './topo.mjs';
-import {rotulo, ic, esc, sobre, linhas, fora, num, ponto, e, ZONA, SEMANA, curta, vizinhos, idade} from './pagina.mjs';
+import {rotulo, caminho, ic, esc, sobre, linhas, fora, num, ponto, e, ZONA, SEMANA, curta, vizinhos, idade} from './pagina.mjs';
 
 // Um lugar por tipo: nomes, endereço da lista na home, filtros e o desenho da capa quando não há foto
 export const LISTAS = {
@@ -40,7 +40,7 @@ export function paginaLugar(v, c, tipo, fotos, todos, capa, SITE, hoje) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(v.n)} com crianças"><meta property="og:description" content="${esc(desc)}">${n ? `<meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">` : ''}
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=14">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=15">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body>
 ${topo(R, T.chave)}
@@ -65,7 +65,7 @@ ${reserva ? bt(esc(reserva), 'calendario', 'Reservar mesa', 1) : zap ? bt(zap, '
 </div></div>
 ${perto.length ? `<div class="pto"><div class="w"><h2>${longe ? 'Passeios fora da capital' : 'Passeios na mesma região'}</h2><div class="gd">${perto.map(q => `<a class="cd" href="${R}passeios/${q.im}/"><img src="${R}img/${esc(capa(q.im))}" alt="" loading="lazy"><h3>${esc(q.n)}</h3><span>${esc(q.b)}, ${idade(q).replace(/^./, c => c.toLowerCase())}</span></a>`).join('')}</div></div></div>` : ''}</main>
 <footer class="w"><p>Informações consultadas em ${esc(c.fonte_consultada || 'dez/2026')}. Os horários podem mudar, então confirme antes de sair.</p>${n ? `<details><summary>Créditos das fotos</summary><ul>${fotos.map(f => `<li>${[f.titulo, f.autor, f.lic].filter(Boolean).map(esc).join(', ')}</li>`).join('')}</ul></details>` : ''}</footer>
-<div class="fixa">${bt(rota, 'pin', 'Como chegar', !reserva)}${reserva ? bt(esc(reserva), 'calendario', 'Reservar', 1) : zap ? bt(zap, 'zap', 'WhatsApp') : ''}</div>
+<div class="fixa">${caminho(rota, waze, reserva)}${reserva ? bt(esc(reserva), 'calendario', 'Reservar', 1) : ''}</div>
 ${n ? `<dialog id="dlg" aria-label="Fotos"><span id="fn"></span><button id="fx" type="button" aria-label="Fechar">${ic('x')}</button><button id="fa" type="button" aria-label="Foto anterior">${ic('esq')}</button><button id="fp" type="button" aria-label="Próxima foto">${ic('dir')}</button><div id="rolo" tabindex="0">${fotos.map(f => `<figure><img src="${R}img/${esc(f.src)}" alt="${alt(f)}" loading="lazy"><figcaption>${alt(f)}</figcaption></figure>`).join('')}</div></dialog>` : ''}
 <script src="${R}pagina.js?v=4"></script><script src="${R}barra.js?v=8"></script><script src="${R}menu.js?v=2"></script>
 </body></html>

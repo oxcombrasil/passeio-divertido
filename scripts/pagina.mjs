@@ -36,6 +36,8 @@ export const sobre = (t, titulo) => t && t.trim() ? `<section class="sob"><h2>${
 // Nome do ícone de contato: inteiro em tela larga, curto no celular, para todos caberem em uma linha
 const CURTO = {pin: 'Maps', fone: 'Ligar', site: 'Site'};
 export const rotulo = (i, t) => CURTO[i] ? `<b class="lgo">${esc(t)}</b><b class="cur">${CURTO[i]}</b>` : `<b>${esc(t)}</b>`;
+// Barra fixa do celular: Google Maps e Waze ao lado de "Como chegar". Com ingresso ou reserva, os dois viram só ícones e o botão principal ganha o espaço
+export const caminho = (rota, waze, so) => `${so ? '' : '<b>Como chegar</b>'}<a class="bt gm${so ? ' so' : ''}" href="${rota}" ${fora} aria-label="Como chegar pelo Google Maps">${ic('pin')}${so ? '' : 'Google Maps'}</a><a class="bt wz${so ? ' so' : ''}" href="${waze}" ${fora} aria-label="Como chegar pelo Waze">${ic('rota')}${so ? '' : 'Waze'}</a>`;
 export const linhas = s => esc(s).replace(/\n+/g, '<br>');
 export const fora = 'target="_blank" rel="noopener"';
 export const num = t => t.replace(/\D/g, '');
@@ -141,7 +143,7 @@ export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(p.n)} com crianças"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=14">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=15">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body data-passeio="${esc(p.im)}">
 ${topo(R)}
@@ -169,7 +171,7 @@ ${ingresso ? `<a class="bt p" href="${esc(ingresso)}" ${fora}>${ic('ingresso')}C
 </div></div>
 ${juntar.length ? `<div class="pto"><div class="w"><h2>${perto.length ? 'Dá para juntar no mesmo dia' : p.z === 'arredores' ? 'Outros passeios fora da capital' : 'Mais passeios na mesma região'}</h2><div class="gd">${juntar.map(q => `<a class="cd" href="${R}passeios/${q.im}/"><img src="${R}img/${esc(capa(q.im))}" alt="" loading="lazy"><h3>${esc(q.n)}</h3><span>${esc(q.b)}, ${idade(q).replace(/^./, c => c.toLowerCase())}</span></a>`).join('')}</div></div></div>` : ''}</main>
 <footer class="w"><p>Informações: <a href="${esc(p.l)}">${esc(p.f)}</a>${p.v ? `, consultado em ${esc(p.v)}` : p.u && p.u !== 'sem data' ? `, atualizado em ${esc(p.u)}` : ''}. Preços e horários podem mudar, então confirme antes de sair.</p><details><summary>Créditos das fotos</summary><ul>${fotos.map(f => `<li>${credito(f)}</li>`).join('')}</ul></details></footer>
-<div class="fixa"><a class="bt${ingresso ? '' : ' p'}" href="${rota}" ${fora}>${ic('pin')}Como chegar</a>${ingresso ? `<a class="bt p" href="${esc(ingresso)}" ${fora}>${ic('ingresso')}Ingresso</a>` : ''}</div>
+<div class="fixa">${caminho(rota, waze, ingresso)}${ingresso ? `<a class="bt p" href="${esc(ingresso)}" ${fora}>${ic('ingresso')}Ingresso</a>` : ''}</div>
 <dialog id="dlg" aria-label="Fotos"><span id="fn"></span><button id="fx" type="button" aria-label="Fechar">${ic('x')}</button><button id="fa" type="button" aria-label="Foto anterior">${ic('esq')}</button><button id="fp" type="button" aria-label="Próxima foto">${ic('dir')}</button><div id="rolo" tabindex="0">${fotos.map(f => `<figure><img src="${R}img/${esc(f.src)}" alt="${alt(f)}" loading="lazy"><figcaption>${alt(f)}</figcaption></figure>`).join('')}</div></dialog>
 <script src="${R}passeios.js"></script><script src="${R}config.js"></script><script src="${R}avaliacoes.js"></script><script src="${R}pagina.js?v=4"></script><script src="${R}barra.js?v=8"></script><script src="${R}menu.js?v=2"></script>
 </body></html>
