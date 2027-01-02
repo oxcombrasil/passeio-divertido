@@ -105,7 +105,7 @@ function avisoVenda(link) {
 }
 
 // Teste: nestas páginas o crédito aparece pequeno sobre cada foto (e na foto ampliada), e a lista no fim da página some
-const CREDITO_NA_FOTO = ['cantinho-do-joe'];
+const CREDITO_NA_FOTO = ['cantinho-do-joe', 'parque-ibirapuera'];
 export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
   const R = '../../', url = `${SITE}/passeios/${p.im}/`, v = precoEm(p, hoje);
   const busca = encodeURIComponent(p.ev ? `${p.lo}, ${p.e}, ${p.z === 'arredores' ? p.b : 'São Paulo'}` : p.n + (p.z === 'arredores' ? ', ' + p.e + ', SP' : ' São Paulo'));
@@ -146,12 +146,12 @@ export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(p.n)} com crianças"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=${naFoto ? 19 : 18}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=${naFoto ? 20 : 18}">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body data-passeio="${esc(p.im)}">
 ${topo(R)}
 <main><div class="w">
-<div class="gal"><div id="fotos" class="f${Math.min(n, 5)}">${fotos.map((f, i) => `<button type="button" data-i="${i}" aria-label="Ampliar foto: ${alt(f)}"><img src="${R}img/${esc(f.src)}" alt="${alt(f)}"${f.topo ? ' style="object-position:50% 0"' : ''}${i > 4 ? ' loading="lazy"' : ''}>${naFoto ? `<span class="crd">Foto: ${esc(f.autor)}</span>` : ''}</button>`).join('')}</div>${ilustra && !fotos.every(f => f.capa) ? '<span class="ilu">Foto ilustrativa</span>' : ''}${n > 1 ? `<button class="bt todas" id="abre" type="button">${ic('foto')}Ver as ${n} fotos</button><div id="cont" aria-hidden="true">1 de ${n}</div>` : ''}</div>
+<div class="gal"><div id="fotos" class="f${Math.min(n, 5)}">${fotos.map((f, i) => `<button type="button" data-i="${i}" aria-label="Ampliar foto: ${alt(f)}"><img src="${R}img/${esc(f.src)}" alt="${alt(f)}"${f.topo ? ' style="object-position:50% 0"' : ''}${i > 4 ? ' loading="lazy"' : ''}>${naFoto ? `<span class="crd">${f.real || f.capa ? 'Foto' : 'Foto ilustrativa'}: ${esc(f.autor)}</span>` : ''}</button>`).join('')}</div>${!naFoto && ilustra && !fotos.every(f => f.capa) ? '<span class="ilu">Foto ilustrativa</span>' : ''}${n > 1 ? `<button class="bt todas" id="abre" type="button">${ic('foto')}Ver as ${n} fotos</button><div id="cont" aria-hidden="true">1 de ${n}</div>` : ''}</div>
 <p class="fim" id="fim" data-ate="${p.ate || ''}" hidden>Esta programação já terminou. <a href="${R}">Ver outros passeios</a></p>
 <div class="mgl m${Math.min(n, 5)}"><p class="mig"><a href="${R}">Passeios</a> / <a href="${R}#${p.z}-${Math.max(p.id[0], Math.min(p.id[1] ?? 7, 7))}-livre">${ZONA[p.z]}</a></p><button class="bt" id="sal" type="button" aria-pressed="false">${ic('coracao')}<span>Salvar neste aparelho</span></button><a class="bt" href="https://wa.me/?text=${encodeURIComponent(`Que tal este passeio? ${p.n} ${url}`)}" ${fora}>${ic('envia')}<span>Mandar no WhatsApp</span></a></div>
 <div class="cab"><div class="c1">
