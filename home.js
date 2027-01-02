@@ -287,7 +287,7 @@ for(const e of ['pointerdown','pointermove','touchmove','wheel','keydown','scrol
 document.addEventListener('visibilitychange',espera);espera();
 $('slides').addEventListener('keydown',e=>{if(e.target===$('slides')&&/Arrow(Left|Right)/.test(e.key)){e.preventDefault();vai(cur+(e.key==='ArrowRight'?1:-1))}});
 /* No celular a faixa presa vira uma linha só, que anda para o lado. A margem guarda a altura que sobrou, para a página não pular */
-const grud=()=>{const b=$('bar'),f=b.getBoundingClientRect().top<=9;if(f===b.classList.contains('fixo'))return;const a=b.offsetHeight;if(f){b.classList.add('fixo');b.style.marginBottom=a-b.offsetHeight+'px'}else{b.classList.remove('fixo');b.style.marginBottom='';b.scrollLeft=0}};addEventListener('scroll',grud,{passive:true});addEventListener('resize',()=>{$('bar').classList.remove('fixo');$('bar').style.marginBottom='';grud()});grud();
+const grud=()=>{const b=$('bar'),f=b.getBoundingClientRect().top<=9;if(f===b.classList.contains('fixo'))return;const a=b.offsetHeight;if(f){b.classList.add('fixo');b.style.marginBottom=a-b.offsetHeight+'px'}else{b.classList.remove('fixo');b.style.marginBottom='';$('cps').scrollLeft=0}};addEventListener('scroll',grud,{passive:true});addEventListener('resize',()=>{$('bar').classList.remove('fixo');$('bar').style.marginBottom='';grud()});grud();
 let foco='';
 function calendario(){const h=mais(0),fim=mais(365),d=dt(foco),a=d.getFullYear(),m=d.getMonth(),n=new Date(a,m+1,0).getDate();
   $('cm').textContent=d.toLocaleDateString('pt-BR',{month:'long'})+' '+a;$('ca').disabled=iso(new Date(a,m,1))<=h;$('cp').disabled=iso(new Date(a,m,n))>=fim;
