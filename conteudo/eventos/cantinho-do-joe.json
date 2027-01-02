@@ -5,7 +5,11 @@
   "oculto": false,
   "fotos": [
     {
-      "arquivo": "/img/capa-musica-2.jpg"
+      "arquivo": "/img/cantinho-do-joe.jpg",
+      "legenda": "Os cinco músicos do Cantinho do Joe com violão, flauta, pandeiro e cavaquinho",
+      "do_lugar": true,
+      "titulo": "Os cinco músicos do Cantinho do Joe com violão, flauta, pandeiro e cavaquinho",
+      "autor": "Instagram da banda"
     }
   ],
   "comeca_em": "2027-01-23",

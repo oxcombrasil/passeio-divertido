@@ -117,7 +117,7 @@ const FOTOS={
 "chaveiro-em-pixel-art":{"titulo":"Chaveiros de miçangas em formato de coração e de arco-íris","autor":"Gui Rocha","url":"","lic":""},
 "grupo-triii-dia-de-festa":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "invente-seu-pokemon":{"titulo":"Crianças desenhando e colorindo criaturas inventadas em uma oficina","autor":"Gui Rocha","url":"","lic":""},
-"cantinho-do-joe":{"arq":"capa-musica-2.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
+"cantinho-do-joe":{"titulo":"Os cinco músicos do Cantinho do Joe com violão, flauta, pandeiro e cavaquinho","autor":"Instagram da banda","url":"","lic":"","real":1},
 "encanto-musica-e-circo":{"arq":"capa-musica-1.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "roda-de-samba-da-palhaca-rubra":{"arq":"capa-musica-2.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
 "bloco-sainha-de-chita":{"arq":"capa-musica-3.jpg","titulo":"Ilustração","autor":"Passeio Divertido","url":"","lic":""},
