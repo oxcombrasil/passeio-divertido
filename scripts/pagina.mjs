@@ -95,9 +95,8 @@ export function periodo(p) {
 const BILHETERIAS = {'sympla.com.br': 'Sympla', 'megapass.com.br': 'Megapass', 'feverup.com': 'Fever', 'ticketmaster.com.br': 'Ticketmaster', 'uhuu.com': 'Uhuu', 'byinti.com': 'INTI', 'ingresse.com': 'Ingresse'};
 function avisoVenda(link) {
   const host = new URL(link).hostname, b = Object.keys(BILHETERIAS).find(d => host === d || host.endsWith('.' + d)), nome = BILHETERIAS[b];
-  return nome
-    ? `A compra é na ${nome}, a bilheteria oficial indicada pelo próprio lugar. Eles são os responsáveis pelo ingresso, pelo pagamento e por trocas. O Passeio Divertido não vende ingressos.`
-    : 'A compra é no site do próprio lugar, que é o responsável pelo ingresso, pelo pagamento e por trocas. O Passeio Divertido não vende ingressos.';
+  const quem = nome ? `Compra na ${nome}, bilheteria oficial do lugar. Eles respondem` : 'Compra no site do próprio lugar, que responde';
+  return `${quem} por ingresso, pagamento e trocas. <b>O Passeio Divertido não vende ingressos.</b>`;
 }
 
 export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
@@ -139,7 +138,7 @@ export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(p.n)} com crianças"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=9">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=10">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body data-passeio="${esc(p.im)}">
 ${topo(R)}
@@ -163,7 +162,7 @@ ${p.d && !p.ev ? `<ul class="sem" aria-label="Dias em que abre">${SEMANA.map((d,
 ${gratisTxt ? `<p class="leg">${gratisTxt}</p>` : ''}
 <div id="calc">${v.a === 0 && !v.c && !v.gp ? `<p class="gratis">${p.extra ? 'Entrada grátis' : 'Grátis'}</p>` : `<p class="obs">${respostaPreco(p, v)}</p>`}</div>
 ${p.k ? `<p class="leg obs">${esc(p.k)}</p>` : ''}
-${ingresso ? `<a class="bt p" href="${esc(ingresso)}" ${fora}>${ic('ingresso')}Comprar ingresso</a><p class="leg">${avisoVenda(ingresso)}</p>` : `<a class="bt p" href="${rota}" ${fora}>${ic('pin')}Como chegar</a>`}</aside>
+${ingresso ? `<a class="bt p" href="${esc(ingresso)}" ${fora}>${ic('ingresso')}Comprar ingresso</a><p class="leg avv">${avisoVenda(ingresso)}</p>` : `<a class="bt p" href="${rota}" ${fora}>${ic('pin')}Como chegar</a>`}</aside>
 </div></div>
 ${juntar.length ? `<div class="pto"><div class="w"><h2>${perto.length ? 'Dá para juntar no mesmo dia' : p.z === 'arredores' ? 'Outros passeios fora da capital' : 'Mais passeios na mesma região'}</h2><div class="gd">${juntar.map(q => `<a class="cd" href="${R}passeios/${q.im}/"><img src="${R}img/${esc(capa(q.im))}" alt="" loading="lazy"><h3>${esc(q.n)}</h3><span>${esc(q.b)}, ${idade(q).replace(/^./, c => c.toLowerCase())}</span></a>`).join('')}</div></div></div>` : ''}</main>
 <footer class="w"><p>Informações: <a href="${esc(p.l)}">${esc(p.f)}</a>${p.v ? `, consultado em ${esc(p.v)}` : p.u && p.u !== 'sem data' ? `, atualizado em ${esc(p.u)}` : ''}. Preços e horários podem mudar, então confirme antes de sair.</p><details><summary>Créditos das fotos</summary><ul>${fotos.map(f => `<li>${credito(f)}</li>`).join('')}</ul></details></footer>
