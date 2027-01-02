@@ -141,7 +141,7 @@ export function pagina(p, c, fotos, todos, capa, SITE, hoje) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(p.n)} com crianças"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=12">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=13">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body data-passeio="${esc(p.im)}">
 ${topo(R)}
@@ -171,7 +171,7 @@ ${juntar.length ? `<div class="pto"><div class="w"><h2>${perto.length ? 'Dá par
 <footer class="w"><p>Informações: <a href="${esc(p.l)}">${esc(p.f)}</a>${p.v ? `, consultado em ${esc(p.v)}` : p.u && p.u !== 'sem data' ? `, atualizado em ${esc(p.u)}` : ''}. Preços e horários podem mudar, então confirme antes de sair.</p><details><summary>Créditos das fotos</summary><ul>${fotos.map(f => `<li>${credito(f)}</li>`).join('')}</ul></details></footer>
 <div class="fixa"><a class="bt${ingresso ? '' : ' p'}" href="${rota}" ${fora}>${ic('pin')}Como chegar</a>${ingresso ? `<a class="bt p" href="${esc(ingresso)}" ${fora}>${ic('ingresso')}Ingresso</a>` : ''}</div>
 <dialog id="dlg" aria-label="Fotos"><span id="fn"></span><button id="fx" type="button" aria-label="Fechar">${ic('x')}</button><button id="fa" type="button" aria-label="Foto anterior">${ic('esq')}</button><button id="fp" type="button" aria-label="Próxima foto">${ic('dir')}</button><div id="rolo" tabindex="0">${fotos.map(f => `<figure><img src="${R}img/${esc(f.src)}" alt="${alt(f)}" loading="lazy"><figcaption>${alt(f)}</figcaption></figure>`).join('')}</div></dialog>
-<script src="${R}passeios.js"></script><script src="${R}config.js"></script><script src="${R}avaliacoes.js"></script><script src="${R}pagina.js?v=4"></script><script src="${R}barra.js?v=7"></script><script src="${R}menu.js?v=2"></script>
+<script src="${R}passeios.js"></script><script src="${R}config.js"></script><script src="${R}avaliacoes.js"></script><script src="${R}pagina.js?v=4"></script><script src="${R}barra.js?v=8"></script><script src="${R}menu.js?v=2"></script>
 </body></html>
 `;
 }

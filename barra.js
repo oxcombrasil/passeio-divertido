@@ -41,7 +41,7 @@ function mostra(){
   campo('ambiente').querySelector('span').textContent=c?'O que tem':'Ambiente';campo('onde').disabled=soBate();campo('idade').disabled=campo('valor').disabled=soCat();campo('ambiente').disabled=soCat()&&!c}
 
 const bt=(m,t,on)=>`<button type="button" class="lk" data-p='${JSON.stringify(m)}' aria-pressed="${on}">${t}</button>`;
-const opc=l=>`<div class="opc">${l.join('')}</div>`,ver='<div class="cr"><button type="button" class="ok" data-h="busca">Ver resultados</button></div>';
+const opc=l=>`<div class="opc">${l.join('')}</div>`,ver='<div class="cr"><button type="button" class="ok" data-h="busca"><span>Ver resultados</span><span aria-label="Ir para os resultados">Ir<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></div>';
 /* Na lista do Tipo, os nomes vão em ordem alfabética */
 const abc=l=>l.sort((a,b)=>a[1].localeCompare(b[1],'pt-BR'));
 const PAN={
