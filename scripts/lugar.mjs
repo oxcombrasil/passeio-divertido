@@ -1,6 +1,6 @@
 // Monta a página de cada livraria, restaurante e loja de brinquedos. Quem chama é scripts/gerar.mjs, que grava em lugares/<slug>/index.html.
 import {topo} from './topo.mjs';
-import {ic, esc, sobre, linhas, fora, num, ponto, e, ZONA, SEMANA, curta, vizinhos, idade} from './pagina.mjs';
+import {rotulo, ic, esc, sobre, linhas, fora, num, ponto, e, ZONA, SEMANA, curta, vizinhos, idade} from './pagina.mjs';
 
 // Um lugar por tipo: nomes, endereço da lista na home, filtros e o desenho da capa quando não há foto
 export const LISTAS = {
@@ -40,7 +40,7 @@ export function paginaLugar(v, c, tipo, fotos, todos, capa, SITE, hoje) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Passeio Divertido"><meta property="og:url" content="${url}"><meta property="og:title" content="${esc(v.n)} com crianças"><meta property="og:description" content="${esc(desc)}">${n ? `<meta property="og:image" content="${SITE}/img/${esc(fotos[0].src)}"><meta name="twitter:card" content="summary_large_image">` : ''}
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=10">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="${R}pagina.css?v=11">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body>
 ${topo(R, T.chave)}
@@ -53,7 +53,7 @@ ${n ? `<div class="gal"><div id="fotos" class="f${Math.min(n, 5)}">${fotos.map((
 <h1>${esc(v.n)}</h1>
 <p class="sub">${esc(v.x)}</p>
 <ul class="fat">${v.tg.map(g => `<li>${ic(T.ico[g])}${T.tg[g]}</li>`).join('')}${v.sn ? `<li>${ic('lua')}Só à noite</li>` : v.nt ? `<li>${ic('lua')}Abre também à noite</li>` : ''}<li>${ic('pin')}${esc(v.b)}</li></ul>
-<nav class="lks" aria-label="Endereço, redes e contato">${links.map(([h, i, t]) => `<a class="${i}" href="${h}"${/^http/.test(h) ? ' ' + fora : ''}><span>${ic(i)}</span>${esc(t)}</a>`).join('\n')}</nav></div>
+<nav class="lks" aria-label="Endereço, redes e contato">${links.map(([h, i, t]) => `<a class="${i}" href="${h}"${/^http/.test(h) ? ' ' + fora : ''}><span>${ic(i)}</span>${rotulo(i, t)}</a>`).join('\n')}</nav></div>
 <div class="c2">${sobre(c.sobre, `Sobre ${{livraria: 'a livraria', restaurante: 'o restaurante', brinquedo: 'a loja'}[tipo]}`)}${atracoes.length ? `<section><h2>O que as crianças vão encontrar</h2><div class="alas">${atracoes.map(a => `<div>${ic(a.icone || 'estrela')}<h3>${esc(a.titulo)}</h3><p>${linhas(a.texto)}</p></div>`).join('')}</div></section>` : ''}
 ${dicas.length ? `<section><h2>Antes de ir</h2><ul class="dic">${dicas.map(([i, t, x]) => `<li>${ic(i)}<div><b>${t}</b><p>${linhas(x)}</p></div></li>`).join('')}</ul></section>` : ''}
 ${insta ? `<section id="instagram"><h2>Veja no Instagram</h2><div class="ig"><div><p class="conta">@${esc(v.ig)}</p><p>As publicações mais recentes do perfil ${T.da}.</p><div class="bts">${bt(insta, 'insta', 'Abrir no Instagram')}</div></div>
